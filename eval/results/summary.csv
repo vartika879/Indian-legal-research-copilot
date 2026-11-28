@@ -6,3 +6,5 @@ date,system,n_scored,n_abstain,hit@1,hit@3,hit@5,hit@10,recall@10,mrr,distinct@5
 2026-11-28,naive_vector_bge_small,10,0,0.9,0.9,0.9,0.9,0.727,0.909,4.3,10
 2026-11-28,bm25_only,10,0,0.6,0.8,1,1,0.701,0.75,4.1,10
 2026-11-28,hybrid_rrf_dense_bm25,10,0,0.6,0.9,0.9,1,0.807,0.743,4.4,10
+2026-11-29,hybrid_rerank_ms_marco_MiniLM_L_6_v2,10,0,0.8,0.9,0.9,1,0.811,0.85,4.3,10
+2026-11-29,hybrid_rerank_bge_reranker_base,10,0,0.7,0.9,0.9,1,0.719,0.817,4.2,10
