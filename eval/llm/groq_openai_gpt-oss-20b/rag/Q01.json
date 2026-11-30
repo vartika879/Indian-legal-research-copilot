@@ -1,0 +1,143 @@
+{
+  "id": "Q01",
+  "question": "What is the limitation period for filing a suit for specific performance of a contract for sale of immovable property?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "b414ef4e5be5a164922e57071a1af72412c6b2d4b33e83b854fe638582c72fd1",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2024_5_612_628_EN::0027",
+      "file": "2024_5_612_628_EN.pdf",
+      "title": "RAJESH KUMAR versus ANAND KUMAR & ORS.",
+      "case_id": "2024 INSC 444",
+      "citation": "[2024] 5 S.C.R. 612",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "14-14"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2022_13_250_273_EN::0036",
+      "file": "2022_13_250_273_EN.pdf",
+      "title": "U.N. KRISHNAMURTHY (SINCE DECEASED) THR. LRS. versus A. M. KRISHNAMURTHY",
+      "case_id": "2022 INSC 714",
+      "citation": "[2022] 13 S.C.R. 250",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "41-41"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2020_13_673_731_EN::0115",
+      "file": "2020_13_673_731_EN.pdf",
+      "title": "FERRODOUS ESTATES (PVT.) LTD. versus P. GOPIRATHNAM (DEAD) & ORS.",
+      "case_id": "2020 INSC 586",
+      "citation": "[2020] 13 S.C.R. 673",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "31-31"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2024_8_501_506_EN::0002",
+      "file": "2024_8_501_506_EN.pdf",
+      "title": "USHA DEVI & ORS. versus RAM KUMAR SINGH & ORS.",
+      "case_id": "2024 INSC 599",
+      "citation": "[2024] 8 S.C.R. 501",
+      "year": 2024,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2017_4_919_933_EN::0003",
+      "file": "2017_4_919_933_EN.pdf",
+      "title": "VASANTHI versus VENUGOPAL (D) THR. LRS.",
+      "case_id": "2017 INSC 240",
+      "citation": "[2017] 4 S.C.R. 919",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2015_6_389_396_EN::0001",
+      "file": "2015_6_389_396_EN.pdf",
+      "title": "FATEHJI & COMPANY & ANR. versus L.M. NAGPAL & ORS.",
+      "case_id": "2015 INSC 356",
+      "citation": "[2015] 6 S.C.R. 389",
+      "year": 2015,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2022_1_346_372_EN::0049",
+      "file": "2022_1_346_372_EN.pdf",
+      "title": "SHENBAGAM & ORS. versus KK RATHINAVEL",
+      "case_id": "2022 INSC 75",
+      "citation": "[2022] 1 S.C.R. 346",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "35-35"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2020_11_1_30_EN::0012",
+      "file": "2020_11_1_30_EN.pdf",
+      "title": "B. SANTOSHAMMA & ANR. versus D. SARALA & ANR.",
+      "case_id": "2020 INSC 556",
+      "citation": "[2020] 11 S.C.R. 1",
+      "year": 2020,
+      "section": "headnote",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"The Limitation Act, 1963 prescribes a period of three years for instituting a suit for specific performance of a contract relating to the sale of immovable property. The period begins either from the date fixed for performance of the contract or, if no date is specified, from the date on which the plaintiff is put on notice of refusal to perform. This is the standard rule applied in cases such as *K.S. Vidyanadam v. Vairavan*, *Ferrodous Estates* and *U.N. Krishnamurthy* (see paras 10 in S1, S2, S3, S4, S6, S7 and S8).\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"Three‑year limitation for suit for specific performance of a contract relating to immovable property\"},{\"source\":\"S2\",\"proposition\":\"Three‑year limitation for suit for specific performance of a contract relating to immovable property\"},{\"source\":\"S3\",\"proposition\":\"Three‑year limitation for suit for specific performance of a contract relating to immovable property\"},{\"source\":\"S4\",\"proposition\":\"Three‑year limitation for suit for specific performance of a contract relating to immovable property; starts from date fixed for performance or notice of refusal\"},{\"source\":\"S6\",\"proposition\":\"Three‑year limitation for suit for specific performance of a contract relating to immovable property\"},{\"source\":\"S7\",\"proposition\":\"Three‑year limitation for suit for specific performance of a contract relating to immovable property\"},{\"source\":\"S8\",\"proposition\":\"Three‑year limitation for suit for specific performance of a contract relating to immovable property; starts from date fixed for performance or notice of refusal\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "The Limitation Act, 1963 prescribes a period of three years for instituting a suit for specific performance of a contract relating to the sale of immovable property. The period begins either from the date fixed for performance of the contract or, if no date is specified, from the date on which the plaintiff is put on notice of refusal to perform. This is the standard rule applied in cases such as *K.S. Vidyanadam v. Vairavan*, *Ferrodous Estates* and *U.N. Krishnamurthy* (see paras 10 in S1, S2, S3, S4, S6, S7 and S8).",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Three‑year limitation for suit for specific performance of a contract relating to immovable property"
+      },
+      {
+        "source": "S2",
+        "proposition": "Three‑year limitation for suit for specific performance of a contract relating to immovable property"
+      },
+      {
+        "source": "S3",
+        "proposition": "Three‑year limitation for suit for specific performance of a contract relating to immovable property"
+      },
+      {
+        "source": "S4",
+        "proposition": "Three‑year limitation for suit for specific performance of a contract relating to immovable property; starts from date fixed for performance or notice of refusal"
+      },
+      {
+        "source": "S6",
+        "proposition": "Three‑year limitation for suit for specific performance of a contract relating to immovable property"
+      },
+      {
+        "source": "S7",
+        "proposition": "Three‑year limitation for suit for specific performance of a contract relating to immovable property"
+      },
+      {
+        "source": "S8",
+        "proposition": "Three‑year limitation for suit for specific performance of a contract relating to immovable property; starts from date fixed for performance or notice of refusal"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3285,
+    "candidates_token_count": 527,
+    "total_token_count": 3812
+  },
+  "seconds": 1.5
+}
