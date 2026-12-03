@@ -14,6 +14,7 @@ MAX_CHUNKS = 8
 MAX_PER_CASE = 2
 MINUTE_LIMIT_RETRIES = 3
 MINUTE_LIMIT_WAIT = 30
+GROQ_MAX_COMPLETION_TOKENS = int(os.environ.get("GROQ_MAX_TOKENS", "6000"))   # soch + jawab dono isi me ginte hain
 
 KEY_NAMES = {"gemini": ("GEMINI_API_KEY", "GOOGLE_API_KEY"), "groq": ("GROQ_API_KEY",)}
 DEFAULT_MODELS = {"gemini": os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite"), "groq": os.environ.get("GROQ_MODEL", "")}
@@ -42,7 +43,7 @@ NORAG_TEMPLATE = """You are a legal research assistant for Indian civil law. Ans
 Return ONLY valid JSON in exactly this shape:
 {{"answer": "...", "citations": [{{"case_name": "...", "year": 2000, "citation": "...", "proposition": "the point this case supports"}}], "insufficient": false}}
 
-If you do not know, say so plainly and set "insufficient" to true.
+If you do not know, say so plainly and set "insufficient" to true. Be concise: at most about 200 words.
 
 QUESTION: {question}
 """
@@ -185,16 +186,19 @@ class GroqProvider:
         msgs = [{"role": "user", "content": prompt}]
         try:
             resp = self.client.chat.completions.create(model=self.model, messages=msgs,
+                                                       max_completion_tokens=GROQ_MAX_COMPLETION_TOKENS,
                                                        response_format={"type": "json_object"})
         except Exception as ex:     # noqa: BLE001
             m = str(ex).lower()
             if is_quota_error(ex) or not ("response_format" in m or "json" in m):
                 raise
             # is model par JSON mode nahi chala, bina uske ek baar try (prompt me JSON likhne ko pehle se kaha hai)
-            resp = self.client.chat.completions.create(model=self.model, messages=msgs)
+            resp = self.client.chat.completions.create(model=self.model, messages=msgs,
+                                                       max_completion_tokens=GROQ_MAX_COMPLETION_TOKENS)
         u = getattr(resp, "usage", None)
         return {
             "text": resp.choices[0].message.content or "",
+            "finish_reason": getattr(resp.choices[0], "finish_reason", None),
             "model_version": getattr(resp, "model", None),
             "tokens": {"prompt_token_count": getattr(u, "prompt_tokens", None),
                        "candidates_token_count": getattr(u, "completion_tokens", None),
@@ -274,6 +278,7 @@ def run(questions, conditions, provider, get_retriever, out_root=OUT_ROOT, max_c
                 "prompt_sha256": hashlib.sha256(prompt.encode("utf-8")).hexdigest(),
                 "sources": [{k: v for k, v in s.items() if k != "text"} for s in sources] if sources else None,
                 "raw_text": res["text"], "parsed": parsed, "parse_error": err,
+                "finish_reason": res.get("finish_reason"),
                 "tokens": res["tokens"], "seconds": res["seconds"],
             }
             os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -281,7 +286,8 @@ def run(questions, conditions, provider, get_retriever, out_root=OUT_ROOT, max_c
                 json.dump(rec, f, ensure_ascii=False, indent=2)
             n_cit = len(parsed.get("citations", [])) if parsed else 0
             log(f"{q['id']:<4} {cond:<6} citations={n_cit} tokens={res['tokens'].get('total_token_count')} "
-                f"{res['seconds']}s{'  PARSE ERROR' if err else ''}")
+                f"{res['seconds']}s{'  PARSE ERROR' if err else ''}"
+                f"{'  finish=' + str(res.get('finish_reason')) if res.get('finish_reason') not in (None, 'stop') else ''}")
             sleep_fn(sleep)
     return stats
 
