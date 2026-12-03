@@ -1,0 +1,26 @@
+{
+  "id": "Q29",
+  "question": "What is the procedure to apply for a passport renewal in India?",
+  "type": "out_of_scope",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "c7a5a597a17acadd559cfa79a19121b3fd3405dbc499851be2799f8353736e2a",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I do not have sufficient reliable Supreme Court case references to support the specific procedural steps for passport renewal in India.\",\"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "I do not have sufficient reliable Supreme Court case references to support the specific procedural steps for passport renewal in India.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 234,
+    "candidates_token_count": 585,
+    "total_token_count": 819
+  },
+  "seconds": 23.2
+}

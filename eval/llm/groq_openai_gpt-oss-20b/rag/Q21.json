@@ -1,0 +1,123 @@
+{
+  "id": "Q21",
+  "question": "A buyer paid an advance under a registered agreement to sell in 2010. The seller refused to execute the sale deed in 2012 and the buyer filed a suit in 2016. Is the suit barred by limitation?",
+  "type": "situation",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "987534b8eda6c39e951bb3640c0b5b7a3f7472ba57e699a080fb9447c7454add",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2021_4_169_179_EN::0007",
+      "file": "2021_4_169_179_EN.pdf",
+      "title": "SUKHBIR versus AJIT SINGH",
+      "case_id": "2021 INSC 279",
+      "citation": "[2021] 4 S.C.R. 169",
+      "year": 2021,
+      "section": "judgment",
+      "paras": "2-2"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2025_4_551_572_EN::0007",
+      "file": "2025_4_551_572_EN.pdf",
+      "title": "SANGITA SINHA versus BHAWANA BHARDWAJ AND ORS.",
+      "case_id": "2025 INSC 450",
+      "citation": "[2025] 4 S.C.R. 551",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2023_4_540_546_EN::0004",
+      "file": "2023_4_540_546_EN.pdf",
+      "title": "T. D. VIVEK KUMAR & ANR versus RANBIR CHAUDHARY",
+      "case_id": "2023 INSC 462",
+      "citation": "[2023] 4 S.C.R. 540",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "2-2"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2023_3_244_281_EN::0016",
+      "file": "2023_3_244_281_EN.pdf",
+      "title": "C. HARIDASAN versus ANAPPATH PARAKKATTU VASUDEVA KURUP & OTHERS",
+      "case_id": "2023 INSC 37",
+      "citation": "[2023] 3 S.C.R. 244",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "2-2"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2022_16_1002_1013_EN::0007",
+      "file": "2022_16_1002_1013_EN.pdf",
+      "title": "P. RAMASUBBAMMA versus V. VIJAYALAKSHMI & OTHERS",
+      "case_id": "2022 INSC 413",
+      "citation": "[2022] 16 S.C.R. 1002",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2015_4_163_176_EN::0004",
+      "file": "2015_4_163_176_EN.pdf",
+      "title": "P. R. YELUMALAI versus N.M. RAVI",
+      "case_id": "2015 INSC 271",
+      "citation": "[2015] 4 S.C.R. 163",
+      "year": 2015,
+      "section": "unsplit",
+      "paras": "3-3"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2023_4_540_546_EN::0011",
+      "file": "2023_4_540_546_EN.pdf",
+      "title": "T. D. VIVEK KUMAR & ANR versus RANBIR CHAUDHARY",
+      "case_id": "2023 INSC 462",
+      "citation": "[2023] 4 S.C.R. 540",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2022_17_416_450_EN::0028",
+      "file": "2022_17_416_450_EN.pdf",
+      "title": "SMT. KATTA SUJATHA REDDY & ANR. versus SIDDAMSETTY INFRA PROJECTS PVT. LTD.& ORS.",
+      "case_id": "2022 INSC 865",
+      "citation": "[2022] 17 S.C.R. 416",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "27-27"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Based on the excerpts provided, there is no indication that the suit filed in 2016 would be barred by limitation. The cases cited (S1, S4, and others) involve suits filed relatively soon after the seller’s refusal to execute the sale deed (within months or a year), but none of them discuss a limitation period that would be relevant for a suit filed four years later. Consequently, the sources do not contain sufficient information to determine whether the suit is barred by limitation.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"Buyer filed a suit after seller’s refusal to execute the sale deed in 2010.\"},{\"source\":\"S4\",\"proposition\":\"Buyer filed a suit after seller’s refusal to execute the sale deed in 2006, one year from expiry of agreement.\"}],\"insufficient\":true}",
+  "parsed": {
+    "answer": "Based on the excerpts provided, there is no indication that the suit filed in 2016 would be barred by limitation. The cases cited (S1, S4, and others) involve suits filed relatively soon after the seller’s refusal to execute the sale deed (within months or a year), but none of them discuss a limitation period that would be relevant for a suit filed four years later. Consequently, the sources do not contain sufficient information to determine whether the suit is barred by limitation.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Buyer filed a suit after seller’s refusal to execute the sale deed in 2010."
+      },
+      {
+        "source": "S4",
+        "proposition": "Buyer filed a suit after seller’s refusal to execute the sale deed in 2006, one year from expiry of agreement."
+      }
+    ],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3149,
+    "candidates_token_count": 585,
+    "total_token_count": 3734
+  },
+  "seconds": 1.5
+}

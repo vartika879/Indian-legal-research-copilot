@@ -1,0 +1,127 @@
+{
+  "id": "Q11",
+  "question": "What is constructive res judicata and how does it differ from ordinary res judicata?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "daa7ab8ae643217d8e7d788126484a0cb3eb7d14c88b7ba552ac4b7d63236fe2",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2026_7_240_254_EN::0003",
+      "file": "2026_7_240_254_EN.pdf",
+      "title": "MAKARDHWAJ RAM versus JAGDISH RAI (DEAD) TH. LRS. & ANR.",
+      "case_id": "2026 INSC 636",
+      "citation": "[2026] 7 S.C.R. 240",
+      "year": 2026,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2019_2_664_691_EN::0042",
+      "file": "2019_2_664_691_EN.pdf",
+      "title": "ASGAR & ORS. versus MOHAN VARMA & ORS.",
+      "case_id": "2019 INSC 144",
+      "citation": "[2019] 2 S.C.R. 664",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "32-32"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2020_4_1009_1040_EN::0035",
+      "file": "2020_4_1009_1040_EN.pdf",
+      "title": "NAND RAM (D) THROUGH LRS. & ORS. versus JAGDISH PRASAD (D) THROUGH LRS.",
+      "case_id": "2020 INSC 315",
+      "citation": "[2020] 4 S.C.R. 1009",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2019_7_919_940_EN::0034",
+      "file": "2019_7_919_940_EN.pdf",
+      "title": "PRAMOD KUMAR & ANR. versus ZALAK SINGH & ORS.",
+      "case_id": "2019 INSC 666",
+      "citation": "[2019] 7 S.C.R. 919",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "33-33"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2019_2_664_691_EN::0041",
+      "file": "2019_2_664_691_EN.pdf",
+      "title": "ASGAR & ORS. versus MOHAN VARMA & ORS.",
+      "case_id": "2019 INSC 144",
+      "citation": "[2019] 2 S.C.R. 664",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "31-31"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2026_7_240_254_EN::0016",
+      "file": "2026_7_240_254_EN.pdf",
+      "title": "MAKARDHWAJ RAM versus JAGDISH RAI (DEAD) TH. LRS. & ANR.",
+      "case_id": "2026 INSC 636",
+      "citation": "[2026] 7 S.C.R. 240",
+      "year": 2026,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2025_8_411_567_EN::0053",
+      "file": "2025_8_411_567_EN.pdf",
+      "title": "OPERATION ASHA versus SHELLY BATRA & ORS.",
+      "case_id": "2025 INSC 932",
+      "citation": "[2025] 8 S.C.R. 411",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2019_7_919_940_EN::0033",
+      "file": "2019_7_919_940_EN.pdf",
+      "title": "PRAMOD KUMAR & ANR. versus ZALAK SINGH & ORS.",
+      "case_id": "2019 INSC 666",
+      "citation": "[2019] 7 S.C.R. 919",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "32-32"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Constructive res judicata is a deeming fiction under the Civil Procedure Code (Explanation IV, §11) that treats as though a party had raised any ground that might and ought to have been raised in a prior suit, thereby preventing multiplicity of litigation. Ordinary res judicata bars a claim on a matter that was directly and substantially in issue and actually adjudicated in the earlier suit. In contrast, constructive res judicata may bar a claim on a ground that was not raised but could have been, provided it falls within the ambit and nexus of the earlier controversy. Ordinary res judicata is a substantive rule, whereas constructive res judicata is a procedural rule aimed at protecting the process of the court and the parties from abuse.\",\"citations\":[{\"source\":\"S6\",\"proposition\":\"constructive res judicata mandates that all grounds that might and ought to have been employed in the proceedings should be employed to avoid multiplicity of proceedings and is a deeming fiction of law\"},{\"source\":\"S5\",\"proposition\":\"ordinary res judicata involves matters directly and substantially in issue that were adjudicated, whereas constructive res judicata brings in a matter that might and ought to have been advanced\"},{\"source\":\"S2\",\"proposition\":\"both res judicata and constructive res judicata are statutory principles intended to ensure finality of litigation and prevent multiplicity, with constructive res judicata applying to grounds that could have been urged in earlier proceedings\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Constructive res judicata is a deeming fiction under the Civil Procedure Code (Explanation IV, §11) that treats as though a party had raised any ground that might and ought to have been raised in a prior suit, thereby preventing multiplicity of litigation. Ordinary res judicata bars a claim on a matter that was directly and substantially in issue and actually adjudicated in the earlier suit. In contrast, constructive res judicata may bar a claim on a ground that was not raised but could have been, provided it falls within the ambit and nexus of the earlier controversy. Ordinary res judicata is a substantive rule, whereas constructive res judicata is a procedural rule aimed at protecting the process of the court and the parties from abuse.",
+    "citations": [
+      {
+        "source": "S6",
+        "proposition": "constructive res judicata mandates that all grounds that might and ought to have been employed in the proceedings should be employed to avoid multiplicity of proceedings and is a deeming fiction of law"
+      },
+      {
+        "source": "S5",
+        "proposition": "ordinary res judicata involves matters directly and substantially in issue that were adjudicated, whereas constructive res judicata brings in a matter that might and ought to have been advanced"
+      },
+      {
+        "source": "S2",
+        "proposition": "both res judicata and constructive res judicata are statutory principles intended to ensure finality of litigation and prevent multiplicity, with constructive res judicata applying to grounds that could have been urged in earlier proceedings"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2815,
+    "candidates_token_count": 721,
+    "total_token_count": 3536
+  },
+  "seconds": 1.5
+}

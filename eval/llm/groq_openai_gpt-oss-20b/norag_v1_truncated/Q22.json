@@ -1,0 +1,21 @@
+{
+  "id": "Q22",
+  "question": "A landlord wants to evict a tenant so that his son can start a business in the premises. What must the landlord establish?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "c13311604012d3350c18e2bf0ab5dce23af6e8b9a254160a2587cdb1717fb929",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 213,
+    "candidates_token_count": 2048,
+    "total_token_count": 2261
+  },
+  "seconds": 5.1
+}

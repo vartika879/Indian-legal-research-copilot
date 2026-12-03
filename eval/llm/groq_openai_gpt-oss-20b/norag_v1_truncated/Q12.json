@@ -1,0 +1,21 @@
+{
+  "id": "Q12",
+  "question": "What is sufficient cause for condonation of delay under Section 5 of the Limitation Act?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "34daf38a0405424d81dc28057cabad65636065df88f5f91e02bed326a5368600",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 206,
+    "candidates_token_count": 2048,
+    "total_token_count": 2254
+  },
+  "seconds": 5.2
+}

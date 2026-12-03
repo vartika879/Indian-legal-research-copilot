@@ -1,0 +1,143 @@
+{
+  "id": "Q20",
+  "question": "Can ownership of immovable property be transferred through a general power of attorney and agreement to sell without a registered sale deed?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "8f33c319a6e782f61d43213f363dfae726e7c9ec557b02bdeb807e37613015b0",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2023_15_590_596_EN::0002",
+      "file": "2023_15_590_596_EN.pdf",
+      "title": "SHAKEEL AHMED versus SYED AKHLAQ HUSSAIN",
+      "case_id": "2023 INSC 1016",
+      "citation": "[2023] 15 S.C.R. 590",
+      "year": 2023,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2025_9_339_361_EN::0006",
+      "file": "2025_9_339_361_EN.pdf",
+      "title": "RAMESH CHAND (D) THR. LRS. versus SURESH CHAND AND ANR.",
+      "case_id": "2025 INSC 1059",
+      "citation": "[2025] 9 S.C.R. 339",
+      "year": 2025,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2025_7_190_215_EN::0023",
+      "file": "2025_7_190_215_EN.pdf",
+      "title": "VINOD INFRA DEVELOPERS LTD. versus MAHAVEER LUNIA & ORS.",
+      "case_id": "2025 INSC 772",
+      "citation": "[2025] 7 S.C.R. 190",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "18-18"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2023_15_590_596_EN::0011",
+      "file": "2023_15_590_596_EN.pdf",
+      "title": "SHAKEEL AHMED versus SYED AKHLAQ HUSSAIN",
+      "case_id": "2023 INSC 1016",
+      "citation": "[2023] 15 S.C.R. 590",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "10-10"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2025_7_190_215_EN::0008",
+      "file": "2025_7_190_215_EN.pdf",
+      "title": "VINOD INFRA DEVELOPERS LTD. versus MAHAVEER LUNIA & ORS.",
+      "case_id": "2025 INSC 772",
+      "citation": "[2025] 7 S.C.R. 190",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2025_9_339_361_EN::0021",
+      "file": "2025_9_339_361_EN.pdf",
+      "title": "RAMESH CHAND (D) THR. LRS. versus SURESH CHAND AND ANR.",
+      "case_id": "2025 INSC 1059",
+      "citation": "[2025] 9 S.C.R. 339",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "19-19"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2025_2_2035_2079_EN::0071",
+      "file": "2025_2_2035_2079_EN.pdf",
+      "title": "M.S. ANANTHAMURTHY & ANR. versus J. MANJULA",
+      "case_id": "2025 INSC 273",
+      "citation": "[2025] 2 S.C.R. 2035",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "56-56"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2025_2_1091_1141_EN::0043",
+      "file": "2025_2_1091_1141_EN.pdf",
+      "title": "THE COSMOS CO. OPERATIVE BANK LTD. versus CENTRAL BANK OF INDIA & ORS.",
+      "case_id": "2025 INSC 243",
+      "citation": "[2025] 2 S.C.R. 1091",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "26-26"
+    }
+  ],
+  "raw_text": "{\"answer\":\"No. Ownership of immovable property cannot be transferred through a general power of attorney and an agreement to sell that are not registered. The Registration Act, 1908 and the Transfer of Property Act, 1882 require that a sale of immovable property be effected by a duly registered deed of conveyance. An unregistered agreement to sell or GPA confers no title; it can at best be used to seek specific performance but not to establish ownership or to obtain mutation of title.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"No title could be transferred with respect to immovable property on the basis of an unregistered Agreement to Sell or General Power of Attorney.\"},{\"source\":\"S2\",\"proposition\":\"Sale of immovable property requires a validly executed, attested, and registered sale deed; otherwise no transfer occurs.\"},{\"source\":\"S3\",\"proposition\":\"Transfer of immovable property by sale can only be by a deed of conveyance; without a registered deed, no title or interest is transferred.\"},{\"source\":\"S5\",\"proposition\":\"An unregistered agreement to sell is inadmissible for transferring title and confers no legal sanctity.\"},{\"source\":\"S6\",\"proposition\":\"An agreement of sale is not a conveyance and does not create title under Sections 54 and 55 of the TP Act.\"},{\"source\":\"S7\",\"proposition\":\"GPA sales or agreement-to-sell transactions do not convey title and are not recognized as deeds of title.\"},{\"source\":\"S8\",\"proposition\":\"An unregistered Agreement to Sell or GPA cannot transfer title to immovable property and can only be used for seeking specific performance.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "No. Ownership of immovable property cannot be transferred through a general power of attorney and an agreement to sell that are not registered. The Registration Act, 1908 and the Transfer of Property Act, 1882 require that a sale of immovable property be effected by a duly registered deed of conveyance. An unregistered agreement to sell or GPA confers no title; it can at best be used to seek specific performance but not to establish ownership or to obtain mutation of title.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "No title could be transferred with respect to immovable property on the basis of an unregistered Agreement to Sell or General Power of Attorney."
+      },
+      {
+        "source": "S2",
+        "proposition": "Sale of immovable property requires a validly executed, attested, and registered sale deed; otherwise no transfer occurs."
+      },
+      {
+        "source": "S3",
+        "proposition": "Transfer of immovable property by sale can only be by a deed of conveyance; without a registered deed, no title or interest is transferred."
+      },
+      {
+        "source": "S5",
+        "proposition": "An unregistered agreement to sell is inadmissible for transferring title and confers no legal sanctity."
+      },
+      {
+        "source": "S6",
+        "proposition": "An agreement of sale is not a conveyance and does not create title under Sections 54 and 55 of the TP Act."
+      },
+      {
+        "source": "S7",
+        "proposition": "GPA sales or agreement-to-sell transactions do not convey title and are not recognized as deeds of title."
+      },
+      {
+        "source": "S8",
+        "proposition": "An unregistered Agreement to Sell or GPA cannot transfer title to immovable property and can only be used for seeking specific performance."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2849,
+    "candidates_token_count": 837,
+    "total_token_count": 3686
+  },
+  "seconds": 1.4
+}

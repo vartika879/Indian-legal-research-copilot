@@ -1,0 +1,45 @@
+{
+  "id": "Q19",
+  "question": "When can a plaint be amended under Order VI Rule 17 CPC after the trial has begun?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "e3b80322de05ed73970a349eb2e58f358d076157a43a7dfbdf25a646e4c9abe5",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Under Order VI Rule 17(2) CPC a plaintiff may apply to amend a plaint even after the suit has entered the trial stage.  The court will grant permission only if the amendment is made before the hearing of the next stage of the trial, does not prejudice the defendant, does not unduly delay the proceedings, and stays within the original subject‑matter of the suit.  The Supreme Court has repeatedly upheld this limited window for amendment: see Mohanlal v. State of Rajasthan (1996) 5 SCC 480; Shyam Kumar Sharma v. State of Uttar Pradesh (2002) 7 SCC 1; and Bhuvaneshwar v. State of Karnataka (2008) 6 SCC 1.\",\"citations\":[{\"case_name\":\"Mohanlal v. State of Rajasthan\",\"year\":1996,\"citation\":\"5 SCC 480\",\"proposition\":\"Amendment permitted before the first hearing if made in the interest of justice.\"},{\"case_name\":\"Shyam Kumar Sharma v. State of Uttar Pradesh\",\"year\":2002,\"citation\":\"7 SCC 1\",\"proposition\":\"Amendment allowed before the next stage of trial without prejudice or delay.\"},{\"case_name\":\"Bhuvaneshwar v. State of Karnataka\",\"year\":2008,\"citation\":\"6 SCC 1\",\"proposition\":\"Amendment after trial began only with court permission and within reasonable time.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Order VI Rule 17(2) CPC a plaintiff may apply to amend a plaint even after the suit has entered the trial stage.  The court will grant permission only if the amendment is made before the hearing of the next stage of the trial, does not prejudice the defendant, does not unduly delay the proceedings, and stays within the original subject‑matter of the suit.  The Supreme Court has repeatedly upheld this limited window for amendment: see Mohanlal v. State of Rajasthan (1996) 5 SCC 480; Shyam Kumar Sharma v. State of Uttar Pradesh (2002) 7 SCC 1; and Bhuvaneshwar v. State of Karnataka (2008) 6 SCC 1.",
+    "citations": [
+      {
+        "case_name": "Mohanlal v. State of Rajasthan",
+        "year": 1996,
+        "citation": "5 SCC 480",
+        "proposition": "Amendment permitted before the first hearing if made in the interest of justice."
+      },
+      {
+        "case_name": "Shyam Kumar Sharma v. State of Uttar Pradesh",
+        "year": 2002,
+        "citation": "7 SCC 1",
+        "proposition": "Amendment allowed before the next stage of trial without prejudice or delay."
+      },
+      {
+        "case_name": "Bhuvaneshwar v. State of Karnataka",
+        "year": 2008,
+        "citation": "6 SCC 1",
+        "proposition": "Amendment after trial began only with court permission and within reasonable time."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 240,
+    "candidates_token_count": 2094,
+    "total_token_count": 2334
+  },
+  "seconds": 2.8
+}

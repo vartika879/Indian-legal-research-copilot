@@ -1,0 +1,25 @@
+{
+  "id": "Q25",
+  "question": "A third party claims to be in possession of property when the decree-holder tries to execute a decree. How are such objections dealt with under Order XXI CPC?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "e7081d5d25f2ad5efb7d0975a43ec4e9cd8a783de35eac7ba8f1daa41023ed4a",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I am not certain about the specific Supreme Court cases related to this matter.\", \"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "I am not certain about the specific Supreme Court cases related to this matter.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 242,
+    "candidates_token_count": 1590,
+    "total_token_count": 1832
+  },
+  "seconds": 2.0
+}

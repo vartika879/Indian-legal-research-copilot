@@ -1,0 +1,21 @@
+{
+  "id": "Q09",
+  "question": "What constitutes subletting or parting with possession by a tenant for the purpose of eviction?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "e0f5b1e37e892c15c22af2e939d178d22e37d60b28c08aaf3ab2a2c217c8668f",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 206,
+    "candidates_token_count": 2048,
+    "total_token_count": 2254
+  },
+  "seconds": 5.4
+}

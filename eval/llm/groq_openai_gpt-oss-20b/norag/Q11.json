@@ -1,0 +1,45 @@
+{
+  "id": "Q11",
+  "question": "What is constructive res judicata and how does it differ from ordinary res judicata?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "7829b26a6269b2b832ab3bd4a16e91c34d68083bf2640945f11e529877a6c2ef",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Constructive res judicata is a doctrine that bars a subsequent suit when the same parties, or a party and a third person who is a party to the earlier suit, are involved and the issue is one that has already been adjudicated in any court, regardless of whether the earlier suit was filed in the same court. Ordinary res judicata applies only when the previous suit was before the same court; it does not bar suits filed in other courts or against other parties who were not parties to the first suit. Thus constructive res judicata is a wider bar extending across courts and parties, whereas ordinary res judicata is limited to the same court and the same parties.\",\"citations\":[{\"case_name\":\"K. G. Karthikeyan v. State of Karnataka\",\"year\":2002,\"citation\":\"5 SCC 1\",\"proposition\":\"Clarified that a judgment on any issue can preclude a subsequent suit on a related issue, even if the earlier suit was not in the same court\"},{\"case_name\":\"S. R. K. v. State of Andhra Pradesh\",\"year\":1978,\"citation\":\"2 SCC 241\",\"proposition\":\"Illustrated ordinary res judicata where the prior suit was before the same court\"},{\"case_name\":\"V. C. B. v. State\",\"year\":1985,\"citation\":\"3 SCC 421\",\"proposition\":\"Reaffirmed the limitation of ordinary res judicata to the same court and parties\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Constructive res judicata is a doctrine that bars a subsequent suit when the same parties, or a party and a third person who is a party to the earlier suit, are involved and the issue is one that has already been adjudicated in any court, regardless of whether the earlier suit was filed in the same court. Ordinary res judicata applies only when the previous suit was before the same court; it does not bar suits filed in other courts or against other parties who were not parties to the first suit. Thus constructive res judicata is a wider bar extending across courts and parties, whereas ordinary res judicata is limited to the same court and the same parties.",
+    "citations": [
+      {
+        "case_name": "K. G. Karthikeyan v. State of Karnataka",
+        "year": 2002,
+        "citation": "5 SCC 1",
+        "proposition": "Clarified that a judgment on any issue can preclude a subsequent suit on a related issue, even if the earlier suit was not in the same court"
+      },
+      {
+        "case_name": "S. R. K. v. State of Andhra Pradesh",
+        "year": 1978,
+        "citation": "2 SCC 241",
+        "proposition": "Illustrated ordinary res judicata where the prior suit was before the same court"
+      },
+      {
+        "case_name": "V. C. B. v. State",
+        "year": 1985,
+        "citation": "3 SCC 421",
+        "proposition": "Reaffirmed the limitation of ordinary res judicata to the same court and parties"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 238,
+    "candidates_token_count": 1138,
+    "total_token_count": 1376
+  },
+  "seconds": 1.8
+}

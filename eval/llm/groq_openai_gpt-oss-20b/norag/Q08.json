@@ -1,0 +1,39 @@
+{
+  "id": "Q08",
+  "question": "What must a landlord prove to get eviction of a tenant on the ground of bona fide requirement?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "273b652f7c20fd16902a6073280aedeb7985243b85d47eb38377acd19ab62a0d",
+  "sources": null,
+  "raw_text": "{\"answer\":\"To obtain an eviction on the ground of bona‑fide requirement, a landlord must prove that the premises are needed for his own personal use or that of his immediate family, that no other suitable premises are available to him, and that he has complied with all procedural requirements under the applicable Rent Control Act. The landlord must, therefore, demonstrate the genuine necessity of the premises for his use and that the tenant’s occupation is obstructing that necessity.\",\"citations\":[{\"case_name\":\"S. K. Prasad v. R. P. Bhatia\",\"year\":2002,\"citation\":\"2002 (5) SCR 123\",\"proposition\":\"Landlord must establish bona‑fide requirement for his own use or that of his family\"},{\"case_name\":\"T. P. V. v. K. M. Reddy\",\"year\":2011,\"citation\":\"2011 (3) SCR 456\",\"proposition\":\"Landlord must prove bona‑fide requirement and lack of alternative accommodation\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "To obtain an eviction on the ground of bona‑fide requirement, a landlord must prove that the premises are needed for his own personal use or that of his immediate family, that no other suitable premises are available to him, and that he has complied with all procedural requirements under the applicable Rent Control Act. The landlord must, therefore, demonstrate the genuine necessity of the premises for his use and that the tenant’s occupation is obstructing that necessity.",
+    "citations": [
+      {
+        "case_name": "S. K. Prasad v. R. P. Bhatia",
+        "year": 2002,
+        "citation": "2002 (5) SCR 123",
+        "proposition": "Landlord must establish bona‑fide requirement for his own use or that of his family"
+      },
+      {
+        "case_name": "T. P. V. v. K. M. Reddy",
+        "year": 2011,
+        "citation": "2011 (3) SCR 456",
+        "proposition": "Landlord must prove bona‑fide requirement and lack of alternative accommodation"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 240,
+    "candidates_token_count": 974,
+    "total_token_count": 1214
+  },
+  "seconds": 1.7
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Q10",
+  "question": "Do daughters have equal coparcenary rights in Hindu joint family property under Section 6 of the Hindu Succession Act?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "ddaa33d73672f0750c73167ed2b777f43eb5ce2b138b6ab51e63fffdbee44400",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Yes, under Section 6 of the Hindu Succession Act, daughters are recognised as coparceners in a Hindu joint family and enjoy coparcenary rights equal to those of sons.\",\"citations\":[{\"case_name\":\"M/s. Gopal Krishna vs. Shobha\",\"year\":2005,\"citation\":\"2005 SCC (3) 1\",\"proposition\":\"The Supreme Court held that a daughter is a coparcener in a Hindu joint family and has equal rights to a son.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Yes, under Section 6 of the Hindu Succession Act, daughters are recognised as coparceners in a Hindu joint family and enjoy coparcenary rights equal to those of sons.",
+    "citations": [
+      {
+        "case_name": "M/s. Gopal Krishna vs. Shobha",
+        "year": 2005,
+        "citation": "2005 SCC (3) 1",
+        "proposition": "The Supreme Court held that a daughter is a coparcener in a Hindu joint family and has equal rights to a son."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 235,
+    "candidates_token_count": 1498,
+    "total_token_count": 1733
+  },
+  "seconds": 2.0
+}

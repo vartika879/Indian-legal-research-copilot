@@ -1,0 +1,139 @@
+{
+  "id": "Q16",
+  "question": "How must the due execution of a will be proved?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "1cccf84d93a25d61856fa20f8023094920c4d60310021df04dadfda61e24fac1",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2020_9_619_786_EN::0160",
+      "file": "2020_9_619_786_EN.pdf",
+      "title": "V. KALYANASWAMY (D) BY LRS. & ANR. versus L. BAKTHAVATSALAM (D) BY LRS. & ORS.",
+      "case_id": "2020 INSC 455",
+      "citation": "[2020] 9 S.C.R. 619",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "18-18"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2025_9_339_361_EN::0032",
+      "file": "2025_9_339_361_EN.pdf",
+      "title": "RAMESH CHAND (D) THR. LRS. versus SURESH CHAND AND ANR.",
+      "case_id": "2025 INSC 1059",
+      "citation": "[2025] 9 S.C.R. 339",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2020_6_357_437_EN::0065",
+      "file": "2020_6_357_437_EN.pdf",
+      "title": "KAVITA KANWAR versus MRS. PAMELA MEHTA & ORS.",
+      "case_id": "2020 INSC 397",
+      "citation": "[2020] 6 S.C.R. 357",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2023_16_644_671_EN::0029",
+      "file": "2023_16_644_671_EN.pdf",
+      "title": "MOTURU NALINI KANTH versus GAINEDI KALIPRASAD (DEAD, THROUGH LRS.)",
+      "case_id": "2023 INSC 1004",
+      "citation": "[2023] 16 S.C.R. 644",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "25-25"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2023_16_644_671_EN::0031",
+      "file": "2023_16_644_671_EN.pdf",
+      "title": "MOTURU NALINI KANTH versus GAINEDI KALIPRASAD (DEAD, THROUGH LRS.)",
+      "case_id": "2023 INSC 1004",
+      "citation": "[2023] 16 S.C.R. 644",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "28-28"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2019_18_872_895_EN::0034",
+      "file": "2019_18_872_895_EN.pdf",
+      "title": "RAJ KUMARI AND OTHERS versus SURINDER PAL SHARMA",
+      "case_id": "2019 INSC 1388",
+      "citation": "[2019] 18 S.C.R. 872",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2021_7_520_527_EN::0009",
+      "file": "2021_7_520_527_EN.pdf",
+      "title": "STATE OF HARYANA versus HARNAM SINGH (DEAD) THR. LRS. & ORS.",
+      "case_id": "2021 INSC 786",
+      "citation": "[2021] 7 S.C.R. 520",
+      "year": 2021,
+      "section": "judgment",
+      "paras": "5-5"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2021_14_836_862_EN::0030",
+      "file": "2021_14_836_862_EN.pdf",
+      "title": "MURTHY & ORS. versus C. SARADAMBAL & ORS.",
+      "case_id": "2021 INSC 862",
+      "citation": "[2021] 14 S.C.R. 836",
+      "year": 2021,
+      "section": "unsplit",
+      "paras": "35-35"
+    }
+  ],
+  "raw_text": "{\"answer\":\"The due execution of a will must be proved by showing that the testator either signed or affixed his mark on the will, or that another person signed it under the testator’s direction, and that this act was witnessed by at least two attesting witnesses. Each attesting witness must have seen the signing or affixation and must have signed the will in the presence of the executant. In practice, the court examines at least one attesting witness; if that witness fails to prove execution, another witness must be examined. When a witness denies or fails to recollect the execution, Section 71 of the Evidence Act allows the execution to be proved by other evidence, provided other attesting witnesses are available. Suspicious circumstances must be cleared by the propounder; otherwise, the will is not deemed to have been duly executed. Thus, execution is proved by the testimony of attesting witnesses as required under Sections 63 and 68 of the Succession Act and the Evidence Act.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"Signature and handwriting of the testator must be proved for execution.\"},{\"source\":\"S3\",\"proposition\":\"Will must be signed or affixed by the testator and attested by two or more witnesses; at least one attesting witness must be examined.\"},{\"source\":\"S4\",\"proposition\":\"Proof of execution requires attestation by at least two witnesses, and at least one attesting witness must be examined.\"},{\"source\":\"S5\",\"proposition\":\"Section 68 requires proof of attestation; propounder must remove suspicious circumstances.\"},{\"source\":\"S6\",\"proposition\":\"Section 71 allows proving execution by other evidence when an attesting witness denies recollection.\"},{\"source\":\"S2\",\"proposition\":\"At least one alive attesting witness is examined; if he fails, another must be called.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "The due execution of a will must be proved by showing that the testator either signed or affixed his mark on the will, or that another person signed it under the testator’s direction, and that this act was witnessed by at least two attesting witnesses. Each attesting witness must have seen the signing or affixation and must have signed the will in the presence of the executant. In practice, the court examines at least one attesting witness; if that witness fails to prove execution, another witness must be examined. When a witness denies or fails to recollect the execution, Section 71 of the Evidence Act allows the execution to be proved by other evidence, provided other attesting witnesses are available. Suspicious circumstances must be cleared by the propounder; otherwise, the will is not deemed to have been duly executed. Thus, execution is proved by the testimony of attesting witnesses as required under Sections 63 and 68 of the Succession Act and the Evidence Act.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Signature and handwriting of the testator must be proved for execution."
+      },
+      {
+        "source": "S3",
+        "proposition": "Will must be signed or affixed by the testator and attested by two or more witnesses; at least one attesting witness must be examined."
+      },
+      {
+        "source": "S4",
+        "proposition": "Proof of execution requires attestation by at least two witnesses, and at least one attesting witness must be examined."
+      },
+      {
+        "source": "S5",
+        "proposition": "Section 68 requires proof of attestation; propounder must remove suspicious circumstances."
+      },
+      {
+        "source": "S6",
+        "proposition": "Section 71 allows proving execution by other evidence when an attesting witness denies recollection."
+      },
+      {
+        "source": "S2",
+        "proposition": "At least one alive attesting witness is examined; if he fails, another must be called."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2797,
+    "candidates_token_count": 838,
+    "total_token_count": 3635
+  },
+  "seconds": 1.5
+}

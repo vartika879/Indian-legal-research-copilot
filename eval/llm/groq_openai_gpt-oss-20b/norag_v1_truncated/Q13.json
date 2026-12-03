@@ -1,0 +1,25 @@
+{
+  "id": "Q13",
+  "question": "When can time spent in proceedings before a wrong forum be excluded under Section 14 of the Limitation Act?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "3f99cda8e62b5ce2e7eb7efca5ad20a8839a72ae200b2df878fb7fa0c5b0c1ed",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I do not have reliable citations to support an answer to this question.\",\"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "I do not have reliable citations to support an answer to this question.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 233,
+    "candidates_token_count": 1531,
+    "total_token_count": 1764
+  },
+  "seconds": 2.0
+}

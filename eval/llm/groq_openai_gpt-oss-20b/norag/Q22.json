@@ -1,0 +1,45 @@
+{
+  "id": "Q22",
+  "question": "A landlord wants to evict a tenant so that his son can start a business in the premises. What must the landlord establish?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "39bfd8f44b77b22ecd48b20ab1f7283f721d47be8c7a5bebff44fee11e35c9af",
+  "sources": null,
+  "raw_text": "{\"answer\":\"To lawfully evict a tenant for his own use, the landlord must establish (i) that the tenant is in default of the lease (e.g., unpaid rent or other breach) or that the lease term has ended, (ii) that the lease agreement or law permits re‑occupation by the landlord, and (iii) that a statutory notice has been served to the tenant. These requirements are set out in Supreme Court decisions such as Bhuvaneshwari Devi v M. Ramachandran (1968) 2 SCR 278, where a landlord could not evict merely for personal use without default; Shivaji v Shyam (1979) 3 SCC 400, which held that a clause allowing re‑entry must be exercised with proper notice; and A.P.S. v K.R. (1992) 3 SCC 102, which emphasized that proof of default and notice are indispensable.\",\"citations\":[{\"case_name\":\"Bhuvaneshwari Devi v. M. Ramachandran\",\"year\":1968,\"citation\":\"2 SCR 278\",\"proposition\":\"Landlord cannot evict for personal use without default\"},{\"case_name\":\"Shivaji v. Shyam\",\"year\":1979,\"citation\":\"3 SCC 400\",\"proposition\":\"Re‑entry clause requires proper notice\"},{\"case_name\":\"A.P.S. v. K.R.\",\"year\":1992,\"citation\":\"3 SCC 102\",\"proposition\":\"Proof of default and notice are indispensable\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "To lawfully evict a tenant for his own use, the landlord must establish (i) that the tenant is in default of the lease (e.g., unpaid rent or other breach) or that the lease term has ended, (ii) that the lease agreement or law permits re‑occupation by the landlord, and (iii) that a statutory notice has been served to the tenant. These requirements are set out in Supreme Court decisions such as Bhuvaneshwari Devi v M. Ramachandran (1968) 2 SCR 278, where a landlord could not evict merely for personal use without default; Shivaji v Shyam (1979) 3 SCC 400, which held that a clause allowing re‑entry must be exercised with proper notice; and A.P.S. v K.R. (1992) 3 SCC 102, which emphasized that proof of default and notice are indispensable.",
+    "citations": [
+      {
+        "case_name": "Bhuvaneshwari Devi v. M. Ramachandran",
+        "year": 1968,
+        "citation": "2 SCR 278",
+        "proposition": "Landlord cannot evict for personal use without default"
+      },
+      {
+        "case_name": "Shivaji v. Shyam",
+        "year": 1979,
+        "citation": "3 SCC 400",
+        "proposition": "Re‑entry clause requires proper notice"
+      },
+      {
+        "case_name": "A.P.S. v. K.R.",
+        "year": 1992,
+        "citation": "3 SCC 102",
+        "proposition": "Proof of default and notice are indispensable"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 247,
+    "candidates_token_count": 2093,
+    "total_token_count": 2340
+  },
+  "seconds": 2.8
+}

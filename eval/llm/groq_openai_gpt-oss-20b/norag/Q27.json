@@ -1,0 +1,26 @@
+{
+  "id": "Q27",
+  "question": "A gift deed was executed and registered but the donee never took possession. Is the gift valid under Section 122 of the Transfer of Property Act?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "6eb3f1feb05b3b8060f5c6ae88d60356eb7b1deb6d1f433a40cb9917a965380c",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I am not certain whether a registered gift deed is valid if the donee never takes possession, as Section 122(2) of the Transfer of Property Act may render it void. The Supreme Court has not expressly ruled on this specific scenario.\",\"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "I am not certain whether a registered gift deed is valid if the donee never takes possession, as Section 122(2) of the Transfer of Property Act may render it void. The Supreme Court has not expressly ruled on this specific scenario.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 251,
+    "candidates_token_count": 2052,
+    "total_token_count": 2303
+  },
+  "seconds": 2.7
+}

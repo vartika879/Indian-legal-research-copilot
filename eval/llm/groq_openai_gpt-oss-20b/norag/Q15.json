@@ -1,0 +1,26 @@
+{
+  "id": "Q15",
+  "question": "How do courts distinguish a mortgage by conditional sale from a sale with a buy-back agreement under Section 58(c) of the Transfer of Property Act?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "9d568050ce7451e23066cec01032d7f04c71a7a85529549080882bc718a2d3e6",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I don't know\",\"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "I don't know",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 251,
+    "candidates_token_count": 2112,
+    "total_token_count": 2363
+  },
+  "seconds": 4.9
+}

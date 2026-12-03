@@ -1,0 +1,139 @@
+{
+  "id": "Q03",
+  "question": "Is time the essence of the contract in agreements for sale of immovable property, and how does it affect specific performance?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "9942f54ff382d9850aa8fcbee8e3a50fbcf5eecb38780896a5b555ae6b636e1d",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2022_1_346_372_EN::0002",
+      "file": "2022_1_346_372_EN.pdf",
+      "title": "SHENBAGAM & ORS. versus KK RATHINAVEL",
+      "case_id": "2022 INSC 75",
+      "citation": "[2022] 1 S.C.R. 346",
+      "year": 2022,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2022_13_250_273_EN::0037",
+      "file": "2022_13_250_273_EN.pdf",
+      "title": "U.N. KRISHNAMURTHY (SINCE DECEASED) THR. LRS. versus A. M. KRISHNAMURTHY",
+      "case_id": "2022 INSC 714",
+      "citation": "[2022] 13 S.C.R. 250",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2022_1_346_372_EN::0013",
+      "file": "2022_1_346_372_EN.pdf",
+      "title": "SHENBAGAM & ORS. versus KK RATHINAVEL",
+      "case_id": "2022 INSC 75",
+      "citation": "[2022] 1 S.C.R. 346",
+      "year": 2022,
+      "section": "headnote",
+      "paras": "5-5"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2020_13_673_731_EN::0108",
+      "file": "2020_13_673_731_EN.pdf",
+      "title": "FERRODOUS ESTATES (PVT.) LTD. versus P. GOPIRATHNAM (DEAD) & ORS.",
+      "case_id": "2020 INSC 586",
+      "citation": "[2020] 13 S.C.R. 673",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "37-37"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2024_11_1099_1129_EN::0024",
+      "file": "2024_11_1099_1129_EN.pdf",
+      "title": "R. KANDASAMY (SINCE DEAD) & ORS. versus T.R.K. SARAWATHY & ANR.",
+      "case_id": "2024 INSC 884",
+      "citation": "[2024] 11 S.C.R. 1099",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "13-13"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2024_5_612_628_EN::0027",
+      "file": "2024_5_612_628_EN.pdf",
+      "title": "RAJESH KUMAR versus ANAND KUMAR & ORS.",
+      "case_id": "2024 INSC 444",
+      "citation": "[2024] 5 S.C.R. 612",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "14-14"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2020_13_673_731_EN::0103",
+      "file": "2020_13_673_731_EN.pdf",
+      "title": "FERRODOUS ESTATES (PVT.) LTD. versus P. GOPIRATHNAM (DEAD) & ORS.",
+      "case_id": "2020 INSC 586",
+      "citation": "[2020] 13 S.C.R. 673",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2023_3_244_281_EN::0070",
+      "file": "2023_3_244_281_EN.pdf",
+      "title": "C. HARIDASAN versus ANAPPATH PARAKKATTU VASUDEVA KURUP & OTHERS",
+      "case_id": "2023 INSC 37",
+      "citation": "[2023] 3 S.C.R. 244",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"In agreements for the sale of immovable property, the courts do not presume that time is the essence of the contract.  The Supreme Court has repeatedly held that time can be inferred only if the express terms, the nature of the property, or surrounding circumstances warrant a reasonable time for performance (S2, S5).  When parties specify a time‑limit, it is not automatically deemed the essence, but it becomes a factor in assessing the parties’ conduct.  In the modern context of rapidly escalating property prices, the Court has declined to grant specific performance when the purchaser delays beyond the agreed period, deeming it inequitable and unfair to the vendor (S4, S1, S3).  Thus, while time is not presumed to be the essence, the presence of a time‑limit, coupled with conduct and price escalation, can lead the Court to refuse specific performance or to order refund of consideration with interest (S6).\",\"citations\":[{\"source\":\"S2\",\"proposition\":\"No presumption that time is the essence of the contract; infers reasonable time from express terms, nature, circumstances.\"},{\"source\":\"S5\",\"proposition\":\"Reiterates no presumption of time being the essence; infers reasonable time under same conditions.\"},{\"source\":\"S6\",\"proposition\":\"Discusses limitation period and court's discretion regarding time‑limits in the contract.\"},{\"source\":\"S4\",\"proposition\":\"Shows courts deem specific performance inequitable when purchaser delays amid steep price increases.\"},{\"source\":\"S1\",\"proposition\":\"Illustrates refusal of specific performance due to delay and unfair benefit.\"},{\"source\":\"S3\",\"proposition\":\"Supports S1’s reasoning on conduct and price escalation.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "In agreements for the sale of immovable property, the courts do not presume that time is the essence of the contract.  The Supreme Court has repeatedly held that time can be inferred only if the express terms, the nature of the property, or surrounding circumstances warrant a reasonable time for performance (S2, S5).  When parties specify a time‑limit, it is not automatically deemed the essence, but it becomes a factor in assessing the parties’ conduct.  In the modern context of rapidly escalating property prices, the Court has declined to grant specific performance when the purchaser delays beyond the agreed period, deeming it inequitable and unfair to the vendor (S4, S1, S3).  Thus, while time is not presumed to be the essence, the presence of a time‑limit, coupled with conduct and price escalation, can lead the Court to refuse specific performance or to order refund of consideration with interest (S6).",
+    "citations": [
+      {
+        "source": "S2",
+        "proposition": "No presumption that time is the essence of the contract; infers reasonable time from express terms, nature, circumstances."
+      },
+      {
+        "source": "S5",
+        "proposition": "Reiterates no presumption of time being the essence; infers reasonable time under same conditions."
+      },
+      {
+        "source": "S6",
+        "proposition": "Discusses limitation period and court's discretion regarding time‑limits in the contract."
+      },
+      {
+        "source": "S4",
+        "proposition": "Shows courts deem specific performance inequitable when purchaser delays amid steep price increases."
+      },
+      {
+        "source": "S1",
+        "proposition": "Illustrates refusal of specific performance due to delay and unfair benefit."
+      },
+      {
+        "source": "S3",
+        "proposition": "Supports S1’s reasoning on conduct and price escalation."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2988,
+    "candidates_token_count": 631,
+    "total_token_count": 3619
+  },
+  "seconds": 1.1
+}

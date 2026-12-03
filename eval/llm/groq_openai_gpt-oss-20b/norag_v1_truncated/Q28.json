@@ -1,0 +1,21 @@
+{
+  "id": "Q28",
+  "question": "A family has used a pathway across a neighbour's land for more than twenty years. Can they claim an easement by prescription?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "695efa04e9de140c41d6463bba8219d2587d55cb72df6c1f31f91b47cc65919c",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 213,
+    "candidates_token_count": 2048,
+    "total_token_count": 2261
+  },
+  "seconds": 5.2
+}

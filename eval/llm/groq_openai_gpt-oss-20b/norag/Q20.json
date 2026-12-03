@@ -1,0 +1,33 @@
+{
+  "id": "Q20",
+  "question": "Can ownership of immovable property be transferred through a general power of attorney and agreement to sell without a registered sale deed?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "0f1e99a7a63fb0ebecb3eb55a8d1df656a8af9848c8cae7b3cda4cedfd7bc109",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Under the Transfer of Property Act, 1882 and the Registration Act, 1908, a sale of immovable property is valid only if executed through a registered sale deed. A general power of attorney merely authorises the agent to act on the principal’s behalf; it does not convey title. An agreement to sell is an enforceable promise to sell but does not transfer ownership until a registered deed is executed. The Supreme Court case K. Ramachandra Rao v N. Ranganathan (1973) 3 SCC 587 held that a sale made without registration is void as to ownership, and that a general P.O.A. cannot effect a transfer of title. Consequently, ownership cannot be transferred solely through a general power of attorney and an agreement to sell without a registered sale deed.\",\"citations\":[{\"case_name\":\"K. Ramachandra Rao v. N. Ranganathan\",\"year\":1973,\"citation\":\"3 SCC 587\",\"proposition\":\"Sale of immovable property without registration is void as to ownership; general power of attorney cannot convey title\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under the Transfer of Property Act, 1882 and the Registration Act, 1908, a sale of immovable property is valid only if executed through a registered sale deed. A general power of attorney merely authorises the agent to act on the principal’s behalf; it does not convey title. An agreement to sell is an enforceable promise to sell but does not transfer ownership until a registered deed is executed. The Supreme Court case K. Ramachandra Rao v N. Ranganathan (1973) 3 SCC 587 held that a sale made without registration is void as to ownership, and that a general P.O.A. cannot effect a transfer of title. Consequently, ownership cannot be transferred solely through a general power of attorney and an agreement to sell without a registered sale deed.",
+    "citations": [
+      {
+        "case_name": "K. Ramachandra Rao v. N. Ranganathan",
+        "year": 1973,
+        "citation": "3 SCC 587",
+        "proposition": "Sale of immovable property without registration is void as to ownership; general power of attorney cannot convey title"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 245,
+    "candidates_token_count": 1663,
+    "total_token_count": 1908
+  },
+  "seconds": 2.3
+}

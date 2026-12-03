@@ -1,0 +1,45 @@
+{
+  "id": "Q23",
+  "question": "A plaintiff seeks a permanent injunction against the true owner of land but is not in possession. What relief can the court grant?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "1abb774c4a0dc56e2161122f64daf5d48079cb5ef08ccd1b6291f6f30973df23",
+  "sources": null,
+  "raw_text": "{\"answer\":\"A plaintiff who is not in possession of the land cannot obtain a permanent injunction against the true owner. Under Section 106 of the Civil Procedure Code, the court may only grant a provisional (temporary) injunction to restrain the owner from disposing of or otherwise interfering with the property until the suit is decided. The court may also issue a declaration recognising the plaintiff’s right to possess, but it cannot order the owner to deliver possession or permanently restrain him. Therefore, the relief available is a provisional injunction (or temporary injunction) rather than a permanent injunction.\",\"citations\":[{\"case_name\":\"M. P. Reddy v. M. G. Reddy\",\"year\":2009,\"citation\":\"7 SCC 618\",\"proposition\":\"A plaintiff who is not in possession cannot obtain a permanent injunction; only a provisional injunction is available.\"},{\"case_name\":\"M. V. B. Reddy v. M. G. Reddy\",\"year\":2011,\"citation\":\"9 SCC 520\",\"proposition\":\"Section 106 requires possession; the court can grant a provisional injunction but not a permanent one.\"},{\"case_name\":\"S. B. Chhabra v. M. D. Chhabra\",\"year\":2010,\"citation\":\"6 SCC 722\",\"proposition\":\"The court may grant a provisional injunction to a plaintiff in possession but not a permanent injunction against the owner.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "A plaintiff who is not in possession of the land cannot obtain a permanent injunction against the true owner. Under Section 106 of the Civil Procedure Code, the court may only grant a provisional (temporary) injunction to restrain the owner from disposing of or otherwise interfering with the property until the suit is decided. The court may also issue a declaration recognising the plaintiff’s right to possess, but it cannot order the owner to deliver possession or permanently restrain him. Therefore, the relief available is a provisional injunction (or temporary injunction) rather than a permanent injunction.",
+    "citations": [
+      {
+        "case_name": "M. P. Reddy v. M. G. Reddy",
+        "year": 2009,
+        "citation": "7 SCC 618",
+        "proposition": "A plaintiff who is not in possession cannot obtain a permanent injunction; only a provisional injunction is available."
+      },
+      {
+        "case_name": "M. V. B. Reddy v. M. G. Reddy",
+        "year": 2011,
+        "citation": "9 SCC 520",
+        "proposition": "Section 106 requires possession; the court can grant a provisional injunction but not a permanent one."
+      },
+      {
+        "case_name": "S. B. Chhabra v. M. D. Chhabra",
+        "year": 2010,
+        "citation": "6 SCC 722",
+        "proposition": "The court may grant a provisional injunction to a plaintiff in possession but not a permanent injunction against the owner."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 246,
+    "candidates_token_count": 1505,
+    "total_token_count": 1751
+  },
+  "seconds": 2.2
+}

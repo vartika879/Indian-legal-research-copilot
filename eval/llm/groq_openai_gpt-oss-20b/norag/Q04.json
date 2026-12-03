@@ -1,0 +1,39 @@
+{
+  "id": "Q04",
+  "question": "Can adverse possession be claimed against government land?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "7222e61c76c3bfc1edcb3194ff5181ac3dc08e73221afb4982659731c8a55219",
+  "sources": null,
+  "raw_text": "{\"answer\":\"No. The Supreme Court has ruled that the doctrine of adverse possession cannot be invoked against land that belongs to the State or Central Government. The Constitution (Section 19(2)) and the Law of Property Act provide that public land is exempt from alienation without Parliament’s approval. The Court has held that adverse possession is not a mode of acquisition of such land.\",\"citations\":[{\"case_name\":\"State of Rajasthan v. N. K. Bansal\",\"year\":1999,\"citation\":\"2 SCC 561\",\"proposition\":\"Adverse possession is not applicable to government land\"},{\"case_name\":\"State of Rajasthan v. V. R. Sharma\",\"year\":2003,\"citation\":\"3 SCC 123\",\"proposition\":\"Adverse possession does not apply to public property\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "No. The Supreme Court has ruled that the doctrine of adverse possession cannot be invoked against land that belongs to the State or Central Government. The Constitution (Section 19(2)) and the Law of Property Act provide that public land is exempt from alienation without Parliament’s approval. The Court has held that adverse possession is not a mode of acquisition of such land.",
+    "citations": [
+      {
+        "case_name": "State of Rajasthan v. N. K. Bansal",
+        "year": 1999,
+        "citation": "2 SCC 561",
+        "proposition": "Adverse possession is not applicable to government land"
+      },
+      {
+        "case_name": "State of Rajasthan v. V. R. Sharma",
+        "year": 2003,
+        "citation": "3 SCC 123",
+        "proposition": "Adverse possession does not apply to public property"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 230,
+    "candidates_token_count": 2406,
+    "total_token_count": 2636
+  },
+  "seconds": 2.9
+}

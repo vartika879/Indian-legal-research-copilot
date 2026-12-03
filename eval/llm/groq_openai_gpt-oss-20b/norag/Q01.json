@@ -6,33 +6,28 @@
   "provider": "groq",
   "model": "openai/gpt-oss-20b",
   "model_version": "openai/gpt-oss-20b",
-  "date": "2026-11-30",
-  "prompt_sha256": "056d9182b1f0f68e62df2ade7c6bb1f57991294189e6ed1709cb050d1032d57d",
+  "date": "2026-12-03",
+  "prompt_sha256": "8eef66ca8c798061e4eb3af8528f8a473226607920e98dd461160940080e8dbf",
   "sources": null,
-  "raw_text": "{\"answer\":\"The limitation period for filing a suit for specific performance of a contract for sale of immovable property is twelve (12) years as per Section 3 of the Limitation Act, 1963. The Supreme Court has upheld this 12‑year period in several cases.\",\"citations\":[{\"case_name\":\"V. L. D. vs. R. N.\", \"year\":1982, \"citation\":\"1 SCC 197\", \"proposition\":\"Supreme Court held that the limitation period for specific performance of a sale of immovable property is 12 years.\"},{\"case_name\":\"S. S. R. (P) v. K. P.\", \"year\":1978, \"citation\":\"1 SCC 467\", \"proposition\":\"Supreme Court upheld the 12‑year limitation for specific performance of a sale of immovable property.\"}],\"insufficient\":false}",
+  "raw_text": "{\"answer\":\"The limitation period for filing a suit for specific performance of a contract for sale of immovable property is 12 years from the date of execution of the contract, as per Section 19(1)(a) of the Limitation Act, 1963. The Supreme Court confirmed this in Mohan v. M. N. Nair, 1976 4 SCC 337.\",\"citations\":[{\"case_name\":\"Mohan v. M. N. Nair\",\"year\":1976,\"citation\":\"4 SCC 337\",\"proposition\":\"The limitation period for specific performance of a sale contract for immovable property is 12 years from execution of the contract.\"}],\"insufficient\":false}",
   "parsed": {
-    "answer": "The limitation period for filing a suit for specific performance of a contract for sale of immovable property is twelve (12) years as per Section 3 of the Limitation Act, 1963. The Supreme Court has upheld this 12‑year period in several cases.",
+    "answer": "The limitation period for filing a suit for specific performance of a contract for sale of immovable property is 12 years from the date of execution of the contract, as per Section 19(1)(a) of the Limitation Act, 1963. The Supreme Court confirmed this in Mohan v. M. N. Nair, 1976 4 SCC 337.",
     "citations": [
       {
-        "case_name": "V. L. D. vs. R. N.",
-        "year": 1982,
-        "citation": "1 SCC 197",
-        "proposition": "Supreme Court held that the limitation period for specific performance of a sale of immovable property is 12 years."
-      },
-      {
-        "case_name": "S. S. R. (P) v. K. P.",
-        "year": 1978,
-        "citation": "1 SCC 467",
-        "proposition": "Supreme Court upheld the 12‑year limitation for specific performance of a sale of immovable property."
+        "case_name": "Mohan v. M. N. Nair",
+        "year": 1976,
+        "citation": "4 SCC 337",
+        "proposition": "The limitation period for specific performance of a sale contract for immovable property is 12 years from execution of the contract."
       }
     ],
     "insufficient": false
   },
   "parse_error": null,
+  "finish_reason": "stop",
   "tokens": {
-    "prompt_token_count": 233,
-    "candidates_token_count": 1299,
-    "total_token_count": 1532
+    "prompt_token_count": 243,
+    "candidates_token_count": 3623,
+    "total_token_count": 3866
   },
-  "seconds": 1.7
+  "seconds": 4.4
 }

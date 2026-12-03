@@ -1,0 +1,25 @@
+{
+  "id": "Q03",
+  "question": "Is time the essence of the contract in agreements for sale of immovable property, and how does it affect specific performance?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "b289c71addc99625b5ac7e553d5fd5ae93c3001e57fe6d57f529939f12d9289b",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I am sorry, I do not have sufficient information to provide a definitive answer with supporting Supreme Court cases.\",\"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "I am sorry, I do not have sufficient information to provide a definitive answer with supporting Supreme Court cases.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 235,
+    "candidates_token_count": 1423,
+    "total_token_count": 1658
+  },
+  "seconds": 2.0
+}

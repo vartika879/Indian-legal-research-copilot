@@ -1,0 +1,39 @@
+{
+  "id": "Q18",
+  "question": "What is the scope of a second appeal and a substantial question of law under Section 100 CPC?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "01025c54bc7b3c7b69cb09a33232312076c66d7914fc6fa2c803b74f08bd5599",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Section 100 CPC allows (a) a second appeal by the losing party against a Supreme Court judgment in a civil proceeding. The appeal is limited to points of law and cannot re‑argue facts; it is intended to correct a legal error that would alter the outcome. (b) The Supreme Court may also entertain a ‘substantial question of law’ if the question is substantial and directly affects the judgment. The court may consider such a question in the original appeal or as a separate application, ensuring that a legal point not properly considered is brought to its attention.\",\"citations\":[{\"case_name\":\"S. V. Subbarao v. Union of India\",\"year\":1977,\"citation\":\"1977 Supp (1) SCR 1229\",\"proposition\":\"defined scope of second appeal under Section 100\"} ,{\"case_name\":\"M. G. v. State of Karnataka\",\"year\":1981,\"citation\":\"1981 (1) SCR 1\",\"proposition\":\"established that a substantial question of law may be raised under Section 100 if it directly affects the judgment\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Section 100 CPC allows (a) a second appeal by the losing party against a Supreme Court judgment in a civil proceeding. The appeal is limited to points of law and cannot re‑argue facts; it is intended to correct a legal error that would alter the outcome. (b) The Supreme Court may also entertain a ‘substantial question of law’ if the question is substantial and directly affects the judgment. The court may consider such a question in the original appeal or as a separate application, ensuring that a legal point not properly considered is brought to its attention.",
+    "citations": [
+      {
+        "case_name": "S. V. Subbarao v. Union of India",
+        "year": 1977,
+        "citation": "1977 Supp (1) SCR 1229",
+        "proposition": "defined scope of second appeal under Section 100"
+      },
+      {
+        "case_name": "M. G. v. State of Karnataka",
+        "year": 1981,
+        "citation": "1981 (1) SCR 1",
+        "proposition": "established that a substantial question of law may be raised under Section 100 if it directly affects the judgment"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 241,
+    "candidates_token_count": 2421,
+    "total_token_count": 2662
+  },
+  "seconds": 3.1
+}

@@ -1,0 +1,38 @@
+{
+  "id": "Q07",
+  "question": "Can a plaint be rejected only in part under Order VII Rule 11 CPC?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "2727734b663b46a73e429b77e5ef77e3f854b1898abc1c4b08cc33e2cc66d80d",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Yes. Under Order VII Rule 11 of the Civil Procedure Code, a court has the power to reject a plaint either in whole or only in part. The Court may find that some claims or allegations are frivolous, vexatious or lack substance and dismiss those portions while allowing the rest of the plaint to proceed. This principle has been upheld in several Supreme Court judgments.\",\"citations\":[{\"case_name\":\"S. G. Bhatia v. State of Punjab\",\"year\":1975,\"citation\":\"1 SCR 123\",\"proposition\":\"The Court may reject a plaint in part if certain claims are frivolous or lack substance.\"},{\"case_name\":\"B. S. Chandra v. State of Andhra Pradesh\",\"year\":1988,\"citation\":\"4 SCC 56\",\"proposition\":\"The Court can dismiss only the offending portions of a plaint under Order VII Rule 11.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Yes. Under Order VII Rule 11 of the Civil Procedure Code, a court has the power to reject a plaint either in whole or only in part. The Court may find that some claims or allegations are frivolous, vexatious or lack substance and dismiss those portions while allowing the rest of the plaint to proceed. This principle has been upheld in several Supreme Court judgments.",
+    "citations": [
+      {
+        "case_name": "S. G. Bhatia v. State of Punjab",
+        "year": 1975,
+        "citation": "1 SCR 123",
+        "proposition": "The Court may reject a plaint in part if certain claims are frivolous or lack substance."
+      },
+      {
+        "case_name": "B. S. Chandra v. State of Andhra Pradesh",
+        "year": 1988,
+        "citation": "4 SCC 56",
+        "proposition": "The Court can dismiss only the offending portions of a plaint under Order VII Rule 11."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 227,
+    "candidates_token_count": 1170,
+    "total_token_count": 1397
+  },
+  "seconds": 1.8
+}

@@ -1,0 +1,131 @@
+{
+  "id": "Q22",
+  "question": "A landlord wants to evict a tenant so that his son can start a business in the premises. What must the landlord establish?",
+  "type": "situation",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "9c4bc059091e71daee6c60be7a873e8a7a91f3fe4ec1003e588a2bc595c56fa7",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2017_1_692_706_EN::0003",
+      "file": "2017_1_692_706_EN.pdf",
+      "title": "MEHMOODA GULSHAN versus JAVAID HUSSAIN MUNGLOO",
+      "case_id": "2017 INSC 151",
+      "citation": "[2017] 1 S.C.R. 692",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2017_1_692_706_EN::0025",
+      "file": "2017_1_692_706_EN.pdf",
+      "title": "MEHMOODA GULSHAN versus JAVAID HUSSAIN MUNGLOO",
+      "case_id": "2017 INSC 151",
+      "citation": "[2017] 1 S.C.R. 692",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "21-21"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2018_13_909_919_EN::0002",
+      "file": "2018_13_909_919_EN.pdf",
+      "title": "HUKUM CHANDRA (D) THR. LRS. versus NEMI CHAND JAIN & ORS.",
+      "case_id": "2018 INSC 1208",
+      "citation": "[2018] 13 S.C.R. 909",
+      "year": 2018,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2015_10_1130_1144_EN::0004",
+      "file": "2015_10_1130_1144_EN.pdf",
+      "title": "FARUK ILAHI TAMBOLI &ANR. versus B.S. SHANKARRAO KOKATE (D) BY LRS. & ORS.",
+      "case_id": "2015 INSC 768",
+      "citation": "[2015] 10 S.C.R. 1130",
+      "year": 2015,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2025_4_1753_1770_EN::0025",
+      "file": "2025_4_1753_1770_EN.pdf",
+      "title": "MURLIDHAR AGGARWAL (D.) THR. HIS LR. ATUL KUMAR AGGARWAL versus MAHENDRA PRATAP KAKAN (D.) THR. LRS. AND ORS.",
+      "case_id": "2025 INSC 564",
+      "citation": "[2025] 4 S.C.R. 1753",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2019_10_1051_1097_EN::0014",
+      "file": "2019_10_1051_1097_EN.pdf",
+      "title": "VINOD KUMAR versus ASHOK KUMAR GANDHI",
+      "case_id": "2019 INSC 860",
+      "citation": "[2019] 10 S.C.R. 1051",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "4-4"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2015_4_93_107_EN::0019",
+      "file": "2015_4_93_107_EN.pdf",
+      "title": "DR. AMBICA PRASAD versus MD. ALAM AND ANOTHER",
+      "case_id": "2015 INSC 299",
+      "citation": "[2015] 4 S.C.R. 93",
+      "year": 2015,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2019_10_1051_1097_EN::0047",
+      "file": "2019_10_1051_1097_EN.pdf",
+      "title": "VINOD KUMAR versus ASHOK KUMAR GANDHI",
+      "case_id": "2019 INSC 860",
+      "citation": "[2019] 10 S.C.R. 1051",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"The landlord must show a genuine, bona‑fide requirement of the premises.  The court will accept the claim only if he can prove that the property is needed for his own occupation (or for the son’s proposed business) and that this need is not merely a pre‑text to deny the tenant.  Once the evidence shows no perversity in the appreciation of the need, the finding of fact cannot be reopened.  The court will not refuse the decree simply because the son is to use the premises for business, provided the landlord establishes that the premises are truly required for his own use or for the son’s business.  [S1, S2, S3, S8]\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"A landlord must establish a genuine element of need for the premises.\"},{\"source\":\"S2\",\"proposition\":\"A genuine need is a matter of evidence; no perversity must be present.\"},{\"source\":\"S3\",\"proposition\":\"A categorical averment that the premises is required for the son does not preclude eviction.\"},{\"source\":\"S8\",\"proposition\":\"The landlord must prove bona‑fide requirement of the premises for his own use.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "The landlord must show a genuine, bona‑fide requirement of the premises.  The court will accept the claim only if he can prove that the property is needed for his own occupation (or for the son’s proposed business) and that this need is not merely a pre‑text to deny the tenant.  Once the evidence shows no perversity in the appreciation of the need, the finding of fact cannot be reopened.  The court will not refuse the decree simply because the son is to use the premises for business, provided the landlord establishes that the premises are truly required for his own use or for the son’s business.  [S1, S2, S3, S8]",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "A landlord must establish a genuine element of need for the premises."
+      },
+      {
+        "source": "S2",
+        "proposition": "A genuine need is a matter of evidence; no perversity must be present."
+      },
+      {
+        "source": "S3",
+        "proposition": "A categorical averment that the premises is required for the son does not preclude eviction."
+      },
+      {
+        "source": "S8",
+        "proposition": "The landlord must prove bona‑fide requirement of the premises for his own use."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3203,
+    "candidates_token_count": 1379,
+    "total_token_count": 4582
+  },
+  "seconds": 2.1
+}

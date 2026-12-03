@@ -1,0 +1,21 @@
+{
+  "id": "Q19",
+  "question": "When can a plaint be amended under Order VI Rule 17 CPC after the trial has begun?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "710dac0f6e6430e89710b8fff13d8cedfae606a8fbe1192c85fde761936e2dd4",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 206,
+    "candidates_token_count": 2048,
+    "total_token_count": 2254
+  },
+  "seconds": 5.4
+}

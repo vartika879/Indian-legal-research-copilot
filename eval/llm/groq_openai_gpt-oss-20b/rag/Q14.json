@@ -1,0 +1,135 @@
+{
+  "id": "Q14",
+  "question": "What is the legal effect of an unregistered agreement to sell on title to immovable property?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "7804c02017abf83c9b65d75eb159103f6f1a315b18c1c1d21df5a8fec78fee21",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2023_2_834_845_EN::0011",
+      "file": "2023_2_834_845_EN.pdf",
+      "title": "R. HEMALATHA versus KASHTHURI",
+      "case_id": "2023 INSC 336",
+      "citation": "[2023] 2 S.C.R. 834",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2023_15_590_596_EN::0002",
+      "file": "2023_15_590_596_EN.pdf",
+      "title": "SHAKEEL AHMED versus SYED AKHLAQ HUSSAIN",
+      "case_id": "2023 INSC 1016",
+      "citation": "[2023] 15 S.C.R. 590",
+      "year": 2023,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2025_7_190_215_EN::0008",
+      "file": "2025_7_190_215_EN.pdf",
+      "title": "VINOD INFRA DEVELOPERS LTD. versus MAHAVEER LUNIA & ORS.",
+      "case_id": "2025 INSC 772",
+      "citation": "[2025] 7 S.C.R. 190",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2023_2_834_845_EN::0010",
+      "file": "2023_2_834_845_EN.pdf",
+      "title": "R. HEMALATHA versus KASHTHURI",
+      "case_id": "2023 INSC 336",
+      "citation": "[2023] 2 S.C.R. 834",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2025_5_94_127_EN::0030",
+      "file": "2025_5_94_127_EN.pdf",
+      "title": "THE CORRESPONDENCE, RBANMS EDUCATIONAL INSTITUTION versus B. GUNASHEKAR & ANOTHER",
+      "case_id": "2025 INSC 490",
+      "citation": "[2025] 5 S.C.R. 94",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2023_15_590_596_EN::0011",
+      "file": "2023_15_590_596_EN.pdf",
+      "title": "SHAKEEL AHMED versus SYED AKHLAQ HUSSAIN",
+      "case_id": "2023 INSC 1016",
+      "citation": "[2023] 15 S.C.R. 590",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "10-10"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2025_7_190_215_EN::0033",
+      "file": "2025_7_190_215_EN.pdf",
+      "title": "VINOD INFRA DEVELOPERS LTD. versus MAHAVEER LUNIA & ORS.",
+      "case_id": "2025 INSC 772",
+      "citation": "[2025] 7 S.C.R. 190",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "53-53"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2025_5_2515_2533_EN::0001",
+      "file": "2025_5_2515_2533_EN.pdf",
+      "title": "MAHNOOR FATIMA IMRAN & ORS. versus M/S VISWESWARA INFRASTRUCTURE PVT LTD. & ORS.",
+      "case_id": "2025 INSC 646",
+      "citation": "[2025] 5 S.C.R. 2515",
+      "year": 2025,
+      "section": "headnote",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"An unregistered agreement to sell immovable property cannot convey title or any interest in that property. It is inadmissible as evidence for a transfer of title, and it does not create a legally enforceable right over the property. Only a registered sale deed can effect a transfer of title. The Agreement, if unregistered, has no sanctity for establishing ownership.\",\"citations\":[{\"source\":\"S2\",\"proposition\":\"No title could be transferred on an unregistered Agreement to Sell.\"},{\"source\":\"S3\",\"proposition\":\"An unregistered agreement to sell is inadmissible in evidence for transferring title.\"},{\"source\":\"S5\",\"proposition\":\"An agreement for sale does not create an interest in immovable property; title requires a registered deed.\"},{\"source\":\"S6\",\"proposition\":\"Unregistered Agreement to Sell cannot confer title; Registration Act provides no right.\"},{\"source\":\"S7\",\"proposition\":\"Unregistered agreement cannot create or convey any right, title or interest under Section 54.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "An unregistered agreement to sell immovable property cannot convey title or any interest in that property. It is inadmissible as evidence for a transfer of title, and it does not create a legally enforceable right over the property. Only a registered sale deed can effect a transfer of title. The Agreement, if unregistered, has no sanctity for establishing ownership.",
+    "citations": [
+      {
+        "source": "S2",
+        "proposition": "No title could be transferred on an unregistered Agreement to Sell."
+      },
+      {
+        "source": "S3",
+        "proposition": "An unregistered agreement to sell is inadmissible in evidence for transferring title."
+      },
+      {
+        "source": "S5",
+        "proposition": "An agreement for sale does not create an interest in immovable property; title requires a registered deed."
+      },
+      {
+        "source": "S6",
+        "proposition": "Unregistered Agreement to Sell cannot confer title; Registration Act provides no right."
+      },
+      {
+        "source": "S7",
+        "proposition": "Unregistered agreement cannot create or convey any right, title or interest under Section 54."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2902,
+    "candidates_token_count": 395,
+    "total_token_count": 3297
+  },
+  "seconds": 1.1
+}

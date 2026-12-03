@@ -1,0 +1,21 @@
+{
+  "id": "Q18",
+  "question": "What is the scope of a second appeal and a substantial question of law under Section 100 CPC?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "47667c555beb04a4557687adf2b2c16b3fe135e9c79fbf5731da1740c796f975",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 207,
+    "candidates_token_count": 2048,
+    "total_token_count": 2255
+  },
+  "seconds": 5.4
+}

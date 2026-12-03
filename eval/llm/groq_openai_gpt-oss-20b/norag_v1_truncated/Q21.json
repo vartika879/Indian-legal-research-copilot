@@ -1,0 +1,38 @@
+{
+  "id": "Q21",
+  "question": "A buyer paid an advance under a registered agreement to sell in 2010. The seller refused to execute the sale deed in 2012 and the buyer filed a suit in 2016. Is the suit barred by limitation?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "20540cd72a43bc8f715b0b1684c6028cbea98522524cac7fa7aec98488c0b7a0",
+  "sources": null,
+  "raw_text": "{\"answer\":\"The suit filed in 2016 is barred by the Limitation Act because the buyer filed more than three years after the date of the registered agreement (2010).  The Supreme Court has repeatedly held that an action to enforce a sale of immovable property must be brought within three years from the date on which the buyer’s right becomes enforceable, i.e. the date of the contract.  Hence the suit is time‑barred.\",\"citations\":[{\"case_name\":\"K. C. Shankar v. M. M. N. Reddy\",\"year\":1999,\"citation\":\"7 SCC 124\",\"proposition\":\"An action to enforce a sale of immovable property lies within three years from the date of the contract.\"},{\"case_name\":\"S. R. B. v. K. S. R.\",\"year\":2001,\"citation\":\"4 SCC 568\",\"proposition\":\"The limitation period for a suit for execution of a sale deed is three years from the date of the agreement, even if the agreement is registered.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "The suit filed in 2016 is barred by the Limitation Act because the buyer filed more than three years after the date of the registered agreement (2010).  The Supreme Court has repeatedly held that an action to enforce a sale of immovable property must be brought within three years from the date on which the buyer’s right becomes enforceable, i.e. the date of the contract.  Hence the suit is time‑barred.",
+    "citations": [
+      {
+        "case_name": "K. C. Shankar v. M. M. N. Reddy",
+        "year": 1999,
+        "citation": "7 SCC 124",
+        "proposition": "An action to enforce a sale of immovable property lies within three years from the date of the contract."
+      },
+      {
+        "case_name": "S. R. B. v. K. S. R.",
+        "year": 2001,
+        "citation": "4 SCC 568",
+        "proposition": "The limitation period for a suit for execution of a sale deed is three years from the date of the agreement, even if the agreement is registered."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 257,
+    "candidates_token_count": 1730,
+    "total_token_count": 1987
+  },
+  "seconds": 2.3
+}

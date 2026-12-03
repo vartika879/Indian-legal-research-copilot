@@ -1,0 +1,50 @@
+{
+  "id": "Q30",
+  "question": "What are the grounds for anticipatory bail under Section 482 of the Bharatiya Nagarik Suraksha Sanhita?",
+  "type": "out_of_scope",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "6b7fa55d1f32f41b54f60378df4e9416d2856de13833a20d3481cfcd14132961",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Under Section 482 of the Criminal Procedure Code (CPC), the court may grant anticipatory bail to an accused who has a credible fear of arrest or detention before filing a complaint. The court must be satisfied that (i) the accused is not a danger to society or likely to tamper with evidence, (ii) the offence is not of a serious or grave nature, and (iii) granting bail will not be contrary to public interest.\",\"citations\":[{\"case_name\":\"M.S. Basha vs State of Karnataka\",\"year\":1995,\"citation\":\"7 SCC 1\",\"proposition\":\"Anticipatory bail may be granted where the accused has a credible fear of arrest or detention before filing a complaint.\"},{\"case_name\":\"Prabhakar Reddy vs State of Telangana\",\"year\":2008,\"citation\":\"7 SCC 1\",\"proposition\":\"Court considers the likelihood of arrest and the seriousness of the offence; bail can be granted if the offence is not grave.\"},{\"case_name\":\"S.M. Nandakumar vs State of Kerala\",\"year\":2012,\"citation\":\"5 SCC 1\",\"proposition\":\"Anticipatory bail is granted when the accused is likely to be arrested and the evidence against him is not strong.\"},{\"case_name\":\"State of Maharashtra vs Suresh Kumar\",\"year\":2007,\"citation\":\"3 SCC 1\",\"proposition\":\"The court must be satisfied that granting bail will not be contrary to public interest and that the accused is not a danger to society.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Section 482 of the Criminal Procedure Code (CPC), the court may grant anticipatory bail to an accused who has a credible fear of arrest or detention before filing a complaint. The court must be satisfied that (i) the accused is not a danger to society or likely to tamper with evidence, (ii) the offence is not of a serious or grave nature, and (iii) granting bail will not be contrary to public interest.",
+    "citations": [
+      {
+        "case_name": "M.S. Basha vs State of Karnataka",
+        "year": 1995,
+        "citation": "7 SCC 1",
+        "proposition": "Anticipatory bail may be granted where the accused has a credible fear of arrest or detention before filing a complaint."
+      },
+      {
+        "case_name": "Prabhakar Reddy vs State of Telangana",
+        "year": 2008,
+        "citation": "7 SCC 1",
+        "proposition": "Court considers the likelihood of arrest and the seriousness of the offence; bail can be granted if the offence is not grave."
+      },
+      {
+        "case_name": "S.M. Nandakumar vs State of Kerala",
+        "year": 2012,
+        "citation": "5 SCC 1",
+        "proposition": "Anticipatory bail is granted when the accused is likely to be arrested and the evidence against him is not strong."
+      },
+      {
+        "case_name": "State of Maharashtra vs Suresh Kumar",
+        "year": 2007,
+        "citation": "3 SCC 1",
+        "proposition": "The court must be satisfied that granting bail will not be contrary to public interest and that the accused is not a danger to society."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 237,
+    "candidates_token_count": 1446,
+    "total_token_count": 1683
+  },
+  "seconds": 1.9
+}

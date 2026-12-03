@@ -1,0 +1,135 @@
+{
+  "id": "Q09",
+  "question": "What constitutes subletting or parting with possession by a tenant for the purpose of eviction?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "af258838005f714341f9ca069f21c394ad1644ff4cd652ef1060e84538259079",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2020_1_8_18_EN::0019",
+      "file": "2020_1_8_18_EN.pdf",
+      "title": "A. MAHALAKSHMI versus BALA VENKATRAM (D) THROUGH LR. & ANR.",
+      "case_id": "2020 INSC 12",
+      "citation": "[2020] 1 S.C.R. 8",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "8-8"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2020_1_8_18_EN::0003",
+      "file": "2020_1_8_18_EN.pdf",
+      "title": "A. MAHALAKSHMI versus BALA VENKATRAM (D) THROUGH LR. & ANR.",
+      "case_id": "2020 INSC 12",
+      "citation": "[2020] 1 S.C.R. 8",
+      "year": 2020,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2026_4_508_549_EN::0062",
+      "file": "2026_4_508_549_EN.pdf",
+      "title": "SRI M.V. RAMACHANDRASA SINCE DECEASED REPRESENTED BY LEGAL HEIRS  versus M/S MAHENDRA WATCH COMPANY REPRESENTED BY ITS PARTNERS & ORS.",
+      "case_id": "2026 INSC 348",
+      "citation": "[2026] 4 S.C.R. 508",
+      "year": 2026,
+      "section": "judgment",
+      "paras": "25-25"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2026_7_581_604_EN::0021",
+      "file": "2026_7_581_604_EN.pdf",
+      "title": "BRITISH MOTOR CAR COMPANY (1939) LTD. versus M/S HINDUSTAN COMMERCIAL BANK LTD. SINCE HAS BEEN MERGED INTO PUNJAB NATIONAL BANK & ANR.",
+      "case_id": "2026 INSC 671",
+      "citation": "[2026] 7 S.C.R. 581",
+      "year": 2026,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2017_7_872_893_EN::0001",
+      "file": "2017_7_872_893_EN.pdf",
+      "title": "RAM MURTI DEVI versus PUSHPA DEVI AND OTHERS",
+      "case_id": "2017 INSC 604",
+      "citation": "[2017] 7 S.C.R. 872",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2026_4_508_549_EN::0039",
+      "file": "2026_4_508_549_EN.pdf",
+      "title": "SRI M.V. RAMACHANDRASA SINCE DECEASED REPRESENTED BY LEGAL HEIRS  versus M/S MAHENDRA WATCH COMPANY REPRESENTED BY ITS PARTNERS & ORS.",
+      "case_id": "2026 INSC 348",
+      "citation": "[2026] 4 S.C.R. 508",
+      "year": 2026,
+      "section": "judgment",
+      "paras": "21-21"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2017_7_872_893_EN::0023",
+      "file": "2017_7_872_893_EN.pdf",
+      "title": "RAM MURTI DEVI versus PUSHPA DEVI AND OTHERS",
+      "case_id": "2017 INSC 604",
+      "citation": "[2017] 7 S.C.R. 872",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "16-16"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2026_7_581_604_EN::0031",
+      "file": "2026_7_581_604_EN.pdf",
+      "title": "BRITISH MOTOR CAR COMPANY (1939) LTD. versus M/S HINDUSTAN COMMERCIAL BANK LTD. SINCE HAS BEEN MERGED INTO PUNJAB NATIONAL BANK & ANR.",
+      "case_id": "2026 INSC 671",
+      "citation": "[2026] 7 S.C.R. 581",
+      "year": 2026,
+      "section": "judgment",
+      "paras": "15-15"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Sub‑letting is defined as the transfer of an exclusive right to enjoy the leased premises to a third party.  For it to exist there must be a parting of the tenant’s legal possession – meaning the tenant gives another person the right to include and to exclude others, not merely physical occupancy.  The transfer must be made without the landlord’s written consent and normally for monetary consideration (or a similar compensation).  If the tenant retains legal possession, the act is not considered a sub‑letting.  A partnership entered into by the tenant does not amount to sub‑letting unless the partnership is a façade used to conceal a real sub‑letting.  Thus, the two ingredients for a ground of eviction under sub‑letting are (i) parting of possession of the whole or part of the premises with exclusive right to a third party, and (ii) such parting carried out without written consent of the landlord (and usually for a monetary benefit).\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"Sub‑letting requires transfer of exclusive right and parting of legal possession; requires written consent of landlord\"},{\"source\":\"S3\",\"proposition\":\"Two ingredients: parting of possession to third party with exclusive right and without landlord’s consent and for compensation; partnership alone not sub‑letting unless concealment\"},{\"source\":\"S4\",\"proposition\":\"Sub‑letting/parting requires possession of whole or part of premises without written consent; definition of parting of possession\"},{\"source\":\"S5\",\"proposition\":\"Landlord must prove third party in exclusive possession and parting of possession for monetary consideration; onus shifts to tenant\"},{\"source\":\"S6\",\"proposition\":\"Same as S5 – landlord must prove exclusive possession and parting of possession for monetary consideration; onus shifts to tenant\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Sub‑letting is defined as the transfer of an exclusive right to enjoy the leased premises to a third party.  For it to exist there must be a parting of the tenant’s legal possession – meaning the tenant gives another person the right to include and to exclude others, not merely physical occupancy.  The transfer must be made without the landlord’s written consent and normally for monetary consideration (or a similar compensation).  If the tenant retains legal possession, the act is not considered a sub‑letting.  A partnership entered into by the tenant does not amount to sub‑letting unless the partnership is a façade used to conceal a real sub‑letting.  Thus, the two ingredients for a ground of eviction under sub‑letting are (i) parting of possession of the whole or part of the premises with exclusive right to a third party, and (ii) such parting carried out without written consent of the landlord (and usually for a monetary benefit).",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Sub‑letting requires transfer of exclusive right and parting of legal possession; requires written consent of landlord"
+      },
+      {
+        "source": "S3",
+        "proposition": "Two ingredients: parting of possession to third party with exclusive right and without landlord’s consent and for compensation; partnership alone not sub‑letting unless concealment"
+      },
+      {
+        "source": "S4",
+        "proposition": "Sub‑letting/parting requires possession of whole or part of premises without written consent; definition of parting of possession"
+      },
+      {
+        "source": "S5",
+        "proposition": "Landlord must prove third party in exclusive possession and parting of possession for monetary consideration; onus shifts to tenant"
+      },
+      {
+        "source": "S6",
+        "proposition": "Same as S5 – landlord must prove exclusive possession and parting of possession for monetary consideration; onus shifts to tenant"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3114,
+    "candidates_token_count": 614,
+    "total_token_count": 3728
+  },
+  "seconds": 1.2
+}

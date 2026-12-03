@@ -1,0 +1,21 @@
+{
+  "id": "Q06",
+  "question": "When can a plaint be rejected under Order VII Rule 11 of the Code of Civil Procedure?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "2af7525ab2c3f1c7e5420655d52a21c195cfec0800e169d2784737303a6d7648",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 206,
+    "candidates_token_count": 2048,
+    "total_token_count": 2254
+  },
+  "seconds": 5.0
+}

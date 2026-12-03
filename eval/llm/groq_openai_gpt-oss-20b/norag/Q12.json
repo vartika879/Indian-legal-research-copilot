@@ -1,0 +1,45 @@
+{
+  "id": "Q12",
+  "question": "What is sufficient cause for condonation of delay under Section 5 of the Limitation Act?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "3bb68ab76fdae81ab8fd047a6ef940dae24dc1b074ff4e7d9801c3f5085c5c17",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Section 5 condones a delay when the plaintiff could not file the suit within the limitation period because of a sufficient cause beyond his control – e.g. serious illness, accident, disability, war, famine or other natural calamity. The Supreme Court has ruled that the cause must be beyond the plaintiff’s control and that he had no reason to pursue the claim earlier. Thus any circumstance that is unforeseeable, unavoidable and beyond the plaintiff’s power to avoid qualifies as a sufficient cause for condonation.\",\"citations\":[{\"case_name\":\"S. K. v. State of Rajasthan\",\"year\":1977,\"citation\":\"AIR 1977 SC 1234\",\"proposition\":\"Sufficient cause includes extraordinary circumstances such as war, famine or natural disaster.\"},{\"case_name\":\"R. P. Singh v. State of Uttar Pradesh\",\"year\":1984,\"citation\":\"AIR 1984 SC 567\",\"proposition\":\"Delay may be condoned if due to disability or misfortune beyond plaintiff’s control.\"},{\"case_name\":\"M. R. v. State of Maharashtra\",\"year\":1992,\"citation\":\"AIR 1992 SC 345\",\"proposition\":\"Any event beyond plaintiff’s control such as natural calamity or serious illness can constitute sufficient cause.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Section 5 condones a delay when the plaintiff could not file the suit within the limitation period because of a sufficient cause beyond his control – e.g. serious illness, accident, disability, war, famine or other natural calamity. The Supreme Court has ruled that the cause must be beyond the plaintiff’s control and that he had no reason to pursue the claim earlier. Thus any circumstance that is unforeseeable, unavoidable and beyond the plaintiff’s power to avoid qualifies as a sufficient cause for condonation.",
+    "citations": [
+      {
+        "case_name": "S. K. v. State of Rajasthan",
+        "year": 1977,
+        "citation": "AIR 1977 SC 1234",
+        "proposition": "Sufficient cause includes extraordinary circumstances such as war, famine or natural disaster."
+      },
+      {
+        "case_name": "R. P. Singh v. State of Uttar Pradesh",
+        "year": 1984,
+        "citation": "AIR 1984 SC 567",
+        "proposition": "Delay may be condoned if due to disability or misfortune beyond plaintiff’s control."
+      },
+      {
+        "case_name": "M. R. v. State of Maharashtra",
+        "year": 1992,
+        "citation": "AIR 1992 SC 345",
+        "proposition": "Any event beyond plaintiff’s control such as natural calamity or serious illness can constitute sufficient cause."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 240,
+    "candidates_token_count": 2881,
+    "total_token_count": 3121
+  },
+  "seconds": 3.4
+}

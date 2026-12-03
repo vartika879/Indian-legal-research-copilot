@@ -1,0 +1,127 @@
+{
+  "id": "Q13",
+  "question": "When can time spent in proceedings before a wrong forum be excluded under Section 14 of the Limitation Act?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "fd72b7a6bdb3625fb4505098a72f3f9a2be3c998bc915cae41f16f29a41eba38",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2024_4_37_47_EN::0007",
+      "file": "2024_4_37_47_EN.pdf",
+      "title": "PURNI DEVI & ANR. versus BABU RAM & ANR.",
+      "case_id": "2024 INSC 259",
+      "citation": "[2024] 4 S.C.R. 37",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "13-14"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2024_4_37_47_EN::0012",
+      "file": "2024_4_37_47_EN.pdf",
+      "title": "PURNI DEVI & ANR. versus BABU RAM & ANR.",
+      "case_id": "2024 INSC 259",
+      "citation": "[2024] 4 S.C.R. 37",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "29-30"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2019_13_228_240_EN::0012",
+      "file": "2019_13_228_240_EN.pdf",
+      "title": "ORIENTAL INSURANCE CO. LTD. versus M/S TEJPARAS ASSOCIATES EXPORTS PVT. LTD.",
+      "case_id": "2019 INSC 1112",
+      "citation": "[2019] 13 S.C.R. 228",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "4-4"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2025_6_253_265_EN::0014",
+      "file": "2025_6_253_265_EN.pdf",
+      "title": "THIRUNAGALINGAM versus LINGESWARAN & ANR.",
+      "case_id": "2025 INSC 672",
+      "citation": "[2025] 6 S.C.R. 253",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "18-18"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2026_1_227_302_EN::0082",
+      "file": "2026_1_227_302_EN.pdf",
+      "title": "THE PROPERTY COMPANY (P) LTD. versus ROHINTEN DADDY MAZDA",
+      "case_id": "2026 INSC 33",
+      "citation": "[2026] 1 S.C.R. 227",
+      "year": 2026,
+      "section": "judgment",
+      "paras": "79-80"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2026_1_227_302_EN::0077",
+      "file": "2026_1_227_302_EN.pdf",
+      "title": "THE PROPERTY COMPANY (P) LTD. versus ROHINTEN DADDY MAZDA",
+      "case_id": "2026 INSC 33",
+      "citation": "[2026] 1 S.C.R. 227",
+      "year": 2026,
+      "section": "judgment",
+      "paras": "71-72"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2025_12_43_122_EN::0033",
+      "file": "2025_12_43_122_EN.pdf",
+      "title": "K.S. MANJUNATH AND OTHERS versus MOORASAVIRAPPA @ MUTTANNA CHENNAPPA BATIL, SINCE DECEASED BY HIS LRS AND OTHER",
+      "case_id": "2025 INSC 1298",
+      "citation": "[2025] 12 S.C.R. 43",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "25-25"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2018_7_1027_1049_EN::0041",
+      "file": "2018_7_1027_1049_EN.pdf",
+      "title": "MOHINDER SINGH (DEAD) THROUGH LRS. versus PARAMJIT SINGH & ORS.",
+      "case_id": "2018 INSC 283",
+      "citation": "[2018] 7 S.C.R. 1027",
+      "year": 2018,
+      "section": "unsplit",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Under Section 14 of the Limitation Act, the time spent in a prior civil proceeding that was bona‑fide but was held in a court without jurisdiction (or other similar defect) may be excluded from the limitation period of a subsequent proceeding only if all of the following conditions are satisfied:\\n1. Both the prior and the subsequent proceedings are civil matters prosecuted by the same party.\\n2. Both proceedings are before a court.\\n3. The parties to the two proceedings are the same.\\n4. The relief sought in the two proceedings is the same.\\n5. The earlier proceeding was abandoned because the court lacked jurisdiction (or for a defect of a like nature).\\n6. The earlier proceeding was pursued in good faith and with due diligence.\\nIf these conditions are met, the earlier abortive proceeding is treated as if it never occurred, and the limitation period for the later suit resumes from the date of the later filing, without any extension for the excluded period (the exclusion merely removes the time from consideration, not lengthening the statutory period).\",\"citations\":[{\"source\":\"S2\",\"proposition\":\"Conditions for exclusion under Section 14 – prior and subsequent civil proceedings by same party, same court, same matter, good faith, jurisdiction defect.\"},{\"source\":\"S6\",\"proposition\":\"Detailed requisites for Section 14 – civil, same court, same parties, same relief, jurisdiction defect, good faith.\"},{\"source\":\"S5\",\"proposition\":\"Effect of exclusion – the period is expunged and the limitation period continues as originally prescribed.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Section 14 of the Limitation Act, the time spent in a prior civil proceeding that was bona‑fide but was held in a court without jurisdiction (or other similar defect) may be excluded from the limitation period of a subsequent proceeding only if all of the following conditions are satisfied:\n1. Both the prior and the subsequent proceedings are civil matters prosecuted by the same party.\n2. Both proceedings are before a court.\n3. The parties to the two proceedings are the same.\n4. The relief sought in the two proceedings is the same.\n5. The earlier proceeding was abandoned because the court lacked jurisdiction (or for a defect of a like nature).\n6. The earlier proceeding was pursued in good faith and with due diligence.\nIf these conditions are met, the earlier abortive proceeding is treated as if it never occurred, and the limitation period for the later suit resumes from the date of the later filing, without any extension for the excluded period (the exclusion merely removes the time from consideration, not lengthening the statutory period).",
+    "citations": [
+      {
+        "source": "S2",
+        "proposition": "Conditions for exclusion under Section 14 – prior and subsequent civil proceedings by same party, same court, same matter, good faith, jurisdiction defect."
+      },
+      {
+        "source": "S6",
+        "proposition": "Detailed requisites for Section 14 – civil, same court, same parties, same relief, jurisdiction defect, good faith."
+      },
+      {
+        "source": "S5",
+        "proposition": "Effect of exclusion – the period is expunged and the limitation period continues as originally prescribed."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2864,
+    "candidates_token_count": 561,
+    "total_token_count": 3425
+  },
+  "seconds": 1.0
+}

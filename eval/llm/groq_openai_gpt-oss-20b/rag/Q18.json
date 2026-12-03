@@ -1,0 +1,135 @@
+{
+  "id": "Q18",
+  "question": "What is the scope of a second appeal and a substantial question of law under Section 100 CPC?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "bdbd9f0a12561ec6152bdfc950d60056d90e7022bc47f6404874cdc17da0dfff",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2017_8_613_625_EN::0005",
+      "file": "2017_8_613_625_EN.pdf",
+      "title": "RAMATHAL versus MARUTHATHAL & ORS.",
+      "case_id": "2017 INSC 790",
+      "citation": "[2017] 8 S.C.R. 613",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2020_7_763_788_EN::0025",
+      "file": "2020_7_763_788_EN.pdf",
+      "title": "NAZIR MOHAMED versus J. KAMALA AND ORS.",
+      "case_id": "2020 INSC 511",
+      "citation": "[2020] 7 S.C.R. 763",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "25-28"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2017_8_613_625_EN::0021",
+      "file": "2017_8_613_625_EN.pdf",
+      "title": "RAMATHAL versus MARUTHATHAL & ORS.",
+      "case_id": "2017 INSC 790",
+      "citation": "[2017] 8 S.C.R. 613",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "15-15"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2022_13_342_356_EN::0003",
+      "file": "2022_13_342_356_EN.pdf",
+      "title": "SATYENDER AND ORS. versus SAROJ AND ORS",
+      "case_id": "2022 INSC 839",
+      "citation": "[2022] 13 S.C.R. 342",
+      "year": 2022,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2019_4_1084_1098_EN::0021",
+      "file": "2019_4_1084_1098_EN.pdf",
+      "title": "GURNAM SINGH (D) BY LRS. & ORS. versus LEHNA SINGH (D) BY LRS.",
+      "case_id": "2019 INSC 356",
+      "citation": "[2019] 4 S.C.R. 1084",
+      "year": 2019,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2024_12_719_731_EN::0016",
+      "file": "2024_12_719_731_EN.pdf",
+      "title": "JAICHAND (DEAD) THROUGH LRS. & ORS.  versus SAHNULAL & ANR.",
+      "case_id": "",
+      "citation": "[2024] 12 S.C.R. 719",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "23-25"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2021_11_42_50_EN::0011",
+      "file": "2021_11_42_50_EN.pdf",
+      "title": "HASMAT ALI versus AMINA BIBI & ORS.",
+      "case_id": "2021 INSC 800",
+      "citation": "[2021] 11 S.C.R. 42",
+      "year": 2021,
+      "section": "judgment",
+      "paras": "13-13"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2021_11_42_50_EN::0003",
+      "file": "2021_11_42_50_EN.pdf",
+      "title": "HASMAT ALI versus AMINA BIBI & ORS.",
+      "case_id": "2021 INSC 800",
+      "citation": "[2021] 11 S.C.R. 42",
+      "year": 2021,
+      "section": "headnote",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Section 100 CPC permits a second appeal only when the High Court is satisfied that the case involves a substantial question of law. The appellant must state such a question in the memorandum of grounds of appeal; if the High Court is satisfied it formulates the question of law and directs notice to the respondent. The High Court is not a fact‑finding court, though under Section 103 it may consider evidence if findings of fact by lower courts are clearly wrong, but only where a substantial question of law is involved. Thus the scope of a second appeal is confined to substantial legal questions and the High Court’s jurisdiction is limited to adjudicating those questions, not to re‑appreciating facts except in the limited circumstances under Section 103.\\\"\", \"citations\":[{\"source\":\"S1\",\"proposition\":\"Second appeal requires a substantial question of law and the High Court is not a fact‑finding court\"},{\"source\":\"S2\",\"proposition\":\"Section 100 restricts second appeal to substantial question of law and the appellant cannot re‑agitate facts\"},{\"source\":\"S5\",\"proposition\":\"High Court’s jurisdiction in second appeal under Section 100 is confined to substantial question of law\"},{\"source\":\"S6\",\"proposition\":\"High Court should be satisfied that the case involves a substantial question of law before entertaining the appeal\"},{\"source\":\"S7\",\"proposition\":\"Sub‑section (1) of Section 100 states second appeal is entertained only when the case involves a substantial question of law\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Section 100 CPC permits a second appeal only when the High Court is satisfied that the case involves a substantial question of law. The appellant must state such a question in the memorandum of grounds of appeal; if the High Court is satisfied it formulates the question of law and directs notice to the respondent. The High Court is not a fact‑finding court, though under Section 103 it may consider evidence if findings of fact by lower courts are clearly wrong, but only where a substantial question of law is involved. Thus the scope of a second appeal is confined to substantial legal questions and the High Court’s jurisdiction is limited to adjudicating those questions, not to re‑appreciating facts except in the limited circumstances under Section 103.\"",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Second appeal requires a substantial question of law and the High Court is not a fact‑finding court"
+      },
+      {
+        "source": "S2",
+        "proposition": "Section 100 restricts second appeal to substantial question of law and the appellant cannot re‑agitate facts"
+      },
+      {
+        "source": "S5",
+        "proposition": "High Court’s jurisdiction in second appeal under Section 100 is confined to substantial question of law"
+      },
+      {
+        "source": "S6",
+        "proposition": "High Court should be satisfied that the case involves a substantial question of law before entertaining the appeal"
+      },
+      {
+        "source": "S7",
+        "proposition": "Sub‑section (1) of Section 100 states second appeal is entertained only when the case involves a substantial question of law"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3114,
+    "candidates_token_count": 433,
+    "total_token_count": 3547
+  },
+  "seconds": 1.3
+}

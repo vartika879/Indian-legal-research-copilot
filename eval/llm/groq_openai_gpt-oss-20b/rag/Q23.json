@@ -1,0 +1,139 @@
+{
+  "id": "Q23",
+  "question": "A plaintiff seeks a permanent injunction against the true owner of land but is not in possession. What relief can the court grant?",
+  "type": "situation",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "9566425edb310daac1d401d6ba79a7f68a20e14e963746bb427f77b6c26048c8",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2022_2_455_472_EN::0003",
+      "file": "2022_2_455_472_EN.pdf",
+      "title": "PADHIYAR PRAHLADJI CHENAJI (DECEASED) THROUGH L.R.S versus MANIBEN JAGMALBHAI (DECEASED) THROUGH L.R.S AND ORS.",
+      "case_id": "2022 INSC 258",
+      "citation": "[2022] 2 S.C.R. 455",
+      "year": 2022,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2022_2_455_472_EN::0032",
+      "file": "2022_2_455_472_EN.pdf",
+      "title": "PADHIYAR PRAHLADJI CHENAJI (DECEASED) THROUGH L.R.S versus MANIBEN JAGMALBHAI (DECEASED) THROUGH L.R.S AND ORS.",
+      "case_id": "2022 INSC 258",
+      "citation": "[2022] 2 S.C.R. 455",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2019_2_791_801_EN::0002",
+      "file": "2019_2_791_801_EN.pdf",
+      "title": "BALKRISHNA DATTATRAYA GALANDE versus BALKRISHNA RAMBHAROSE GUPTA AND ANOTHER",
+      "case_id": "2019 INSC 153",
+      "citation": "[2019] 2 S.C.R. 791",
+      "year": 2019,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2019_2_791_801_EN::0014",
+      "file": "2019_2_791_801_EN.pdf",
+      "title": "BALKRISHNA DATTATRAYA GALANDE versus BALKRISHNA RAMBHAROSE GUPTA AND ANOTHER",
+      "case_id": "2019 INSC 153",
+      "citation": "[2019] 2 S.C.R. 791",
+      "year": 2019,
+      "section": "unsplit",
+      "paras": "11-11"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2021_10_1187_1202_EN::0025",
+      "file": "2021_10_1187_1202_EN.pdf",
+      "title": "AKKAMMA & ORS. versus VEMAVATHI & ORS.",
+      "case_id": "2021 INSC 785",
+      "citation": "[2021] 10 S.C.R. 1187",
+      "year": 2021,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2025_5_94_127_EN::0046",
+      "file": "2025_5_94_127_EN.pdf",
+      "title": "THE CORRESPONDENCE, RBANMS EDUCATIONAL INSTITUTION versus B. GUNASHEKAR & ANOTHER",
+      "case_id": "2025 INSC 490",
+      "citation": "[2025] 5 S.C.R. 94",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2023_14_520_580_EN::0046",
+      "file": "2023_14_520_580_EN.pdf",
+      "title": "URBAN IMPROVEMENT TRUST, BIKANER versus GORDHAN DASS (D) THROUGH LRS. & OTHERS",
+      "case_id": "2023 INSC 935",
+      "citation": "[2023] 14 S.C.R. 520",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2025_9_825_854_EN::0009",
+      "file": "2025_9_825_854_EN.pdf",
+      "title": "SHANTI DEVI (SINCE DECEASED) THROUGH LRS. GORAN versus JAGAN DEVI & ORS.",
+      "case_id": "2025 INSC 1105",
+      "citation": "[2025] 9 S.C.R. 825",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "7-3"
+    }
+  ],
+  "raw_text": "{\"answer\":\"A plaintiff who is not in lawful possession cannot obtain a permanent injunction against the true owner. The court will consider the suit non‑maintainable unless the plaintiff also seeks a declaration of title and a claim to possession; otherwise it will dismiss the suit or refuse the injunction. In such cases the court may only grant a declaration of title if the plaintiff’s claim is otherwise viable. No injunction may be granted without possession.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"Injunction requires plaintiff’s lawful possession\"},{\"source\":\"S2\",\"proposition\":\"Plaintiff not in possession cannot be entitled to injunction\"},{\"source\":\"S5\",\"proposition\":\"Suit without possession and injunction omitted is dismissible\"},{\"source\":\"S6\",\"proposition\":\"No injunction without possession and declaration\"},{\"source\":\"S7\",\"proposition\":\"Out‑of‑possession plaintiff cannot seek injunction simpliciter\"},{\"source\":\"S8\",\"proposition\":\"Suit for injunction without declaration is not maintainable\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "A plaintiff who is not in lawful possession cannot obtain a permanent injunction against the true owner. The court will consider the suit non‑maintainable unless the plaintiff also seeks a declaration of title and a claim to possession; otherwise it will dismiss the suit or refuse the injunction. In such cases the court may only grant a declaration of title if the plaintiff’s claim is otherwise viable. No injunction may be granted without possession.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Injunction requires plaintiff’s lawful possession"
+      },
+      {
+        "source": "S2",
+        "proposition": "Plaintiff not in possession cannot be entitled to injunction"
+      },
+      {
+        "source": "S5",
+        "proposition": "Suit without possession and injunction omitted is dismissible"
+      },
+      {
+        "source": "S6",
+        "proposition": "No injunction without possession and declaration"
+      },
+      {
+        "source": "S7",
+        "proposition": "Out‑of‑possession plaintiff cannot seek injunction simpliciter"
+      },
+      {
+        "source": "S8",
+        "proposition": "Suit for injunction without declaration is not maintainable"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2688,
+    "candidates_token_count": 728,
+    "total_token_count": 3416
+  },
+  "seconds": 1.5
+}

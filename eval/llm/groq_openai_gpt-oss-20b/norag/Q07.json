@@ -1,0 +1,26 @@
+{
+  "id": "Q07",
+  "question": "Can a plaint be rejected only in part under Order VII Rule 11 CPC?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "a4e570127523ccb8799cd4496d9567ef910abd06706d66b721e0c8bf090ef0ee",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I am not certain about the legal position on partial rejection of a plaint under Order VII Rule 11 CPC.\",\"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "I am not certain about the legal position on partial rejection of a plaint under Order VII Rule 11 CPC.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 237,
+    "candidates_token_count": 2422,
+    "total_token_count": 2659
+  },
+  "seconds": 2.9
+}

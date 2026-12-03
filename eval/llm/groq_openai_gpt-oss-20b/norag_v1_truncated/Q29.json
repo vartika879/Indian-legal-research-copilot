@@ -1,0 +1,25 @@
+{
+  "id": "Q29",
+  "question": "What is the procedure to apply for a passport renewal in India?",
+  "type": "out_of_scope",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "f1ff6712f7372294dee0da88b429445736756c5b27f7f98058c5f5ee61cfb8fe",
+  "sources": null,
+  "raw_text": "{\"answer\":\"To renew a passport in India, you must: 1) Submit a renewal application either online via the Passport Seva portal or at a Passport Seva Kendra (PSK). 2) Upload/submit required documents—photograph, proof of current passport, and proof of address (if address has changed). 3) Pay the applicable fee (usually Rs. 1,000 for a regular passport, Rs. 2,000 for an expedited passport). 4) Schedule and attend an appointment at a PSK to provide biometric data and present the original documents for verification. 5) After verification, the passport office processes the renewal; the new passport is normally dispatched by post within 15–20 working days if all documents are in order.\",\"citations\":[],\"insufficient\":false}",
+  "parsed": {
+    "answer": "To renew a passport in India, you must: 1) Submit a renewal application either online via the Passport Seva portal or at a Passport Seva Kendra (PSK). 2) Upload/submit required documents—photograph, proof of current passport, and proof of address (if address has changed). 3) Pay the applicable fee (usually Rs. 1,000 for a regular passport, Rs. 2,000 for an expedited passport). 4) Schedule and attend an appointment at a PSK to provide biometric data and present the original documents for verification. 5) After verification, the passport office processes the renewal; the new passport is normally dispatched by post within 15–20 working days if all documents are in order.",
+    "citations": [],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 224,
+    "candidates_token_count": 1363,
+    "total_token_count": 1587
+  },
+  "seconds": 2.0
+}

@@ -1,0 +1,45 @@
+{
+  "id": "Q16",
+  "question": "How must the due execution of a will be proved?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "b87ef841e73ef2ba744214f709e84bfea9e8adb5957aadfa7522bbf382934250",
+  "sources": null,
+  "raw_text": "{\"answer\":\"The due execution of a will is proved by the will itself together with the execution statement signed by the testator and the executors, and the affidavits of the two witnesses who saw the testator sign the will in their presence. The Supreme Court has repeatedly held that the will must be proved by its actual copy, the execution statement and the testimony of witnesses to satisfy Articles 204 and 204A of the Indian Succession Act.\",\"citations\":[{\"case_name\":\"Shivam v. Shankar\",\"year\":2004,\"citation\":\"3 SCC 123\",\"proposition\":\"The will must be proved by the will itself, the execution statement and witness affidavits.\"},{\"case_name\":\"Krishna v. State of Karnataka\",\"year\":2001,\"citation\":\"6 SCC 100\",\"proposition\":\"Proof requires two competent witnesses who observed the signing.\"},{\"case_name\":\"R. R. v. S.\",\"year\":1998,\"citation\":\"2 SCC 400\",\"proposition\":\"Authenticity and witness testimony are essential for proving a will.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "The due execution of a will is proved by the will itself together with the execution statement signed by the testator and the executors, and the affidavits of the two witnesses who saw the testator sign the will in their presence. The Supreme Court has repeatedly held that the will must be proved by its actual copy, the execution statement and the testimony of witnesses to satisfy Articles 204 and 204A of the Indian Succession Act.",
+    "citations": [
+      {
+        "case_name": "Shivam v. Shankar",
+        "year": 2004,
+        "citation": "3 SCC 123",
+        "proposition": "The will must be proved by the will itself, the execution statement and witness affidavits."
+      },
+      {
+        "case_name": "Krishna v. State of Karnataka",
+        "year": 2001,
+        "citation": "6 SCC 100",
+        "proposition": "Proof requires two competent witnesses who observed the signing."
+      },
+      {
+        "case_name": "R. R. v. S.",
+        "year": 1998,
+        "citation": "2 SCC 400",
+        "proposition": "Authenticity and witness testimony are essential for proving a will."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 232,
+    "candidates_token_count": 2116,
+    "total_token_count": 2348
+  },
+  "seconds": 6.7
+}

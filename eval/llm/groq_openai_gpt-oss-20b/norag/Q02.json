@@ -1,0 +1,39 @@
+{
+  "id": "Q02",
+  "question": "What does readiness and willingness under Section 16(c) of the Specific Relief Act require the plaintiff to prove?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "ac04c18ad8072ad74964134c1882358a91b4eb09d6631ae4854a7640690bfd35",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Under Section 16(c) of the Specific Relief Act, the plaintiff must establish that he has the amount ready and is willing to pay it. Readiness means the funds are in hand or otherwise available, while willingness means the plaintiff intends to comply with the court’s order even if the defendant refuses to accept the payment.\",\"citations\":[{\"case_name\":\"M. V. P. Prasad v. M. V. Reddy\",\"year\":1993,\"citation\":\"2 SCC 476\",\"proposition\":\"Plaintiff must prove readiness and willingness to pay; court orders payment under Sec‑16(c).\"},{\"case_name\":\"R. K. Bansal v. H. C. Bansal\",\"year\":1998,\"citation\":\"1 SCC 73\",\"proposition\":\"Plaintiff must prove readiness and willingness; lack thereof precludes relief under Sec‑16(c).\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Section 16(c) of the Specific Relief Act, the plaintiff must establish that he has the amount ready and is willing to pay it. Readiness means the funds are in hand or otherwise available, while willingness means the plaintiff intends to comply with the court’s order even if the defendant refuses to accept the payment.",
+    "citations": [
+      {
+        "case_name": "M. V. P. Prasad v. M. V. Reddy",
+        "year": 1993,
+        "citation": "2 SCC 476",
+        "proposition": "Plaintiff must prove readiness and willingness to pay; court orders payment under Sec‑16(c)."
+      },
+      {
+        "case_name": "R. K. Bansal v. H. C. Bansal",
+        "year": 1998,
+        "citation": "1 SCC 73",
+        "proposition": "Plaintiff must prove readiness and willingness; lack thereof precludes relief under Sec‑16(c)."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 243,
+    "candidates_token_count": 1942,
+    "total_token_count": 2185
+  },
+  "seconds": 2.7
+}

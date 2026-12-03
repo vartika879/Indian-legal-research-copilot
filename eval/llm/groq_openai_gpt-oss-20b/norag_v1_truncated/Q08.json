@@ -1,0 +1,25 @@
+{
+  "id": "Q08",
+  "question": "What must a landlord prove to get eviction of a tenant on the ground of bona fide requirement?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "6ce9b3f3ad8346bc4ec9ac023bcd22002900d86d4b52efebc45ea6f2fca05532",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I am not aware of any specific Supreme Court cases that set out the precise evidentiary requirements for a landlord seeking eviction on the ground of bona fide requirement.\", \"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "I am not aware of any specific Supreme Court cases that set out the precise evidentiary requirements for a landlord seeking eviction on the ground of bona fide requirement.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 230,
+    "candidates_token_count": 1793,
+    "total_token_count": 2023
+  },
+  "seconds": 2.4
+}

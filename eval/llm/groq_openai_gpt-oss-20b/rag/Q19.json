@@ -1,0 +1,135 @@
+{
+  "id": "Q19",
+  "question": "When can a plaint be amended under Order VI Rule 17 CPC after the trial has begun?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "a01fb49a508062f5f1478c8b18aadc2c4477d236f4e062b4744a45f2a87100d5",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2021_8_618_640_EN::0004",
+      "file": "2021_8_618_640_EN.pdf",
+      "title": "NITABEN DINESH PATEL versus DINESH DAHYABHAI PATEL",
+      "case_id": "2021 INSC 629",
+      "citation": "[2021] 8 S.C.R. 618",
+      "year": 2021,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2021_8_618_640_EN::0034",
+      "file": "2021_8_618_640_EN.pdf",
+      "title": "NITABEN DINESH PATEL versus DINESH DAHYABHAI PATEL",
+      "case_id": "2021 INSC 629",
+      "citation": "[2021] 8 S.C.R. 618",
+      "year": 2021,
+      "section": "judgment",
+      "paras": "7-7"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2017_12_231_245_EN::0017",
+      "file": "2017_12_231_245_EN.pdf",
+      "title": "MOHINDER KUMAR MEHRA versus ROOP RANI MEHRA & ORS.",
+      "case_id": "2017 INSC 1212",
+      "citation": "[2017] 12 S.C.R. 231",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "9-9"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2021_6_661_672_EN::0016",
+      "file": "2021_6_661_672_EN.pdf",
+      "title": "SAYYED AYAZ ALI versus PRAKASH G GOYAL & ORS.",
+      "case_id": "2021 INSC 342",
+      "citation": "[2021] 6 S.C.R. 661",
+      "year": 2021,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2022_19_100_148_EN::0059",
+      "file": "2022_19_100_148_EN.pdf",
+      "title": "SARANPAL KAUR ANAND versus PRADUMAN SINGH CHANDHOK AND OTHERS",
+      "case_id": "2022 INSC 347",
+      "citation": "[2022] 19 S.C.R. 100",
+      "year": 2022,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2017_12_231_245_EN::0022",
+      "file": "2017_12_231_245_EN.pdf",
+      "title": "MOHINDER KUMAR MEHRA versus ROOP RANI MEHRA & ORS.",
+      "case_id": "2017 INSC 1212",
+      "citation": "[2017] 12 S.C.R. 231",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "13-13"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2024_2_935_945_EN::0002",
+      "file": "2024_2_935_945_EN.pdf",
+      "title": "BASAVARAJ versus INDIRA AND OTHERS",
+      "case_id": "2024 INSC 151",
+      "citation": "[2024] 2 S.C.R. 935",
+      "year": 2024,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2023_6_893_929_EN::0016",
+      "file": "2023_6_893_929_EN.pdf",
+      "title": "GANESH PRASAD versus RAJESHWAR PRASAD AND ORS.",
+      "case_id": "2023 INSC 228",
+      "citation": "[2023] 6 S.C.R. 893",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "15-4"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Under Order VI Rule 17 CPC, a plaint may be amended after the trial has begun only if the court is satisfied that, despite due diligence, the party could not have raised the matter earlier, and the amendment will not prejudice the other side, will not fundamentally alter the nature of the suit, and is necessary to determine the real questions in controversy. The proviso bars amendment after commencement of trial – the trial being taken to commence from the first hearing where issues are framed and evidence is taken (Rule 18 and Order XV). An application filed before evidence is taken may be entertained; once parties have led evidence the amendment is generally barred unless the above conditions are met. Late amendments may also be struck down if they violate limitation or other procedural safeguards.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"proviso that no amendment after trial unless due diligence issue\"},{\"source\":\"S2\",\"proposition\":\"same proviso and example of due diligence\"},{\"source\":\"S3\",\"proposition\":\"definition of trial commencement and framing of issues\"},{\"source\":\"S6\",\"proposition\":\"amendment allowed before evidence\"},{\"source\":\"S7\",\"proposition\":\"consideration of prejudice, nature, and limitation\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Order VI Rule 17 CPC, a plaint may be amended after the trial has begun only if the court is satisfied that, despite due diligence, the party could not have raised the matter earlier, and the amendment will not prejudice the other side, will not fundamentally alter the nature of the suit, and is necessary to determine the real questions in controversy. The proviso bars amendment after commencement of trial – the trial being taken to commence from the first hearing where issues are framed and evidence is taken (Rule 18 and Order XV). An application filed before evidence is taken may be entertained; once parties have led evidence the amendment is generally barred unless the above conditions are met. Late amendments may also be struck down if they violate limitation or other procedural safeguards.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "proviso that no amendment after trial unless due diligence issue"
+      },
+      {
+        "source": "S2",
+        "proposition": "same proviso and example of due diligence"
+      },
+      {
+        "source": "S3",
+        "proposition": "definition of trial commencement and framing of issues"
+      },
+      {
+        "source": "S6",
+        "proposition": "amendment allowed before evidence"
+      },
+      {
+        "source": "S7",
+        "proposition": "consideration of prejudice, nature, and limitation"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3106,
+    "candidates_token_count": 768,
+    "total_token_count": 3874
+  },
+  "seconds": 1.8
+}

@@ -1,0 +1,21 @@
+{
+  "id": "Q05",
+  "question": "Can a person plead both title and adverse possession in the same suit?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "92e82c646d5caf0f1fc74546814de578f4bfaeb9c03b987a6e190d65ee227c94",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 201,
+    "candidates_token_count": 2048,
+    "total_token_count": 2249
+  },
+  "seconds": 5.3
+}

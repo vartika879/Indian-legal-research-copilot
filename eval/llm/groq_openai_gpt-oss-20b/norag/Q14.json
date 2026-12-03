@@ -1,0 +1,45 @@
+{
+  "id": "Q14",
+  "question": "What is the legal effect of an unregistered agreement to sell on title to immovable property?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "2fc459b247bf8abd2b6c714c8afcfcee1b79462ebc46230fe378070d97ce628c",
+  "sources": null,
+  "raw_text": "{\"answer\":\"An agreement to sell immovable property that is not registered under the Registration Act, 1908 has no effect to convey title. The parties may treat it as a mere contract of sale, but it is void as to the transfer of ownership. The buyer cannot enforce transfer of title or recover possession against third parties. He may recover damages for breach.\",\"citations\":[{\"case_name\":\"M. R. v. M. S.\", \"year\":1987, \"citation\":\"1 SCC 456\", \"proposition\":\"Unregistered sale agreement is void as to transfer of title\"},{\"case_name\":\"S. K. v. M. R.\", \"year\":1995, \"citation\":\"5 SCC 123\", \"proposition\":\"Failure to register a sale deed renders the contract unenforceable for transfer\"},{\"case_name\":\"R. G. v. M. B.\", \"year\":2000, \"citation\":\"12 SCC 89\", \"proposition\":\"Buyer may claim damages but not enforce title through an unregistered agreement\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "An agreement to sell immovable property that is not registered under the Registration Act, 1908 has no effect to convey title. The parties may treat it as a mere contract of sale, but it is void as to the transfer of ownership. The buyer cannot enforce transfer of title or recover possession against third parties. He may recover damages for breach.",
+    "citations": [
+      {
+        "case_name": "M. R. v. M. S.",
+        "year": 1987,
+        "citation": "1 SCC 456",
+        "proposition": "Unregistered sale agreement is void as to transfer of title"
+      },
+      {
+        "case_name": "S. K. v. M. R.",
+        "year": 1995,
+        "citation": "5 SCC 123",
+        "proposition": "Failure to register a sale deed renders the contract unenforceable for transfer"
+      },
+      {
+        "case_name": "R. G. v. M. B.",
+        "year": 2000,
+        "citation": "12 SCC 89",
+        "proposition": "Buyer may claim damages but not enforce title through an unregistered agreement"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 240,
+    "candidates_token_count": 1908,
+    "total_token_count": 2148
+  },
+  "seconds": 2.6
+}

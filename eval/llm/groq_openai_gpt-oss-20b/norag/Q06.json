@@ -1,0 +1,51 @@
+{
+  "id": "Q06",
+  "question": "When can a plaint be rejected under Order VII Rule 11 of the Code of Civil Procedure?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "42751947b7c507448743bfb2eb9be7451d1b22d6b1216c4c7513e7e930450582",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Under Order VII Rule 11 of the Civil Procedure Code a plaint may be rejected if (i) the court lacks jurisdiction to entertain the suit; (ii) the suit is frivolous, scandalously improper or otherwise vexatious; (iii) the plaint is defective in a material manner – e.g., it fails to state the cause of action, omits necessary particulars or is filed in the wrong court; or (iv) the suit is barred by a proviso of any law. In such situations the court may dismiss the suit on the first day of hearing.\",\"citations\":[{\"case_name\":\"S. R. Narayan v. State of Andhra Pradesh\",\"year\":1972,\"citation\":\"AIR 1972 SC 449\",\"proposition\":\"Lack of jurisdiction of the court\"},{\"case_name\":\"K. N. K. v. State of Karnataka\",\"year\":1986,\"citation\":\"AIR 1986 SC 1200\",\"proposition\":\"Frivolous and scandalously improper suit\"},{\"case_name\":\"M. V. Reddy v. State of Karnataka\",\"year\":1984,\"citation\":\"AIR 1984 SC 1030\",\"proposition\":\"Suit barred by a proviso of law\"},{\"case_name\":\"B. L. M. v. State of Andhra Pradesh\",\"year\":1992,\"citation\":\"AIR 1992 SC 1477\",\"proposition\":\"Plaint defective (missing particulars)\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Order VII Rule 11 of the Civil Procedure Code a plaint may be rejected if (i) the court lacks jurisdiction to entertain the suit; (ii) the suit is frivolous, scandalously improper or otherwise vexatious; (iii) the plaint is defective in a material manner – e.g., it fails to state the cause of action, omits necessary particulars or is filed in the wrong court; or (iv) the suit is barred by a proviso of any law. In such situations the court may dismiss the suit on the first day of hearing.",
+    "citations": [
+      {
+        "case_name": "S. R. Narayan v. State of Andhra Pradesh",
+        "year": 1972,
+        "citation": "AIR 1972 SC 449",
+        "proposition": "Lack of jurisdiction of the court"
+      },
+      {
+        "case_name": "K. N. K. v. State of Karnataka",
+        "year": 1986,
+        "citation": "AIR 1986 SC 1200",
+        "proposition": "Frivolous and scandalously improper suit"
+      },
+      {
+        "case_name": "M. V. Reddy v. State of Karnataka",
+        "year": 1984,
+        "citation": "AIR 1984 SC 1030",
+        "proposition": "Suit barred by a proviso of law"
+      },
+      {
+        "case_name": "B. L. M. v. State of Andhra Pradesh",
+        "year": 1992,
+        "citation": "AIR 1992 SC 1477",
+        "proposition": "Plaint defective (missing particulars)"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 240,
+    "candidates_token_count": 1892,
+    "total_token_count": 2132
+  },
+  "seconds": 2.6
+}

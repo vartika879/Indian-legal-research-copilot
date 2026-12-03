@@ -1,0 +1,21 @@
+{
+  "id": "Q16",
+  "question": "How must the due execution of a will be proved?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "1043babcb2a2af2dd4bfc9a91e054c0661bb429c035a50c9b7e39d2087ae3e7e",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 198,
+    "candidates_token_count": 2048,
+    "total_token_count": 2246
+  },
+  "seconds": 5.7
+}

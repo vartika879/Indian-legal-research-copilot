@@ -1,0 +1,21 @@
+{
+  "id": "Q24",
+  "question": "An ex parte decree was passed against a defendant who was never served with summons. What remedy is available and within what time?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "95bfcf1749d73bee6bda969d7d4004935069afd4095e7f91860fdf5b49d2829c",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 212,
+    "candidates_token_count": 2048,
+    "total_token_count": 2260
+  },
+  "seconds": 5.4
+}

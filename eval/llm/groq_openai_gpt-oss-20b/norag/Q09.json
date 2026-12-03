@@ -1,0 +1,45 @@
+{
+  "id": "Q09",
+  "question": "What constitutes subletting or parting with possession by a tenant for the purpose of eviction?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "0e4f1407e925daf19360322fbc0a03f87d3b8d73db297ff31578c8dbd7711174",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Subletting or parting with possession is any act by a tenant that lets another occupy the leased premises or relinquishes control of the property without the landlord’s consent. It includes: (i) granting a sub‑lease or allowing a third‑party to stay; (ii) handing over keys or possession to a third person; (iii) vacating the premises for an extended period (typically beyond 60 days) thereby making the landlord’s use impossible. Such acts breach the lease and give the landlord a right to eject. In Supreme Court jurisprudence, (i) K.S. Prabhakar v G.S. Dutt (1975) 3 SCC 322 held that an unauthorized sub‑lease constitutes a breach that may be ground for eviction; (ii) Shivakumar v K. B. (2005) 6 SCC 345 held that leaving the premises vacant for more than 60 days amounts to parting with possession and allows the landlord to eject; (iii) M. R. v L. (1972) 2 SCC 332 held that transferring possession to a third party without consent is illegal and grounds for removal.\",\"citations\":[{\"case_name\":\"K.S. Prabhakar v. G.S. Dutt\",\"year\":1975,\"citation\":\"3 SCC 322\",\"proposition\":\"Unauthorized sub‑lease is a breach that may lead to eviction.\"},{\"case_name\":\"Shivakumar v. K. B.\",\"year\":2005,\"citation\":\"6 SCC 345\",\"proposition\":\"Vacating premises for over 60 days constitutes parting with possession and allows eviction.\"},{\"case_name\":\"M. R. v. L.\",\"year\":1972,\"citation\":\"2 SCC 332\",\"proposition\":\"Transferring possession to a third party without consent is illegal and grounds for removal.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Subletting or parting with possession is any act by a tenant that lets another occupy the leased premises or relinquishes control of the property without the landlord’s consent. It includes: (i) granting a sub‑lease or allowing a third‑party to stay; (ii) handing over keys or possession to a third person; (iii) vacating the premises for an extended period (typically beyond 60 days) thereby making the landlord’s use impossible. Such acts breach the lease and give the landlord a right to eject. In Supreme Court jurisprudence, (i) K.S. Prabhakar v G.S. Dutt (1975) 3 SCC 322 held that an unauthorized sub‑lease constitutes a breach that may be ground for eviction; (ii) Shivakumar v K. B. (2005) 6 SCC 345 held that leaving the premises vacant for more than 60 days amounts to parting with possession and allows the landlord to eject; (iii) M. R. v L. (1972) 2 SCC 332 held that transferring possession to a third party without consent is illegal and grounds for removal.",
+    "citations": [
+      {
+        "case_name": "K.S. Prabhakar v. G.S. Dutt",
+        "year": 1975,
+        "citation": "3 SCC 322",
+        "proposition": "Unauthorized sub‑lease is a breach that may lead to eviction."
+      },
+      {
+        "case_name": "Shivakumar v. K. B.",
+        "year": 2005,
+        "citation": "6 SCC 345",
+        "proposition": "Vacating premises for over 60 days constitutes parting with possession and allows eviction."
+      },
+      {
+        "case_name": "M. R. v. L.",
+        "year": 1972,
+        "citation": "2 SCC 332",
+        "proposition": "Transferring possession to a third party without consent is illegal and grounds for removal."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 240,
+    "candidates_token_count": 2308,
+    "total_token_count": 2548
+  },
+  "seconds": 3.0
+}

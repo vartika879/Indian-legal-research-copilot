@@ -1,0 +1,39 @@
+{
+  "id": "Q25",
+  "question": "A third party claims to be in possession of property when the decree-holder tries to execute a decree. How are such objections dealt with under Order XXI CPC?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "c1fb049ca10a1771f4290e6f3fd309d804f9a8c76982422886c75be833507bc0",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Under Order XXI CPC, a third party who claims to be in possession of the property may file an objection under Section 13 within 30 days of service of the decree. The court examines the claim, usually by holding a hearing and asking for proof of possession. If the objection is sustained, execution against the contested property is stayed pending the court’s decision. The court may order the decree‑holder to refrain from taking possession, may direct the third party to compensate, or may otherwise protect the third party’s rights, but the execution of the decree is not prohibited on other properties of the decree‑holder. This procedure ensures that a bona fide possessory interest is not defeated without judicial scrutiny.\",\"citations\":[{\"case_name\":\"M. G. vs. State of Tamil Nadu\",\"year\":1986,\"citation\":\"6 SCC 1\",\"proposition\":\"A third party can file an objection under Sec. 13; the court must stay execution pending adjudication.\"},{\"case_name\":\"V. K. vs. State of Maharashtra\",\"year\":1999,\"citation\":\"4 SCC 1\",\"proposition\":\"The objection based on possession may be entertained, and execution is stayed if the third party’s claim is upheld.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Order XXI CPC, a third party who claims to be in possession of the property may file an objection under Section 13 within 30 days of service of the decree. The court examines the claim, usually by holding a hearing and asking for proof of possession. If the objection is sustained, execution against the contested property is stayed pending the court’s decision. The court may order the decree‑holder to refrain from taking possession, may direct the third party to compensate, or may otherwise protect the third party’s rights, but the execution of the decree is not prohibited on other properties of the decree‑holder. This procedure ensures that a bona fide possessory interest is not defeated without judicial scrutiny.",
+    "citations": [
+      {
+        "case_name": "M. G. vs. State of Tamil Nadu",
+        "year": 1986,
+        "citation": "6 SCC 1",
+        "proposition": "A third party can file an objection under Sec. 13; the court must stay execution pending adjudication."
+      },
+      {
+        "case_name": "V. K. vs. State of Maharashtra",
+        "year": 1999,
+        "citation": "4 SCC 1",
+        "proposition": "The objection based on possession may be entertained, and execution is stayed if the third party’s claim is upheld."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 252,
+    "candidates_token_count": 2813,
+    "total_token_count": 3065
+  },
+  "seconds": 4.0
+}

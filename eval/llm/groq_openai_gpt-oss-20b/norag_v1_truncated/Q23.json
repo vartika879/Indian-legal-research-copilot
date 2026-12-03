@@ -1,0 +1,25 @@
+{
+  "id": "Q23",
+  "question": "A plaintiff seeks a permanent injunction against the true owner of land but is not in possession. What relief can the court grant?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "d6b33d83083bd474c54f904c3c198b2383cde9bfd286bdd9cbdafcc13b27bf43",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I am unable to provide a reliable answer with supporting Indian Supreme Court cases on this issue at this time.\", \"citations\": [], \"insufficient\": true}",
+  "parsed": {
+    "answer": "I am unable to provide a reliable answer with supporting Indian Supreme Court cases on this issue at this time.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 236,
+    "candidates_token_count": 1270,
+    "total_token_count": 1506
+  },
+  "seconds": 1.9
+}

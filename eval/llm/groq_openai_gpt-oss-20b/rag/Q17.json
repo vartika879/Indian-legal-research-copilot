@@ -1,0 +1,135 @@
+{
+  "id": "Q17",
+  "question": "What are the principles for grant of a temporary injunction in a civil suit?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "0a33eee9caf94af6ce20bbbf2f994af273e5c83591c10a84b3e027ca7364f0fc",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2020_1_315_328_EN::0018",
+      "file": "2020_1_315_328_EN.pdf",
+      "title": "AMBALAL SARABHAI ENTERPRISE LIMITED versus KS INFRASPACE LLP LIMITED AND ANOTHER",
+      "case_id": "2020 INSC 4",
+      "citation": "[2020] 1 S.C.R. 315",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "16-16"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2023_7_1118_1198_EN::0004",
+      "file": "2023_7_1118_1198_EN.pdf",
+      "title": "THIRU K. PALANISWAMY versus M. SHANMUGAM & ORS.",
+      "case_id": "2023 INSC 156",
+      "citation": "[2023] 7 S.C.R. 1118",
+      "year": 2023,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2023_7_1118_1198_EN::0020",
+      "file": "2023_7_1118_1198_EN.pdf",
+      "title": "THIRU K. PALANISWAMY versus M. SHANMUGAM & ORS.",
+      "case_id": "2023 INSC 156",
+      "citation": "[2023] 7 S.C.R. 1118",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "5-5"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2024_10_901_910_EN::0015",
+      "file": "2024_10_901_910_EN.pdf",
+      "title": "SHINGARA SINGH versus DALJIT SINGH & ANR",
+      "case_id": "2024 INSC 770",
+      "citation": "[2024] 10 S.C.R. 901",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "12-12"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2015_15_428_451_EN::0033",
+      "file": "2015_15_428_451_EN.pdf",
+      "title": "BENGAL AMBUJA HOUSING DEVELOPMENT LTD. versus PRAMILA SANFUI AND ORS.",
+      "case_id": "2015 INSC 674",
+      "citation": "[2015] 15 S.C.R. 428",
+      "year": 2015,
+      "section": "headnote",
+      "paras": "18-19"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2025_6_414_421_EN::0011",
+      "file": "2025_6_414_421_EN.pdf",
+      "title": "TUSHAR HIMATLAL JANI versus JASBIR SINGH VIJAN & ORS.",
+      "case_id": "2025 INSC 663",
+      "citation": "[2025] 6 S.C.R. 414",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "15-16"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2017_3_538_543_EN::0005",
+      "file": "2017_3_538_543_EN.pdf",
+      "title": "AYAN CHATTERJEE versus FUTURE TECHNOLOGY FOUNDATION INC. & ORS.",
+      "case_id": "2017 INSC 358",
+      "citation": "[2017] 3 S.C.R. 538",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "5-7"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2024_11_1343_1365_EN::0033",
+      "file": "2024_11_1343_1365_EN.pdf",
+      "title": "RAMAKANT AMBALAL CHOKSI versus HARISH AMBALAL CHOKSI & OTHERS",
+      "case_id": "2024 INSC 913",
+      "citation": "[2024] 11 S.C.R. 1343",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "31-32"
+    }
+  ],
+  "raw_text": "{\"answer\":\"In a civil suit, a temporary injunction may be granted only if the court is satisfied of three essential prerequisites: (1) a prima‑facie case for the applicant, showing a reasonable probability of success at trial; (2) irreparable injury or harm that cannot be adequately compensated by damages; and (3) a balance of convenience that favors the injunction, i.e., the injury likely to be caused by refusing the injunction outweighs that caused by granting it.  The court must exercise sound discretion in weighing these factors and may issue the injunction to maintain the status quo of the subject matter pending the final determination of the suit.  Importantly, an injunction can be made only against parties to the suit, not third parties or those not appearing before the court.  The appellate court’s review of an interim injunction is limited to checking the correctness of the application of these principles; it does not re‑hear the case as a mini‑trial.  These principles are grounded in equity, good conscience, and justice and are reiterated in the Supreme Court’s jurisprudence on interim injunctions.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"prima facie case, irreparable injury, balance of convenience, status quo\"},{\"source\":\"S6\",\"proposition\":\"prima facie case, irreparable injury, balance of convenience\"},{\"source\":\"S5\",\"proposition\":\"injunctions only against parties to the suit\"},{\"source\":\"S8\",\"proposition\":\"appellate court limited review; no mini‑trial\"},{\"source\":\"S7\",\"proposition\":\"maintain status‑quo during pendency\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "In a civil suit, a temporary injunction may be granted only if the court is satisfied of three essential prerequisites: (1) a prima‑facie case for the applicant, showing a reasonable probability of success at trial; (2) irreparable injury or harm that cannot be adequately compensated by damages; and (3) a balance of convenience that favors the injunction, i.e., the injury likely to be caused by refusing the injunction outweighs that caused by granting it.  The court must exercise sound discretion in weighing these factors and may issue the injunction to maintain the status quo of the subject matter pending the final determination of the suit.  Importantly, an injunction can be made only against parties to the suit, not third parties or those not appearing before the court.  The appellate court’s review of an interim injunction is limited to checking the correctness of the application of these principles; it does not re‑hear the case as a mini‑trial.  These principles are grounded in equity, good conscience, and justice and are reiterated in the Supreme Court’s jurisprudence on interim injunctions.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "prima facie case, irreparable injury, balance of convenience, status quo"
+      },
+      {
+        "source": "S6",
+        "proposition": "prima facie case, irreparable injury, balance of convenience"
+      },
+      {
+        "source": "S5",
+        "proposition": "injunctions only against parties to the suit"
+      },
+      {
+        "source": "S8",
+        "proposition": "appellate court limited review; no mini‑trial"
+      },
+      {
+        "source": "S7",
+        "proposition": "maintain status‑quo during pendency"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2817,
+    "candidates_token_count": 553,
+    "total_token_count": 3370
+  },
+  "seconds": 1.5
+}

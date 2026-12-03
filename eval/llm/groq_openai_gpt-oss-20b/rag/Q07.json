@@ -1,0 +1,127 @@
+{
+  "id": "Q07",
+  "question": "Can a plaint be rejected only in part under Order VII Rule 11 CPC?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "a44145ba19fa3d8410eaca99d623d9bda62b6d04fbaa067b886f92f943625fd7",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2025_6_431_470_EN::0050",
+      "file": "2025_6_431_470_EN.pdf",
+      "title": "M/S DHANBAD FUELS PRIVATE LIMITED versus UNION OF INDIA & ANR",
+      "case_id": "2025 INSC 696",
+      "citation": "[2025] 6 S.C.R. 431",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "39-39"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2017_5_294_313_EN::0015",
+      "file": "2017_5_294_313_EN.pdf",
+      "title": "MADANURI SRI RAMA CHANDRA MURTHY versus SYED JALAL",
+      "case_id": "2017 INSC 366",
+      "citation": "[2017] 5 S.C.R. 294",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "8-8"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2025_2_263_312_EN::0030",
+      "file": "2025_2_263_312_EN.pdf",
+      "title": "CENTRAL BANK OF INDIA & ANR.  versus SMT. PRABHA JAIN & ORS.",
+      "case_id": "2025 INSC 95",
+      "citation": "[2025] 2 S.C.R. 263",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "24-24"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2025_7_190_215_EN::0036",
+      "file": "2025_7_190_215_EN.pdf",
+      "title": "VINOD INFRA DEVELOPERS LTD. versus MAHAVEER LUNIA & ORS.",
+      "case_id": "2025 INSC 772",
+      "citation": "[2025] 7 S.C.R. 190",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "24-24"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2025_4_521_528_EN::0012",
+      "file": "2025_4_521_528_EN.pdf",
+      "title": "SMT. UMA DEVI AND ORS. versus SRI. ANAND KUMAR AND ORS.",
+      "case_id": "2025 INSC 434",
+      "citation": "[2025] 4 S.C.R. 521",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "15-15"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2023_14_153_163_EN::0018",
+      "file": "2023_14_153_163_EN.pdf",
+      "title": "KUM. GEETHA, D/O LATE KRISHNA & ORS. versus NANJUNDASWAMY & ORS.",
+      "case_id": "2023 INSC 964",
+      "citation": "[2023] 14 S.C.R. 153",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "11-11"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2017_7_557_564_EN::0002",
+      "file": "2017_7_557_564_EN.pdf",
+      "title": "SEJAL GLASS LTD. versus NAVILAN MERCHANTS PVT. LTD.",
+      "case_id": "2017 INSC 783",
+      "citation": "[2017] 7 S.C.R. 557",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2022_11_808_868_EN::0098",
+      "file": "2022_11_808_868_EN.pdf",
+      "title": "M/S. PATIL AUTOMATION PRIVATE LIMITED AND ORS. versus RAKHEJA ENGINEERS PRIVATE LIMITED",
+      "case_id": "2022 INSC 841",
+      "citation": "[2022] 11 S.C.R. 808",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"No. Under Order VII Rule 11 of the CPC a plaint may be rejected only as a whole. The courts have repeatedly held that partial rejection is impermissible; where a part of the plaint is to be struck out, the appropriate remedy is the striking‑out provisions of Order VI Rule 16. This principle is laid down in several judgments, notably the recent decision in *Central Bank of India & Anr. v. Smt. Prabh Jain & Ors.* (2025) which expressly ruled that a plaint cannot be partially rejected under Order VII Rule 11, and in *Kum. Geetha v. Nanjundaswamy* (2023) which cited the earlier precedent that rejection can only be for the entire plaint. The Supreme Court reiterated the same in *Sejal Glass Ltd. v. Navilan Merchants (P) Ltd.* (2017), stating that the rule applies only to the plaint as a whole. Accordingly, a plaint cannot be rejected in part under Order VII Rule 11 CPC.\",\"citations\":[{\"source\":\"S3\",\"proposition\":\"Affirms that partial rejection of a plaint under Order VII Rule 11 is impermissible.\"},{\"source\":\"S6\",\"proposition\":\"Cites Maqsud Ahmad and Sejal Glass to state that a plaint must be rejected as a whole or not at all.\"},{\"source\":\"S7\",\"proposition\":\"Reiterates that only the entire plaint can be rejected under Order VII Rule 11, and partial striking requires Order VI Rule 16.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "No. Under Order VII Rule 11 of the CPC a plaint may be rejected only as a whole. The courts have repeatedly held that partial rejection is impermissible; where a part of the plaint is to be struck out, the appropriate remedy is the striking‑out provisions of Order VI Rule 16. This principle is laid down in several judgments, notably the recent decision in *Central Bank of India & Anr. v. Smt. Prabh Jain & Ors.* (2025) which expressly ruled that a plaint cannot be partially rejected under Order VII Rule 11, and in *Kum. Geetha v. Nanjundaswamy* (2023) which cited the earlier precedent that rejection can only be for the entire plaint. The Supreme Court reiterated the same in *Sejal Glass Ltd. v. Navilan Merchants (P) Ltd.* (2017), stating that the rule applies only to the plaint as a whole. Accordingly, a plaint cannot be rejected in part under Order VII Rule 11 CPC.",
+    "citations": [
+      {
+        "source": "S3",
+        "proposition": "Affirms that partial rejection of a plaint under Order VII Rule 11 is impermissible."
+      },
+      {
+        "source": "S6",
+        "proposition": "Cites Maqsud Ahmad and Sejal Glass to state that a plaint must be rejected as a whole or not at all."
+      },
+      {
+        "source": "S7",
+        "proposition": "Reiterates that only the entire plaint can be rejected under Order VII Rule 11, and partial striking requires Order VI Rule 16."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3084,
+    "candidates_token_count": 613,
+    "total_token_count": 3697
+  },
+  "seconds": 1.3
+}

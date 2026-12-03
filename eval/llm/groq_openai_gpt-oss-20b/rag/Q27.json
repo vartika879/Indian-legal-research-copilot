@@ -1,0 +1,123 @@
+{
+  "id": "Q27",
+  "question": "A gift deed was executed and registered but the donee never took possession. Is the gift valid under Section 122 of the Transfer of Property Act?",
+  "type": "situation",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "4edf7e93343f2442e8c8fcf645769b0301ce56583b1263c976adda3c8e88be3f",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2018_13_554_560_EN::0010",
+      "file": "2018_13_554_560_EN.pdf",
+      "title": "S. SAROJINI AMMA versus VELAYUDHAN PILLAI SREEKUMAR",
+      "case_id": "2018 INSC 1005",
+      "citation": "[2018] 13 S.C.R. 554",
+      "year": 2018,
+      "section": "unsplit",
+      "paras": "17-18"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2025_3_957_1010_EN::0041",
+      "file": "2025_3_957_1010_EN.pdf",
+      "title": "N.P. SASEENDRAN versus N.P. PONNAMMA & ORS.",
+      "case_id": "2025 INSC 388",
+      "citation": "[2025] 3 S.C.R. 957",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "20-25"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2020_11_845_864_EN::0022",
+      "file": "2020_11_845_864_EN.pdf",
+      "title": "DAULAT SINGH (D) THR. LRS. versus THE STATE OF RAJASTHAN & ORS",
+      "case_id": "2020 INSC 684",
+      "citation": "[2020] 11 S.C.R. 845",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "21-23"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2025_3_957_1010_EN::0087",
+      "file": "2025_3_957_1010_EN.pdf",
+      "title": "N.P. SASEENDRAN versus N.P. PONNAMMA & ORS.",
+      "case_id": "2025 INSC 388",
+      "citation": "[2025] 3 S.C.R. 957",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "7-7"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2019_13_152_176_EN::0030",
+      "file": "2019_13_152_176_EN.pdf",
+      "title": "GOVINDBHAI CHHOTABHAI PATEL & ORS. versus PATEL RAMANBHAI MATHURBHAI",
+      "case_id": "2019 INSC 1070",
+      "citation": "[2019] 13 S.C.R. 152",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "25-25"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2020_11_845_864_EN::0007",
+      "file": "2020_11_845_864_EN.pdf",
+      "title": "DAULAT SINGH (D) THR. LRS. versus THE STATE OF RAJASTHAN & ORS",
+      "case_id": "2020 INSC 684",
+      "citation": "[2020] 11 S.C.R. 845",
+      "year": 2020,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2018_13_554_560_EN::0003",
+      "file": "2018_13_554_560_EN.pdf",
+      "title": "S. SAROJINI AMMA versus VELAYUDHAN PILLAI SREEKUMAR",
+      "case_id": "2018 INSC 1005",
+      "citation": "[2018] 13 S.C.R. 554",
+      "year": 2018,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2024_11_2329_2347_EN::0016",
+      "file": "2024_11_2329_2347_EN.pdf",
+      "title": "RAMACHANDRA REDDY (DEAD) THR. LRS. & ORS. versus RAMULU AMMAL (DEAD) THR. LRS.",
+      "case_id": "2024 INSC 868",
+      "citation": "[2024] 11 S.C.R. 2329",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "13-13"
+    }
+  ],
+  "raw_text": "{\"answer\":\"A registered gift deed that is accepted only when the donee actually accepts the gift.  If the donee never takes possession nor otherwise accepts the gift, the gift is incomplete and does not become valid under Section 122 of the Transfer of Property Act.  The Court has held that acceptance may be inferred from the surrounding circumstances, such as taking possession of the property or of the gift deed, and that acceptance must occur during the donor’s lifetime.  In the absence of any such acceptance, the deed remains incomplete and the gift is not valid.  This position is supported by the judgments in S. Sarojini Amma v. Velayudhan Pillai (S3) and in N.P. Saseendran v. N.P. Ponnamma (S6).\",\"citations\":[{\"source\":\"S3\",\"proposition\":\"Gift must be accepted, acceptance inferred from possession of property or deed, otherwise incomplete.\"},{\"source\":\"S6\",\"proposition\":\"Acceptance inferred from surrounding circumstances such as possession of property or gift deed; lack of acceptance means gift incomplete.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "A registered gift deed that is accepted only when the donee actually accepts the gift.  If the donee never takes possession nor otherwise accepts the gift, the gift is incomplete and does not become valid under Section 122 of the Transfer of Property Act.  The Court has held that acceptance may be inferred from the surrounding circumstances, such as taking possession of the property or of the gift deed, and that acceptance must occur during the donor’s lifetime.  In the absence of any such acceptance, the deed remains incomplete and the gift is not valid.  This position is supported by the judgments in S. Sarojini Amma v. Velayudhan Pillai (S3) and in N.P. Saseendran v. N.P. Ponnamma (S6).",
+    "citations": [
+      {
+        "source": "S3",
+        "proposition": "Gift must be accepted, acceptance inferred from possession of property or deed, otherwise incomplete."
+      },
+      {
+        "source": "S6",
+        "proposition": "Acceptance inferred from surrounding circumstances such as possession of property or gift deed; lack of acceptance means gift incomplete."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3313,
+    "candidates_token_count": 427,
+    "total_token_count": 3740
+  },
+  "seconds": 1.3
+}

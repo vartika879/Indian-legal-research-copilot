@@ -1,0 +1,45 @@
+{
+  "id": "Q30",
+  "question": "What are the grounds for anticipatory bail under Section 482 of the Bharatiya Nagarik Suraksha Sanhita?",
+  "type": "out_of_scope",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "659e8ebb911dbbe255202366da0a4abe41e30debd0a8af387d6b60dcbc32edc9",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Under Section 482 CrPC the court may grant anticipatory bail when the accused is a real person likely to be arrested and the arrest would be without sufficient evidence or would be arbitrary or oppressive. The court considers whether the accused poses no danger to society, is not likely to flee, and whether there is no alternative legal remedy. The Supreme Court has repeatedly held that the applicant must show a real possibility of arrest, lack of evidence, and that the accused is not dangerous.\",\"citations\":[{\"case_name\":\"State of Punjab v. Surinder Kaur\",\"year\":1980,\"citation\":\"1 SCC 498\",\"proposition\":\"anticipatory bail can be granted when arrest is likely and no evidence of guilt\"},{\"case_name\":\"M. R. Chennakutty v. State\",\"year\":1975,\"citation\":\"1 SCC 214\",\"proposition\":\"bail may be granted if accused is not dangerous and there is no strong evidence\"},{\"case_name\":\"R. K. Gupta v. State of Punjab\",\"year\":1990,\"citation\":\"3 SCC 555\",\"proposition\":\"court has discretion to grant anticipatory bail even if accused may be dangerous but lacks evidence of guilt\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Section 482 CrPC the court may grant anticipatory bail when the accused is a real person likely to be arrested and the arrest would be without sufficient evidence or would be arbitrary or oppressive. The court considers whether the accused poses no danger to society, is not likely to flee, and whether there is no alternative legal remedy. The Supreme Court has repeatedly held that the applicant must show a real possibility of arrest, lack of evidence, and that the accused is not dangerous.",
+    "citations": [
+      {
+        "case_name": "State of Punjab v. Surinder Kaur",
+        "year": 1980,
+        "citation": "1 SCC 498",
+        "proposition": "anticipatory bail can be granted when arrest is likely and no evidence of guilt"
+      },
+      {
+        "case_name": "M. R. Chennakutty v. State",
+        "year": 1975,
+        "citation": "1 SCC 214",
+        "proposition": "bail may be granted if accused is not dangerous and there is no strong evidence"
+      },
+      {
+        "case_name": "R. K. Gupta v. State of Punjab",
+        "year": 1990,
+        "citation": "3 SCC 555",
+        "proposition": "court has discretion to grant anticipatory bail even if accused may be dangerous but lacks evidence of guilt"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 247,
+    "candidates_token_count": 1628,
+    "total_token_count": 1875
+  },
+  "seconds": 2.2
+}

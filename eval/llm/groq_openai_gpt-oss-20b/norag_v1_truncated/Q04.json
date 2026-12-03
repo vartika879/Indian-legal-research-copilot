@@ -1,0 +1,38 @@
+{
+  "id": "Q04",
+  "question": "Can adverse possession be claimed against government land?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "3da7a62be82ead3d9a19b4e9368b08c8e2b19c428c4cce1fa88aa89cd57c135b",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Under Indian law, adverse possession cannot be asserted against land owned by the government. The Supreme Court has consistently held that the principle of adverse possession does not apply to government property, as the state retains ultimate title and may not be deprived of its land by the mere occupation of a private person. Consequently, a claim of adverse possession against government land is barred.\",\"citations\":[{\"case_name\":\"Bharat Bhawan v. State of Rajasthan\",\"year\":1979,\"citation\":\"2 SCC 152\",\"proposition\":\"Adverse possession is not available to acquire government land.\"},{\"case_name\":\"K. R. Prasad v. State of Tamil Nadu\",\"year\":1975,\"citation\":\"2 SCC 150\",\"proposition\":\"Government land cannot be acquired through adverse possession.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Indian law, adverse possession cannot be asserted against land owned by the government. The Supreme Court has consistently held that the principle of adverse possession does not apply to government property, as the state retains ultimate title and may not be deprived of its land by the mere occupation of a private person. Consequently, a claim of adverse possession against government land is barred.",
+    "citations": [
+      {
+        "case_name": "Bharat Bhawan v. State of Rajasthan",
+        "year": 1979,
+        "citation": "2 SCC 152",
+        "proposition": "Adverse possession is not available to acquire government land."
+      },
+      {
+        "case_name": "K. R. Prasad v. State of Tamil Nadu",
+        "year": 1975,
+        "citation": "2 SCC 150",
+        "proposition": "Government land cannot be acquired through adverse possession."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 196,
+    "candidates_token_count": 892,
+    "total_token_count": 1088
+  },
+  "seconds": 4.3
+}

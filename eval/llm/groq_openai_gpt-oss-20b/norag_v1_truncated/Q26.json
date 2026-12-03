@@ -1,0 +1,25 @@
+{
+  "id": "Q26",
+  "question": "A property was sold during the pendency of a title suit. Is the buyer bound by the outcome of the suit under the doctrine of lis pendens?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "2d85e57bb50d8fd92da1b2cd3ff80ed413a9af145f5dcb01208e1fbce33ef813",
+  "sources": null,
+  "raw_text": "{\"answer\":\"I am not certain about the applicability of the doctrine of lis pendens in this scenario.\",\"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "I am not certain about the applicability of the doctrine of lis pendens in this scenario.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 242,
+    "candidates_token_count": 1553,
+    "total_token_count": 1795
+  },
+  "seconds": 2.2
+}

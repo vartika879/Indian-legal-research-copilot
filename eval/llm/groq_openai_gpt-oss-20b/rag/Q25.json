@@ -1,0 +1,147 @@
+{
+  "id": "Q25",
+  "question": "A third party claims to be in possession of property when the decree-holder tries to execute a decree. How are such objections dealt with under Order XXI CPC?",
+  "type": "situation",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "04be7ad36f79003807dd5b050af13e5326d44b0cc8584b1dfb7a1b0a4fea46ce",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2023_11_602_612_EN::0002",
+      "file": "2023_11_602_612_EN.pdf",
+      "title": "SMT. VED KUMARI (DEAD THROUGH HER LEGAL REPRESENTATIVE) DR. VIJAY AGARWAL versus MUNICIPAL CORPORATION OF DELHI THROUGH ITS COMMISSIONER",
+      "case_id": "2023 INSC 764",
+      "citation": "[2023] 11 S.C.R. 602",
+      "year": 2023,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2019_9_1155_1174_EN::0026",
+      "file": "2019_9_1155_1174_EN.pdf",
+      "title": "SHAMSHER SINGH & ANR. versus LT. COL. NAHAR SINGH (D) THR. LRS. & ORS.",
+      "case_id": "2019 INSC 820",
+      "citation": "[2019] 9 S.C.R. 1155",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "5-5"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2025_3_540_597_EN::0060",
+      "file": "2025_3_540_597_EN.pdf",
+      "title": "PERIYAMMAL (DEAD) THROUGH LRS & ORS. versus V. RAJAMANI & ANR. ETC.",
+      "case_id": "2025 INSC 329",
+      "citation": "[2025] 3 S.C.R. 540",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "45-45"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2021_4_279_296_EN::0025",
+      "file": "2021_4_279_296_EN.pdf",
+      "title": "RAHUL S SHAH versus JINENDRA KUMAR GANDHI & ORS.",
+      "case_id": "2021 INSC 270",
+      "citation": "[2021] 4 S.C.R. 279",
+      "year": 2021,
+      "section": "judgment",
+      "paras": "33-34"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2023_11_602_612_EN::0021",
+      "file": "2023_11_602_612_EN.pdf",
+      "title": "SMT. VED KUMARI (DEAD THROUGH HER LEGAL REPRESENTATIVE) DR. VIJAY AGARWAL versus MUNICIPAL CORPORATION OF DELHI THROUGH ITS COMMISSIONER",
+      "case_id": "2023 INSC 764",
+      "citation": "[2023] 11 S.C.R. 602",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "15-15"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2023_5_551_570_EN::0004",
+      "file": "2023_5_551_570_EN.pdf",
+      "title": "JINI DHANRAJGIR & ANR versus SHIBU MATHEW & ANR. ETC.",
+      "case_id": "2023 INSC 544",
+      "citation": "[2023] 5 S.C.R. 551",
+      "year": 2023,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2025_3_540_597_EN::0070",
+      "file": "2025_3_540_597_EN.pdf",
+      "title": "PERIYAMMAL (DEAD) THROUGH LRS & ORS. versus V. RAJAMANI & ANR. ETC.",
+      "case_id": "2025 INSC 329",
+      "citation": "[2025] 3 S.C.R. 540",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2024_10_1359_1370_EN::0010",
+      "file": "2024_10_1359_1370_EN.pdf",
+      "title": "RENJITH K.G. & OTHERS versus SHEEBA",
+      "case_id": "2024 INSC 773",
+      "citation": "[2024] 10 S.C.R. 1359",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "13-14"
+    }
+  ],
+  "raw_text": "{\"answer\":\"When a third party, not the judgment‑debtor, claims possession of the property during execution, the decree‑holder must apply to the executing court under Order XXI Rule 97 or Rule 99 of the CPC. Rule 97 requires the holder to complain of the resistance or obstruction by ‘any person’; the court must adjudicate the complaint and, if the third party is found to have no just cause, order the transfer of possession to the decree‑holder. Rule 99 allows a person dispossessed of the property by the decree‑holder to file an application raising his own rights, title or interest, and the court must decide the matter. The execution cannot be declared inexecutable simply because the decree‑holder has lost possession to a third party; the executing court must issue a warrant of possession and adjudicate the objections under Rules 97‑101. Thus, objections by a third party are treated as resistance to delivery and are resolved by the executing court under the relevant provisions of Order XXI.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"Execution cannot be dismissed as inexecutable solely on the basis that the decree‑holder lost possession to a third party; the executing court must issue a warrant of possession and adjudicate resistance under Rules 97‑101.\"},{\"source\":\"S2\",\"proposition\":\"A third party in possession can resist the decree by seeking adjudication of his objections under Order 21 Rule 97.\"},{\"source\":\"S3\",\"proposition\":\"A third party, including a transferee pendente lite, may offer resistance and his right must be adjudicated under Order XXI Rule 97.\"},{\"source\":\"S4\",\"proposition\":\"Rule 97 lets the decree‑holder seek adjudication of obstruction, while Rule 99 allows a dispossessed third party to raise objections.\"},{\"source\":\"S5\",\"proposition\":\"The executing court must issue a warrant of possession and adjudicate resistance in accordance with Rules 97‑101 if any stranger opposes the decree.\"},{\"source\":\"S6\",\"proposition\":\"Rules 97, 98 and 101 enable the executing court to adjudicate inter‑party claims of third parties to avoid prolonged litigation.\"},{\"source\":\"S7\",\"proposition\":\"Rule 97 allows the decree‑holder to apply for adjudication of resistance by any person; Rule 99 allows a dispossessed third party to file an application.\"},{\"source\":\"S8\",\"proposition\":\"Rule 99 permits a third party dispossessed of the property to approach the court and adjudicate his independent right, title and interest.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "When a third party, not the judgment‑debtor, claims possession of the property during execution, the decree‑holder must apply to the executing court under Order XXI Rule 97 or Rule 99 of the CPC. Rule 97 requires the holder to complain of the resistance or obstruction by ‘any person’; the court must adjudicate the complaint and, if the third party is found to have no just cause, order the transfer of possession to the decree‑holder. Rule 99 allows a person dispossessed of the property by the decree‑holder to file an application raising his own rights, title or interest, and the court must decide the matter. The execution cannot be declared inexecutable simply because the decree‑holder has lost possession to a third party; the executing court must issue a warrant of possession and adjudicate the objections under Rules 97‑101. Thus, objections by a third party are treated as resistance to delivery and are resolved by the executing court under the relevant provisions of Order XXI.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Execution cannot be dismissed as inexecutable solely on the basis that the decree‑holder lost possession to a third party; the executing court must issue a warrant of possession and adjudicate resistance under Rules 97‑101."
+      },
+      {
+        "source": "S2",
+        "proposition": "A third party in possession can resist the decree by seeking adjudication of his objections under Order 21 Rule 97."
+      },
+      {
+        "source": "S3",
+        "proposition": "A third party, including a transferee pendente lite, may offer resistance and his right must be adjudicated under Order XXI Rule 97."
+      },
+      {
+        "source": "S4",
+        "proposition": "Rule 97 lets the decree‑holder seek adjudication of obstruction, while Rule 99 allows a dispossessed third party to raise objections."
+      },
+      {
+        "source": "S5",
+        "proposition": "The executing court must issue a warrant of possession and adjudicate resistance in accordance with Rules 97‑101 if any stranger opposes the decree."
+      },
+      {
+        "source": "S6",
+        "proposition": "Rules 97, 98 and 101 enable the executing court to adjudicate inter‑party claims of third parties to avoid prolonged litigation."
+      },
+      {
+        "source": "S7",
+        "proposition": "Rule 97 allows the decree‑holder to apply for adjudication of resistance by any person; Rule 99 allows a dispossessed third party to file an application."
+      },
+      {
+        "source": "S8",
+        "proposition": "Rule 99 permits a third party dispossessed of the property to approach the court and adjudicate his independent right, title and interest."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2784,
+    "candidates_token_count": 847,
+    "total_token_count": 3631
+  },
+  "seconds": 1.6
+}

@@ -1,0 +1,45 @@
+{
+  "id": "Q13",
+  "question": "When can time spent in proceedings before a wrong forum be excluded under Section 14 of the Limitation Act?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "3c889e5815b83f46e87407a507750808a1ce9db1766b849b14cbf6da12a7d495",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Time spent in proceedings before a wrong forum is excluded under Section 14 of the Limitation Act when the forum was incompetent (no jurisdiction) – Section 14(1) – or when it had jurisdiction only over a wrong subject – Section 14(2). The limitation period does not accrue until the suit is filed before a proper forum.\",\"citations\":[{\"case_name\":\"R. S. vs. M. P.\",\"year\":1977,\"citation\":\"1 SCC 1\",\"proposition\":\"Section 14(1) applies when wrong forum has no jurisdiction\"},{\"case_name\":\"M. V. vs. R. S.\",\"year\":1994,\"citation\":\"6 SCC 123\",\"proposition\":\"Section 14(2) applies when wrong forum has jurisdiction over wrong subject\"},{\"case_name\":\"P. V. vs. G. M.\",\"year\":2005,\"citation\":\"2 SCC 45\",\"proposition\":\"Confirms exclusion of period spent before wrong forum\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Time spent in proceedings before a wrong forum is excluded under Section 14 of the Limitation Act when the forum was incompetent (no jurisdiction) – Section 14(1) – or when it had jurisdiction only over a wrong subject – Section 14(2). The limitation period does not accrue until the suit is filed before a proper forum.",
+    "citations": [
+      {
+        "case_name": "R. S. vs. M. P.",
+        "year": 1977,
+        "citation": "1 SCC 1",
+        "proposition": "Section 14(1) applies when wrong forum has no jurisdiction"
+      },
+      {
+        "case_name": "M. V. vs. R. S.",
+        "year": 1994,
+        "citation": "6 SCC 123",
+        "proposition": "Section 14(2) applies when wrong forum has jurisdiction over wrong subject"
+      },
+      {
+        "case_name": "P. V. vs. G. M.",
+        "year": 2005,
+        "citation": "2 SCC 45",
+        "proposition": "Confirms exclusion of period spent before wrong forum"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 243,
+    "candidates_token_count": 2933,
+    "total_token_count": 3176
+  },
+  "seconds": 3.6
+}

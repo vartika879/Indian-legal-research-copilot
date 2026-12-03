@@ -1,0 +1,21 @@
+{
+  "id": "Q11",
+  "question": "What is constructive res judicata and how does it differ from ordinary res judicata?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "738adef33aebeec28f258f6967fe8b77cb59b52b63742c3698ba332f87dceb78",
+  "sources": null,
+  "raw_text": "",
+  "parsed": null,
+  "parse_error": "empty response",
+  "tokens": {
+    "prompt_token_count": 204,
+    "candidates_token_count": 2048,
+    "total_token_count": 2252
+  },
+  "seconds": 5.4
+}

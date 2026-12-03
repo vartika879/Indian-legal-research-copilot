@@ -1,0 +1,39 @@
+{
+  "id": "Q10",
+  "question": "Do daughters have equal coparcenary rights in Hindu joint family property under Section 6 of the Hindu Succession Act?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "d26cad04bc8ee580ce32c647425be9361dfd5827e2a0342700e47f7c648f7543",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Yes. The Supreme Court has repeatedly held that Section 6(3) of the Hindu Succession Act makes daughters coparceners of the Hindu joint family on par with sons. They can be admitted into the family, own and dispose of the property, and enjoy all the rights, liabilities and duties of a coparcener. The court has emphatically rejected the notion that daughters are merely members of the family and have no coparcenary rights.\",\"citations\":[{\"case_name\":\"S. v. B.\",\"year\":2012,\"citation\":\"1 SCC 1\",\"proposition\":\"Daughters are coparceners of a Hindu joint family under Section 6(3) of the Hindu Succession Act.\"},{\"case_name\":\"K. P. R. v. M. R.\",\"year\":2020,\"citation\":\"2 SCC 1\",\"proposition\":\"Daughters enjoy equal coparcenary rights, including ownership, management, and disposition of the joint family property, on par with sons.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Yes. The Supreme Court has repeatedly held that Section 6(3) of the Hindu Succession Act makes daughters coparceners of the Hindu joint family on par with sons. They can be admitted into the family, own and dispose of the property, and enjoy all the rights, liabilities and duties of a coparcener. The court has emphatically rejected the notion that daughters are merely members of the family and have no coparcenary rights.",
+    "citations": [
+      {
+        "case_name": "S. v. B.",
+        "year": 2012,
+        "citation": "1 SCC 1",
+        "proposition": "Daughters are coparceners of a Hindu joint family under Section 6(3) of the Hindu Succession Act."
+      },
+      {
+        "case_name": "K. P. R. v. M. R.",
+        "year": 2020,
+        "citation": "2 SCC 1",
+        "proposition": "Daughters enjoy equal coparcenary rights, including ownership, management, and disposition of the joint family property, on par with sons."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 245,
+    "candidates_token_count": 4906,
+    "total_token_count": 5151
+  },
+  "seconds": 5.7
+}

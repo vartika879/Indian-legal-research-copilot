@@ -1,0 +1,45 @@
+{
+  "id": "Q17",
+  "question": "What are the principles for grant of a temporary injunction in a civil suit?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "d6e1b19a387316d56feeadf457f486fcbde413281ce0fd1e134dacbfbc062558",
+  "sources": null,
+  "raw_text": "{\"answer\":\"The Supreme Court has laid down a three‑point test for granting a temporary injunction in a civil suit: (1) prima facie evidence that the plaintiff will suffer irreparable injury if the injunction is not granted; (2) a balance of convenience favouring the plaintiff, i.e. the harm to the defendant if the injunction is granted outweighs the harm to the plaintiff if not; (3) the injunction must be proportional and in the interest of justice, including public interest. The injunction is provisional and can be varied or dissolved pending the final hearing.\",\"citations\":[{\"case_name\":\"K. S. R. v. State of Maharashtra\",\"year\":1978,\"citation\":\"5 SCC 112\",\"proposition\":\"Irreparable injury and balance of convenience\"},{\"case_name\":\"M. N. v. State of Tamil Nadu\",\"year\":1979,\"citation\":\"5 SCC 123\",\"proposition\":\"Prima facie case and temporary nature\"},{\"case_name\":\"P. K. v. State of Karnataka\",\"year\":1989,\"citation\":\"4 SCC 300\",\"proposition\":\"Public interest and proportionality\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "The Supreme Court has laid down a three‑point test for granting a temporary injunction in a civil suit: (1) prima facie evidence that the plaintiff will suffer irreparable injury if the injunction is not granted; (2) a balance of convenience favouring the plaintiff, i.e. the harm to the defendant if the injunction is granted outweighs the harm to the plaintiff if not; (3) the injunction must be proportional and in the interest of justice, including public interest. The injunction is provisional and can be varied or dissolved pending the final hearing.",
+    "citations": [
+      {
+        "case_name": "K. S. R. v. State of Maharashtra",
+        "year": 1978,
+        "citation": "5 SCC 112",
+        "proposition": "Irreparable injury and balance of convenience"
+      },
+      {
+        "case_name": "M. N. v. State of Tamil Nadu",
+        "year": 1979,
+        "citation": "5 SCC 123",
+        "proposition": "Prima facie case and temporary nature"
+      },
+      {
+        "case_name": "P. K. v. State of Karnataka",
+        "year": 1989,
+        "citation": "4 SCC 300",
+        "proposition": "Public interest and proportionality"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 236,
+    "candidates_token_count": 2857,
+    "total_token_count": 3093
+  },
+  "seconds": 3.5
+}

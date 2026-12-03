@@ -1,0 +1,114 @@
+{
+  "id": "Q29",
+  "question": "What is the procedure to apply for a passport renewal in India?",
+  "type": "out_of_scope",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "284692d452169a82567820c38f5740c6f5546cc49c10bc1ebd6243b3783b1028",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2022_18_948_986_EN::0046",
+      "file": "2022_18_948_986_EN.pdf",
+      "title": "V. PRAKASH @ G.N.V. PRAKASH versus M/S. P.S. GOVINDASWAMY NAIDU & SONS’ CHARITIES REPRESENTED BY ITS MANAGING TRUSTEE & ORS.",
+      "case_id": "2022 INSC 533",
+      "citation": "[2022] 18 S.C.R. 948",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2020_7_117_130_EN::0005",
+      "file": "2020_7_117_130_EN.pdf",
+      "title": "SHYAM SAHNI versus ARJUN PRAKASH AND OTHERS",
+      "case_id": "2020 INSC 319",
+      "citation": "[2020] 7 S.C.R. 117",
+      "year": 2020,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2016_1_787_807_EN::0028",
+      "file": "2016_1_787_807_EN.pdf",
+      "title": "DELHI DEVELOPMENT AUTHORITY versus M/S. ANANT RAJ AGENCIES PVT. LTD.",
+      "case_id": "2016 INSC 308",
+      "citation": "[2016] 1 S.C.R. 787",
+      "year": 2016,
+      "section": "unsplit",
+      "paras": "19-19"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2020_7_117_130_EN::0017",
+      "file": "2020_7_117_130_EN.pdf",
+      "title": "SHYAM SAHNI versus ARJUN PRAKASH AND OTHERS",
+      "case_id": "2020 INSC 319",
+      "citation": "[2020] 7 S.C.R. 117",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "12-12"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2023_16_859_871_EN::0015",
+      "file": "2023_16_859_871_EN.pdf",
+      "title": "M/S BHARAT PETROLEUM CORPORATION LTD. AND ANOTHER versus ATM CONSTRUCTIONS PVT. LTD.",
+      "case_id": "2023 INSC 1042",
+      "citation": "[2023] 16 S.C.R. 859",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "12-12"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2024_4_121_150_EN::0016",
+      "file": "2024_4_121_150_EN.pdf",
+      "title": "NAVNEET KAUR HARBHAJANSING KUNDLES @ NAVNEET KAUR RAVI RANA versus STATE OF MAHARASHTRA AND OTHERS",
+      "case_id": "2024 INSC 266",
+      "citation": "[2024] 4 S.C.R. 121",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2022_18_948_986_EN::0061",
+      "file": "2022_18_948_986_EN.pdf",
+      "title": "V. PRAKASH @ G.N.V. PRAKASH versus M/S. P.S. GOVINDASWAMY NAIDU & SONS’ CHARITIES REPRESENTED BY ITS MANAGING TRUSTEE & ORS.",
+      "case_id": "2022 INSC 533",
+      "citation": "[2022] 18 S.C.R. 948",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2018_11_175_274_EN::0132",
+      "file": "2018_11_175_274_EN.pdf",
+      "title": "M. SIDDIQ (D) THR. LRS. versus MAHANT SURESH DAS AND OTHERS ETC.",
+      "case_id": "2019 INSC 1231",
+      "citation": "[2018] 11 S.C.R. 175",
+      "year": 2018,
+      "section": "unsplit",
+      "paras": "100-100"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Insufficient information to answer based on provided sources.\", \"citations\":[],\"insufficient\":true}",
+  "parsed": {
+    "answer": "Insufficient information to answer based on provided sources.",
+    "citations": [],
+    "insufficient": true
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3238,
+    "candidates_token_count": 188,
+    "total_token_count": 3426
+  },
+  "seconds": 1.0
+}

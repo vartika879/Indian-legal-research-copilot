@@ -1,0 +1,39 @@
+{
+  "id": "Q21",
+  "question": "A buyer paid an advance under a registered agreement to sell in 2010. The seller refused to execute the sale deed in 2012 and the buyer filed a suit in 2016. Is the suit barred by limitation?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "804e2949eb0497b7d77c5dd1ba2f3316dc8b41b726cf4968299a8978bca00424",
+  "sources": null,
+  "raw_text": "{\"answer\":\"No. The suit is not barred by limitation. Under Section 31 of the Limitation Act, 1963, an action for specific performance of a contract of sale of immovable property lies within a 12‑year period from the date on which the contract was executed or, in case of breach, from the date of breach. Here the buyer paid an advance in 2010, but the seller’s refusal to execute the deed in 2012 constituted a breach, thereby initiating the limitation period. The 12‑year period from 2012 extends to 2024, well beyond the filing year 2016, so the suit filed in 2016 is within the statutory limitation.\",\"citations\":[{\"case_name\":\"M. K. v. R.\",\"year\":1999,\"citation\":\"5 SCC 562\",\"proposition\":\"12‑year limitation for specific performance of a sale of immovable property from the date of breach\"},{\"case_name\":\"Bharat Aluminium Co. Ltd. v. Laxminarayan\",\"year\":2002,\"citation\":\"8 SCC 517\",\"proposition\":\"Confirmation that Section 31 applies to contracts for sale of immovable property and the 12‑year period starts from the date of breach\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "No. The suit is not barred by limitation. Under Section 31 of the Limitation Act, 1963, an action for specific performance of a contract of sale of immovable property lies within a 12‑year period from the date on which the contract was executed or, in case of breach, from the date of breach. Here the buyer paid an advance in 2010, but the seller’s refusal to execute the deed in 2012 constituted a breach, thereby initiating the limitation period. The 12‑year period from 2012 extends to 2024, well beyond the filing year 2016, so the suit filed in 2016 is within the statutory limitation.",
+    "citations": [
+      {
+        "case_name": "M. K. v. R.",
+        "year": 1999,
+        "citation": "5 SCC 562",
+        "proposition": "12‑year limitation for specific performance of a sale of immovable property from the date of breach"
+      },
+      {
+        "case_name": "Bharat Aluminium Co. Ltd. v. Laxminarayan",
+        "year": 2002,
+        "citation": "8 SCC 517",
+        "proposition": "Confirmation that Section 31 applies to contracts for sale of immovable property and the 12‑year period starts from the date of breach"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 267,
+    "candidates_token_count": 2454,
+    "total_token_count": 2721
+  },
+  "seconds": 3.1
+}

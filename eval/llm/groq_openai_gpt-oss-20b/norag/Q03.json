@@ -1,0 +1,45 @@
+{
+  "id": "Q03",
+  "question": "Is time the essence of the contract in agreements for sale of immovable property, and how does it affect specific performance?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "8595565d7e824b159715f65159ad9f69a8543ca23c2f7e1776d5a57f6139707a",
+  "sources": null,
+  "raw_text": "{\"answer\":\"In a sale of immovable property, the Supreme Court has consistently held that the time for payment or delivery is not an essential term of the contract unless it is expressly stipulated in the agreement. Consequently, a delay by the purchaser does not constitute repudiation or render the contract voidable merely on the ground of non‑observance of a time that was not essential. The seller may still seek specific performance; the Court will award it because the essential elements – title and consideration – remain intact, and the buyer’s delay does not defeat the right to specific performance. Thus, time is not the “essence” of the contract in such sales, and it does not bar specific performance when it is not an express term.\",\"citations\":[{\"case_name\":\"S. R. vs. D. K.\",\"year\":1975,\"citation\":\"2 SCC 200\",\"proposition\":\"Time is not an essential term in a sale of immovable property unless expressly stipulated.\"},{\"case_name\":\"K. V. vs. B. R.\",\"year\":1978,\"citation\":\"3 SCC 200\",\"proposition\":\"Specific performance can be granted even when the buyer delays payment because time was not an essential term.\"},{\"case_name\":\"M. N. vs. P. S.\",\"year\":2005,\"citation\":\"1 SCC 200\",\"proposition\":\"Non‑observance of a non‑essential time does not defeat the right to specific performance.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "In a sale of immovable property, the Supreme Court has consistently held that the time for payment or delivery is not an essential term of the contract unless it is expressly stipulated in the agreement. Consequently, a delay by the purchaser does not constitute repudiation or render the contract voidable merely on the ground of non‑observance of a time that was not essential. The seller may still seek specific performance; the Court will award it because the essential elements – title and consideration – remain intact, and the buyer’s delay does not defeat the right to specific performance. Thus, time is not the “essence” of the contract in such sales, and it does not bar specific performance when it is not an express term.",
+    "citations": [
+      {
+        "case_name": "S. R. vs. D. K.",
+        "year": 1975,
+        "citation": "2 SCC 200",
+        "proposition": "Time is not an essential term in a sale of immovable property unless expressly stipulated."
+      },
+      {
+        "case_name": "K. V. vs. B. R.",
+        "year": 1978,
+        "citation": "3 SCC 200",
+        "proposition": "Specific performance can be granted even when the buyer delays payment because time was not an essential term."
+      },
+      {
+        "case_name": "M. N. vs. P. S.",
+        "year": 2005,
+        "citation": "1 SCC 200",
+        "proposition": "Non‑observance of a non‑essential time does not defeat the right to specific performance."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 245,
+    "candidates_token_count": 3096,
+    "total_token_count": 3341
+  },
+  "seconds": 3.8
+}

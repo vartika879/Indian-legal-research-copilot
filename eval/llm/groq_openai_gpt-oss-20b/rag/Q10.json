@@ -1,0 +1,131 @@
+{
+  "id": "Q10",
+  "question": "Do daughters have equal coparcenary rights in Hindu joint family property under Section 6 of the Hindu Succession Act?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "50ed141eb0bb05984fa88303416025c31ae17d33256826625959f514665170a0",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2020_10_135_237_EN::0098",
+      "file": "2020_10_135_237_EN.pdf",
+      "title": "VINEETA SHARMA versus RAKESH SHARMA & ORS.",
+      "case_id": "2020 INSC 487",
+      "citation": "[2020] 10 S.C.R. 135",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "3-5"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2019_11_913_1005_EN::0129",
+      "file": "2019_11_913_1005_EN.pdf",
+      "title": "VITHALDAS JAGANNATH KHATRI (D) THROUGH SHAKUNTALA ALIAS SUSHMA & ORS. versus THE STATE OF MAHARASHTRA REVENUE AND FOREST DEPARTMENT & ORS.",
+      "case_id": "2019 INSC 976",
+      "citation": "[2019] 11 S.C.R. 913",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2023_5_20_86_EN::0048",
+      "file": "2023_5_20_86_EN.pdf",
+      "title": "PRASANTA KUMAR SAHOO & ORS. versus CHARULATA SAHU & ORS.",
+      "case_id": "2023 INSC 319",
+      "citation": "[2023] 5 S.C.R. 20",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "3-5"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2020_10_135_237_EN::0049",
+      "file": "2020_10_135_237_EN.pdf",
+      "title": "VINEETA SHARMA versus RAKESH SHARMA & ORS.",
+      "case_id": "2020 INSC 487",
+      "citation": "[2020] 10 S.C.R. 135",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "16-16"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2023_14_320_373_EN::0060",
+      "file": "2023_14_320_373_EN.pdf",
+      "title": "REVANASIDDAPPA & ANR. versus MALLIKARJUN & ORS.",
+      "case_id": "2023 INSC 783",
+      "citation": "[2023] 14 S.C.R. 320",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "35-35"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2023_14_320_373_EN::0003",
+      "file": "2023_14_320_373_EN.pdf",
+      "title": "REVANASIDDAPPA & ANR. versus MALLIKARJUN & ORS.",
+      "case_id": "2023 INSC 783",
+      "citation": "[2023] 14 S.C.R. 320",
+      "year": 2023,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2018_2_553_571_EN::0003",
+      "file": "2018_2_553_571_EN.pdf",
+      "title": "DANAMMA @ SUMAN SURPUR & ANR. versus AMAR AND ORS.",
+      "case_id": "2018 INSC 84",
+      "citation": "[2018] 2 S.C.R. 553",
+      "year": 2018,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2023_5_20_86_EN::0053",
+      "file": "2023_5_20_86_EN.pdf",
+      "title": "PRASANTA KUMAR SAHOO & ORS. versus CHARULATA SAHU & ORS.",
+      "case_id": "2023 INSC 319",
+      "citation": "[2023] 5 S.C.R. 20",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "58-58"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Yes.  The Hindu Succession (Amendment) Act, 2005 substituted Section 6 of the HSA to grant daughters the same rights and liabilities as sons in a Mitakshara joint Hindu family.  Sub‑section (1) declares a daughter of a coparcener to be a coparcener by birth and to have the same rights and liabilities as a son, and sub‑section (2) allows her to dispose of the property as a coparcener.  This amendment makes daughters co‑owners and gives them equal coparcenary rights from the commencement of the Act (9‑Sept‑2005).  The Court has consistently affirmed that daughters now hold coparcenary rights in the same manner as sons (e.g., VITHALDAS JAGANNATH KHATRI v. State of Maharashtra, S5, S6, S7, S8).\",\"citations\":[{\"source\":\"S5\",\"proposition\":\"Amending Act substituted Section 6 to confer coparcenary rights on daughters\"},{\"source\":\"S6\",\"proposition\":\"Substitution of s.6 grants daughters equal rights in the same manner as sons\"},{\"source\":\"S7\",\"proposition\":\"Court held that amendment confers coparcener status to daughters\"},{\"source\":\"S8\",\"proposition\":\"Sub‑section (1) declares daughter to be coparcener with same rights and liabilities as son\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Yes.  The Hindu Succession (Amendment) Act, 2005 substituted Section 6 of the HSA to grant daughters the same rights and liabilities as sons in a Mitakshara joint Hindu family.  Sub‑section (1) declares a daughter of a coparcener to be a coparcener by birth and to have the same rights and liabilities as a son, and sub‑section (2) allows her to dispose of the property as a coparcener.  This amendment makes daughters co‑owners and gives them equal coparcenary rights from the commencement of the Act (9‑Sept‑2005).  The Court has consistently affirmed that daughters now hold coparcenary rights in the same manner as sons (e.g., VITHALDAS JAGANNATH KHATRI v. State of Maharashtra, S5, S6, S7, S8).",
+    "citations": [
+      {
+        "source": "S5",
+        "proposition": "Amending Act substituted Section 6 to confer coparcenary rights on daughters"
+      },
+      {
+        "source": "S6",
+        "proposition": "Substitution of s.6 grants daughters equal rights in the same manner as sons"
+      },
+      {
+        "source": "S7",
+        "proposition": "Court held that amendment confers coparcener status to daughters"
+      },
+      {
+        "source": "S8",
+        "proposition": "Sub‑section (1) declares daughter to be coparcener with same rights and liabilities as son"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2932,
+    "candidates_token_count": 385,
+    "total_token_count": 3317
+  },
+  "seconds": 1.0
+}

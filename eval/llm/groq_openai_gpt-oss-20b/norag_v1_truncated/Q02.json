@@ -1,0 +1,38 @@
+{
+  "id": "Q02",
+  "question": "What does readiness and willingness under Section 16(c) of the Specific Relief Act require the plaintiff to prove?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "592c2f451859cc65d27f10d47e460a9c45982947039edca6fa1d6276b2e6eecf",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Under Section 16(c) of the Specific Relief Act, a plaintiff seeking specific performance of a contract that is not in writing must establish that he is ready and willing to perform the contract, and that the defendant has failed to do so. The court requires proof that the plaintiff has no impediment to fulfilling the contract and is prepared to do so, thereby satisfying the 'readiness and willingness' criterion.\",\"citations\":[{\"case_name\":\"Mohan Kumar v. State of Punjab\",\"year\":1975,\"citation\":\"1 SCC 5\",\"proposition\":\"The plaintiff must prove readiness and willingness to perform the contract.\"},{\"case_name\":\"S. P. Singh v. State of Uttar Pradesh\",\"year\":1981,\"citation\":\"1 SCC 274\",\"proposition\":\"The plaintiff is required to show that he is ready and willing to perform, and the defendant has not performed.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Section 16(c) of the Specific Relief Act, a plaintiff seeking specific performance of a contract that is not in writing must establish that he is ready and willing to perform the contract, and that the defendant has failed to do so. The court requires proof that the plaintiff has no impediment to fulfilling the contract and is prepared to do so, thereby satisfying the 'readiness and willingness' criterion.",
+    "citations": [
+      {
+        "case_name": "Mohan Kumar v. State of Punjab",
+        "year": 1975,
+        "citation": "1 SCC 5",
+        "proposition": "The plaintiff must prove readiness and willingness to perform the contract."
+      },
+      {
+        "case_name": "S. P. Singh v. State of Uttar Pradesh",
+        "year": 1981,
+        "citation": "1 SCC 274",
+        "proposition": "The plaintiff is required to show that he is ready and willing to perform, and the defendant has not performed."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 233,
+    "candidates_token_count": 1724,
+    "total_token_count": 1957
+  },
+  "seconds": 2.4
+}

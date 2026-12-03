@@ -1,0 +1,127 @@
+{
+  "id": "Q04",
+  "question": "Can adverse possession be claimed against government land?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "a4525e75fea59518db09e40d4fdcba839413a32ff32ec8ca69699979731d547f",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2023_11_264_286_EN::0035",
+      "file": "2023_11_264_286_EN.pdf",
+      "title": "GOVERNMENT OF KERALA & ANR. versus JOSEPH AND OTHERS",
+      "case_id": "2023 INSC 693",
+      "citation": "[2023] 11 S.C.R. 264",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "24-27"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2019_11_74_134_EN::0040",
+      "file": "2019_11_74_134_EN.pdf",
+      "title": "RAVINDER KAUR GREWAL & ORS versus MANJIT KAUR & ORS.",
+      "case_id": "2019 INSC 930",
+      "citation": "[2019] 11 S.C.R. 74",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2023_11_264_286_EN::0017",
+      "file": "2023_11_264_286_EN.pdf",
+      "title": "GOVERNMENT OF KERALA & ANR. versus JOSEPH AND OTHERS",
+      "case_id": "2023 INSC 693",
+      "citation": "[2023] 11 S.C.R. 264",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "12-14"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2025_3_1011_1112_EN::0006",
+      "file": "2025_3_1011_1112_EN.pdf",
+      "title": "YERIKALA SUNKALAMMA & ANR. versus STATE OF ANDHRA PRADESH, DEPARTMENT OF REVENUE & ORS.",
+      "case_id": "2025 INSC 383",
+      "citation": "[2025] 3 S.C.R. 1011",
+      "year": 2025,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2021_4_1019_1043_EN::0030",
+      "file": "2021_4_1019_1043_EN.pdf",
+      "title": "KHUSHI RAM & ORS. versus NAWAL SINGH & ORS.",
+      "case_id": "2021 INSC 106",
+      "citation": "[2021] 4 S.C.R. 1019",
+      "year": 2021,
+      "section": "judgment",
+      "paras": "12-12"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2020_5_1_13_EN::0013",
+      "file": "2020_5_1_13_EN.pdf",
+      "title": "SHRI UTTAM CHAND (D) THROUGH LRS. versus NATHU RAM (D) THROUGH LRS. & ORS.",
+      "case_id": "2020 INSC 42",
+      "citation": "[2020] 5 S.C.R. 1",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "14-14"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2016_6_512_530_EN::0010",
+      "file": "2016_6_512_530_EN.pdf",
+      "title": "SYEDA RAHIMUNNISA versus MALAN BL (DEAD) BY L.RS. & ANR. ETC.",
+      "case_id": "2016 INSC 938",
+      "citation": "[2016] 6 S.C.R. 512",
+      "year": 2016,
+      "section": "unsplit",
+      "paras": "8-10"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2024_11_1257_1268_EN::0017",
+      "file": "2024_11_1257_1268_EN.pdf",
+      "title": "THE STATE OF HARYANA & ANR. versus AMIN LAL (SINCE DECEASED) THROUGH HIS LRS & ORS.",
+      "case_id": "2024 INSC 875",
+      "citation": "[2024] 11 S.C.R. 1257",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "11-11"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Adverse possession against government land can be pursued, but it is subject to a strong presumption in favour of the government and a higher statutory period.  The Supreme Court has held that the plaintiff must establish that it has possessed the land for thirty years, that the possession has been hostile and unregistered in government records, and that it has been recorded as owner or occupant for thirty years.  Only after meeting this burden can the court consider the claim of title against the state.  The Court also notes that the state’s own possession is normally deemed lawful and that the plaintiff’s evidence must be clear and unequivocal to overcome the presumption.  Thus, while adverse possession is not outright barred, it is markedly more difficult against government land than against a private owner.\",\"citations\":[{\"source\":\"S4\",\"proposition\":\"Presumption in favour of government and requirement of 30 years of possession for a title claim\"},{\"source\":\"S3\",\"proposition\":\"State contends adverse possession does not arise because land is undisputedly government and period is less than required 30 years\"},{\"source\":\"S1\",\"proposition\":\"Court emphasises burden of proof and lack of evidence in adverse possession against government\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Adverse possession against government land can be pursued, but it is subject to a strong presumption in favour of the government and a higher statutory period.  The Supreme Court has held that the plaintiff must establish that it has possessed the land for thirty years, that the possession has been hostile and unregistered in government records, and that it has been recorded as owner or occupant for thirty years.  Only after meeting this burden can the court consider the claim of title against the state.  The Court also notes that the state’s own possession is normally deemed lawful and that the plaintiff’s evidence must be clear and unequivocal to overcome the presumption.  Thus, while adverse possession is not outright barred, it is markedly more difficult against government land than against a private owner.",
+    "citations": [
+      {
+        "source": "S4",
+        "proposition": "Presumption in favour of government and requirement of 30 years of possession for a title claim"
+      },
+      {
+        "source": "S3",
+        "proposition": "State contends adverse possession does not arise because land is undisputedly government and period is less than required 30 years"
+      },
+      {
+        "source": "S1",
+        "proposition": "Court emphasises burden of proof and lack of evidence in adverse possession against government"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3094,
+    "candidates_token_count": 902,
+    "total_token_count": 3996
+  },
+  "seconds": 1.6
+}

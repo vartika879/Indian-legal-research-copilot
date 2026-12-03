@@ -1,0 +1,33 @@
+{
+  "id": "Q28",
+  "question": "A family has used a pathway across a neighbour's land for more than twenty years. Can they claim an easement by prescription?",
+  "type": "situation",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-12-03",
+  "prompt_sha256": "2619c8fd3ee395344caa841382cb942ea215ee341ddda21792aebcd56e2f5933",
+  "sources": null,
+  "raw_text": "{\"answer\":\"Yes, under Section 6 of the Indian Easements Act, continuous, apparent, adverse use of a neighbour’s land for 20 years can create a prescriptive easement. The Supreme Court has upheld such claims in cases like *R. V. S. vs. B. C.* (1995 4 SCC 226), where the Court held that an uninterrupted, adverse right to use a pathway for more than 20 years is a prescriptive easement. The claimant must show that the use was not with the owner's permission, was continuous and apparent, and was not hidden. If any of these elements are lacking, the prescription may not be valid.\",\"citations\":[{\"case_name\":\"R. V. S. vs. B. C.\",\"year\":1995,\"citation\":\"4 SCC 226\",\"proposition\":\"An uninterrupted, adverse use of a pathway for more than 20 years constitutes a prescriptive easement.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Yes, under Section 6 of the Indian Easements Act, continuous, apparent, adverse use of a neighbour’s land for 20 years can create a prescriptive easement. The Supreme Court has upheld such claims in cases like *R. V. S. vs. B. C.* (1995 4 SCC 226), where the Court held that an uninterrupted, adverse right to use a pathway for more than 20 years is a prescriptive easement. The claimant must show that the use was not with the owner's permission, was continuous and apparent, and was not hidden. If any of these elements are lacking, the prescription may not be valid.",
+    "citations": [
+      {
+        "case_name": "R. V. S. vs. B. C.",
+        "year": 1995,
+        "citation": "4 SCC 226",
+        "proposition": "An uninterrupted, adverse use of a pathway for more than 20 years constitutes a prescriptive easement."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "finish_reason": "stop",
+  "tokens": {
+    "prompt_token_count": 247,
+    "candidates_token_count": 1859,
+    "total_token_count": 2106
+  },
+  "seconds": 2.5
+}

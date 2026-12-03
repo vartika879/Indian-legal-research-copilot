@@ -1,0 +1,135 @@
+{
+  "id": "Q02",
+  "question": "What does readiness and willingness under Section 16(c) of the Specific Relief Act require the plaintiff to prove?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "c0431660f0cf91995abb2024ec36224cef70389bc5b321c10d80df69f1d636ec",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2022_1_346_372_EN::0025",
+      "file": "2022_1_346_372_EN.pdf",
+      "title": "SHENBAGAM & ORS. versus KK RATHINAVEL",
+      "case_id": "2022 INSC 75",
+      "citation": "[2022] 1 S.C.R. 346",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2019_13_938_948_EN::0015",
+      "file": "2019_13_938_948_EN.pdf",
+      "title": "RAVI SETIA versus MADAN LAL AND OTHERS",
+      "case_id": "2019 INSC 1124",
+      "citation": "[2019] 13 S.C.R. 938",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "10-10"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2023_3_244_281_EN::0062",
+      "file": "2023_3_244_281_EN.pdf",
+      "title": "C. HARIDASAN versus ANAPPATH PARAKKATTU VASUDEVA KURUP & OTHERS",
+      "case_id": "2023 INSC 37",
+      "citation": "[2023] 3 S.C.R. 244",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "24-24"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2022_13_250_273_EN::0021",
+      "file": "2022_13_250_273_EN.pdf",
+      "title": "U.N. KRISHNAMURTHY (SINCE DECEASED) THR. LRS. versus A. M. KRISHNAMURTHY",
+      "case_id": "2022 INSC 714",
+      "citation": "[2022] 13 S.C.R. 250",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "24-24"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2025_12_43_122_EN::0142",
+      "file": "2025_12_43_122_EN.pdf",
+      "title": "K.S. MANJUNATH AND OTHERS versus MOORASAVIRAPPA @ MUTTANNA CHENNAPPA BATIL, SINCE DECEASED BY HIS LRS AND OTHER",
+      "case_id": "2025 INSC 1298",
+      "citation": "[2025] 12 S.C.R. 43",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2022_13_250_273_EN::0027",
+      "file": "2022_13_250_273_EN.pdf",
+      "title": "U.N. KRISHNAMURTHY (SINCE DECEASED) THR. LRS. versus A. M. KRISHNAMURTHY",
+      "case_id": "2022 INSC 714",
+      "citation": "[2022] 13 S.C.R. 250",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "31-31"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2025_12_43_122_EN::0143",
+      "file": "2025_12_43_122_EN.pdf",
+      "title": "K.S. MANJUNATH AND OTHERS versus MOORASAVIRAPPA @ MUTTANNA CHENNAPPA BATIL, SINCE DECEASED BY HIS LRS AND OTHER",
+      "case_id": "2025 INSC 1298",
+      "citation": "[2025] 12 S.C.R. 43",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "23-23"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2024_9_947_962_EN::0017",
+      "file": "2024_9_947_962_EN.pdf",
+      "title": "JANARDAN DAS & ORS. versus DURGA PRASAD AGARWALLA & ORS.",
+      "case_id": "2024 INSC 778",
+      "citation": "[2024] 9 S.C.R. 947",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Under Section 16(c) the plaintiff must, in his pleadings and evidence, demonstrate that he has been continuously ready and willing to perform his contractual obligations from the date of the contract. “Readiness” means he possesses the financial capacity (e.g., sufficient funds or ability to raise them) to discharge the relevant terms, while “willingness” is shown by his conduct that evidences genuine intent to perform. Both the assertion (plea) and proof must be provided; a mere plea is not enough. Failure to establish either readiness or willingness bars the court from granting specific performance.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"Plaintiff must allege and prove continuous readiness and willingness to perform the contract\"},{\"source\":\"S2\",\"proposition\":\"Plaintiff must demonstrate readiness and willingness throughout to perform obligations; readiness equates to capacity for payment\"},{\"source\":\"S4\",\"proposition\":\"Plaintiff must aver and prove readiness and willingness; readiness includes having funds or ability to raise them\"},{\"source\":\"S5\",\"proposition\":\"Plaintiff must plead and prove readiness and willingness; readiness refers to financial capacity, willingness to conduct\"},{\"source\":\"S6\",\"proposition\":\"Court must find that plaintiff was ready and willing; mere plea is insufficient; proof required\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under Section 16(c) the plaintiff must, in his pleadings and evidence, demonstrate that he has been continuously ready and willing to perform his contractual obligations from the date of the contract. “Readiness” means he possesses the financial capacity (e.g., sufficient funds or ability to raise them) to discharge the relevant terms, while “willingness” is shown by his conduct that evidences genuine intent to perform. Both the assertion (plea) and proof must be provided; a mere plea is not enough. Failure to establish either readiness or willingness bars the court from granting specific performance.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Plaintiff must allege and prove continuous readiness and willingness to perform the contract"
+      },
+      {
+        "source": "S2",
+        "proposition": "Plaintiff must demonstrate readiness and willingness throughout to perform obligations; readiness equates to capacity for payment"
+      },
+      {
+        "source": "S4",
+        "proposition": "Plaintiff must aver and prove readiness and willingness; readiness includes having funds or ability to raise them"
+      },
+      {
+        "source": "S5",
+        "proposition": "Plaintiff must plead and prove readiness and willingness; readiness refers to financial capacity, willingness to conduct"
+      },
+      {
+        "source": "S6",
+        "proposition": "Court must find that plaintiff was ready and willing; mere plea is insufficient; proof required"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3211,
+    "candidates_token_count": 692,
+    "total_token_count": 3903
+  },
+  "seconds": 1.7
+}

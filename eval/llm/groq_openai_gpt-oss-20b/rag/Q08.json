@@ -1,0 +1,135 @@
+{
+  "id": "Q08",
+  "question": "What must a landlord prove to get eviction of a tenant on the ground of bona fide requirement?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "2bb2c1c798766fad675c24eb4672220b090bf0b0f2fbf091dbf8b119d865cb93",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2019_15_569_630_EN::0097",
+      "file": "2019_15_569_630_EN.pdf",
+      "title": "VASANT GANPAT PADAVE (D) BY LRS. & ORS . versus ANANT MAHADEV SAWANT (D) THROUGH LRS. & ORS",
+      "case_id": "2018 INSC 1203",
+      "citation": "[2019] 15 S.C.R. 569",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "20-20"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2022_2_1016_1040_EN::0027",
+      "file": "2022_2_1016_1040_EN.pdf",
+      "title": "ABID-UL-ISLAM versus INDER SAIN DUA",
+      "case_id": "2022 INSC 402",
+      "citation": "[2022] 2 S.C.R. 1016",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "16-16"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2019_10_1051_1097_EN::0046",
+      "file": "2019_10_1051_1097_EN.pdf",
+      "title": "VINOD KUMAR versus ASHOK KUMAR GANDHI",
+      "case_id": "2019 INSC 860",
+      "citation": "[2019] 10 S.C.R. 1051",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "28-28"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2019_10_1051_1097_EN::0047",
+      "file": "2019_10_1051_1097_EN.pdf",
+      "title": "VINOD KUMAR versus ASHOK KUMAR GANDHI",
+      "case_id": "2019 INSC 860",
+      "citation": "[2019] 10 S.C.R. 1051",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2017_1_897_906_EN::0011",
+      "file": "2017_1_897_906_EN.pdf",
+      "title": "NIDHI versus RAM KRIPAL SHARMA (D) THROUGH LRS.",
+      "case_id": "2017 INSC 113",
+      "citation": "[2017] 1 S.C.R. 897",
+      "year": 2017,
+      "section": "unsplit",
+      "paras": "8-10"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2022_2_1016_1040_EN::0015",
+      "file": "2022_2_1016_1040_EN.pdf",
+      "title": "ABID-UL-ISLAM versus INDER SAIN DUA",
+      "case_id": "2022 INSC 402",
+      "citation": "[2022] 2 S.C.R. 1016",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2023_14_935_958_EN::0043",
+      "file": "2023_14_935_958_EN.pdf",
+      "title": "KESHAV BHAURAO YEOLE (D) BY LRS.  versus MURALIDHAR (D) & ORS.",
+      "case_id": "2023 INSC 939",
+      "citation": "[2023] 14 S.C.R. 935",
+      "year": 2023,
+      "section": "judgment",
+      "paras": "29-29"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2019_17_1_45_EN::0068",
+      "file": "2019_17_1_45_EN.pdf",
+      "title": "RAM KRISHAN GROVER AND OTHERS versus UNION OF INDIA AND OTHERS",
+      "case_id": "2019 INSC 1239",
+      "citation": "[2019] 17 S.C.R. 1",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"A landlord seeking eviction on the ground of bona fide requirement must show that his need for the premises is genuine and bona fide, i.e., the premises are required for his own use and the requirement is not a pre‑text or arbitrary.  The claim must be made as of the date of filing the eviction petition; subsequent changes after that date are not considered in determining the bona‑fide nature of the requirement (S7).  Where the landlord is an NRI, additional facts such as the landlord’s NRI status, his return to India (permanent or temporary), genuine need for accommodation, and ownership of the property for at least five years prior to filing must also be proved (S8).  The tenant can contest the application by disclosing facts that would disentitle the landlord, but the burden remains on the landlord to prove the bona‑fide requirement (S1,S2,S5).\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"Landlord must prove his requirement is bona fide\"},{\"source\":\"S2\",\"proposition\":\"Landlord must prove his requirement is bona fide\"},{\"source\":\"S5\",\"proposition\":\"Landlord must consider subsequent changes when proving bona fide requirement\"},{\"source\":\"S7\",\"proposition\":\"Crucial date for deciding bona fides is date of application\"},{\"source\":\"S8\",\"proposition\":\"For NRI landlords specific facts must be proved\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "A landlord seeking eviction on the ground of bona fide requirement must show that his need for the premises is genuine and bona fide, i.e., the premises are required for his own use and the requirement is not a pre‑text or arbitrary.  The claim must be made as of the date of filing the eviction petition; subsequent changes after that date are not considered in determining the bona‑fide nature of the requirement (S7).  Where the landlord is an NRI, additional facts such as the landlord’s NRI status, his return to India (permanent or temporary), genuine need for accommodation, and ownership of the property for at least five years prior to filing must also be proved (S8).  The tenant can contest the application by disclosing facts that would disentitle the landlord, but the burden remains on the landlord to prove the bona‑fide requirement (S1,S2,S5).",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Landlord must prove his requirement is bona fide"
+      },
+      {
+        "source": "S2",
+        "proposition": "Landlord must prove his requirement is bona fide"
+      },
+      {
+        "source": "S5",
+        "proposition": "Landlord must consider subsequent changes when proving bona fide requirement"
+      },
+      {
+        "source": "S7",
+        "proposition": "Crucial date for deciding bona fides is date of application"
+      },
+      {
+        "source": "S8",
+        "proposition": "For NRI landlords specific facts must be proved"
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2620,
+    "candidates_token_count": 695,
+    "total_token_count": 3315
+  },
+  "seconds": 1.5
+}

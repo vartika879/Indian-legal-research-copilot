@@ -1,0 +1,123 @@
+{
+  "id": "Q28",
+  "question": "A family has used a pathway across a neighbour's land for more than twenty years. Can they claim an easement by prescription?",
+  "type": "situation",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "7298ea5d17438b58ec191049aaadc0161f2339dff24e9f0dce4f9bdb25c61b1c",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2024_4_357_371_EN::0016",
+      "file": "2024_4_357_371_EN.pdf",
+      "title": "MANISHA MAHENDRA GALA & ORS. versus SHALINI BHAGWAN AVATRAMANI & ORS.",
+      "case_id": "2024 INSC 293",
+      "citation": "[2024] 4 S.C.R. 357",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "22-22"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2024_4_357_371_EN::0002",
+      "file": "2024_4_357_371_EN.pdf",
+      "title": "MANISHA MAHENDRA GALA & ORS. versus SHALINI BHAGWAN AVATRAMANI & ORS.",
+      "case_id": "2024 INSC 293",
+      "citation": "[2024] 4 S.C.R. 357",
+      "year": 2024,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2019_10_531_540_EN::0014",
+      "file": "2019_10_531_540_EN.pdf",
+      "title": "DR. S. KUMAR & ORS. versus S. RAMALINGAM",
+      "case_id": "2019 INSC 760",
+      "citation": "[2019] 10 S.C.R. 531",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "11-11"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2019_10_531_540_EN::0007",
+      "file": "2019_10_531_540_EN.pdf",
+      "title": "DR. S. KUMAR & ORS. versus S. RAMALINGAM",
+      "case_id": "2019 INSC 760",
+      "citation": "[2019] 10 S.C.R. 531",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "1-3"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2019_14_859_927_EN::0046",
+      "file": "2019_14_859_927_EN.pdf",
+      "title": "PRABHAKAR GONES PRABHU NAVELKAR (DEAD) THROUGH LRS & ORS. versus SARADCHANDRA SURIA PRABHU NAVELKAR (DEAD) THROUGH LRS. & ORS.",
+      "case_id": "2019 INSC 933",
+      "citation": "[2019] 14 S.C.R. 859",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "17-17"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2019_11_74_134_EN::0038",
+      "file": "2019_11_74_134_EN.pdf",
+      "title": "RAVINDER KAUR GREWAL & ORS versus MANJIT KAUR & ORS.",
+      "case_id": "2019 INSC 930",
+      "citation": "[2019] 11 S.C.R. 74",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "3-10"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2015_11_454_470_EN::0023",
+      "file": "2015_11_454_470_EN.pdf",
+      "title": "M. VENKATESH AND ORS.  versus COMMISSIONER, BANGALORE DEVELOPMENT AUTHORITY",
+      "case_id": "2015 INSC 1027",
+      "citation": "[2015] 11 S.C.R. 454",
+      "year": 2015,
+      "section": "unsplit",
+      "paras": "30-30"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2019_12_744_767_EN::0024",
+      "file": "2019_12_744_767_EN.pdf",
+      "title": "SMT. NARAYANAMMA & ANR. ETC. ETC. versus SRI GOVINDAPPA & ORS. ETC. ETC.",
+      "case_id": "2019 INSC 1091",
+      "citation": "[2019] 12 S.C.R. 744",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "13-13"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Under the Indian Easements Act, an easement can be acquired by prescription only if the right has been peaceably enjoyed on the servient land for a period exceeding 20 years without interruption. Therefore, if the family can demonstrate that their use of the pathway has been continuous, peaceful, and uninterrupted for more than twenty years, they may claim an easement by prescription. However, merely asserting “many years” of use is not enough; concrete evidence of a 20‑year period is required.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"Section 15 requires peaceable enjoyment for over 20 years for prescription of easement.\"},{\"source\":\"S2\",\"proposition\":\"The judgment reiterates that “last many years” is insufficient and the right must be enjoyed for over 20 years.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Under the Indian Easements Act, an easement can be acquired by prescription only if the right has been peaceably enjoyed on the servient land for a period exceeding 20 years without interruption. Therefore, if the family can demonstrate that their use of the pathway has been continuous, peaceful, and uninterrupted for more than twenty years, they may claim an easement by prescription. However, merely asserting “many years” of use is not enough; concrete evidence of a 20‑year period is required.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "Section 15 requires peaceable enjoyment for over 20 years for prescription of easement."
+      },
+      {
+        "source": "S2",
+        "proposition": "The judgment reiterates that “last many years” is insufficient and the right must be enjoyed for over 20 years."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 3163,
+    "candidates_token_count": 440,
+    "total_token_count": 3603
+  },
+  "seconds": 1.2
+}

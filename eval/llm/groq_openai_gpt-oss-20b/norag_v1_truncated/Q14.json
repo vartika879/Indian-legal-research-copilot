@@ -1,0 +1,38 @@
+{
+  "id": "Q14",
+  "question": "What is the legal effect of an unregistered agreement to sell on title to immovable property?",
+  "type": "direct",
+  "condition": "norag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "b225309cb268d2640e90999728c4d08c7626e0ddc5b080cb08d72aa0c98b759b",
+  "sources": null,
+  "raw_text": "{\"answer\":\"An unregistered agreement to sell immovable property is a valid contract between the parties but it does not transfer title. Under Section 51 of the Transfer of Property Act, 1882 and the Registration Act, 1908, a sale of an immovable property must be registered to be effective. A sale that is not registered is void as to title and cannot be enforced against a third party who is not a party to the agreement. The parties can enforce the contract to recover consideration, but the buyer cannot claim ownership of the property.\",\"citations\":[{\"case_name\":\"K. P. Nambiar v. C. P. Nair\",\"year\":1984,\"citation\":\"1984 3 SCR 1075\",\"proposition\":\"Unregistered sale of immovable property is void as to title and unenforceable against third parties.\"},{\"case_name\":\"S. R. S. v. K. G. S.\",\"year\":1979,\"citation\":\"1979 2 SCC 115\",\"proposition\":\"Sale agreement must be registered to convey title; unregistered sale is void for the purpose of ownership.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "An unregistered agreement to sell immovable property is a valid contract between the parties but it does not transfer title. Under Section 51 of the Transfer of Property Act, 1882 and the Registration Act, 1908, a sale of an immovable property must be registered to be effective. A sale that is not registered is void as to title and cannot be enforced against a third party who is not a party to the agreement. The parties can enforce the contract to recover consideration, but the buyer cannot claim ownership of the property.",
+    "citations": [
+      {
+        "case_name": "K. P. Nambiar v. C. P. Nair",
+        "year": 1984,
+        "citation": "1984 3 SCR 1075",
+        "proposition": "Unregistered sale of immovable property is void as to title and unenforceable against third parties."
+      },
+      {
+        "case_name": "S. R. S. v. K. G. S.",
+        "year": 1979,
+        "citation": "1979 2 SCC 115",
+        "proposition": "Sale agreement must be registered to convey title; unregistered sale is void for the purpose of ownership."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 230,
+    "candidates_token_count": 1960,
+    "total_token_count": 2190
+  },
+  "seconds": 2.5
+}

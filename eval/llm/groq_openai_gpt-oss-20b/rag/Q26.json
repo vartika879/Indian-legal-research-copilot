@@ -1,0 +1,143 @@
+{
+  "id": "Q26",
+  "question": "A property was sold during the pendency of a title suit. Is the buyer bound by the outcome of the suit under the doctrine of lis pendens?",
+  "type": "situation",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "4e546093434e4c5427b9b85edfefca6ba9c99b74ecc8d351100df8ac9e51bd92",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2024_10_901_910_EN::0014",
+      "file": "2024_10_901_910_EN.pdf",
+      "title": "SHINGARA SINGH versus DALJIT SINGH & ANR",
+      "case_id": "2024 INSC 770",
+      "citation": "[2024] 10 S.C.R. 901",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "23-23"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2024_11_2375_2410_EN::0057",
+      "file": "2024_11_2375_2410_EN.pdf",
+      "title": "SHYAM KUMAR INANI versus VINOD AGRAWAL & ORS.",
+      "case_id": "2024 INSC 865",
+      "citation": "[2024] 11 S.C.R. 2375",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2025_5_2810_2826_EN::0024",
+      "file": "2025_5_2810_2826_EN.pdf",
+      "title": "TAHIR V. ISANI versus MADAN WAMAN CHODANKAR, (SINCE DECEASED) NOW THROUGH HIS LEGAL REPRESENTATIVES & ORS.",
+      "case_id": "2025 INSC 1044",
+      "citation": "[2025] 5 S.C.R. 2810",
+      "year": 2025,
+      "section": "judgment",
+      "paras": "23-23"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2024_10_901_910_EN::0018",
+      "file": "2024_10_901_910_EN.pdf",
+      "title": "SHINGARA SINGH versus DALJIT SINGH & ANR",
+      "case_id": "2024 INSC 770",
+      "citation": "[2024] 10 S.C.R. 901",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "15-15"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2024_12_1618_1742_EN::0173",
+      "file": "2024_12_1618_1742_EN.pdf",
+      "title": "CELIR LLP versus MR. SUMATI PRASAD BAFNA & ORS.",
+      "case_id": "2024 INSC 978",
+      "citation": "[2024] 12 S.C.R. 1618",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "157-157"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2022_8_991_1069_EN::0136",
+      "file": "2022_8_991_1069_EN.pdf",
+      "title": "G.T. GIRISH versus Y. SUBBA RAJU (D) BY LRS AND ANOTHER",
+      "case_id": "2022 INSC 51",
+      "citation": "[2022] 8 S.C.R. 991",
+      "year": 2022,
+      "section": "judgment",
+      "paras": "n/a"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2024_11_667_699_EN::0005",
+      "file": "2024_11_667_699_EN.pdf",
+      "title": "M/S SIDDAMSETTY INFRA PROJECTS PVT. LTD.  versus KATTA SUJATHA REDDY & ORS.",
+      "case_id": "2024 INSC 861",
+      "citation": "[2024] 11 S.C.R. 667",
+      "year": 2024,
+      "section": "headnote",
+      "paras": "n/a"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2019_10_31_72_EN::0016",
+      "file": "2019_10_31_72_EN.pdf",
+      "title": "MADHUKAR NIVRUTTI JAGTAP & ORS. versus SMT. PRAMILABAI CHANDULAL PARANDEKAR & ORS.",
+      "case_id": "2019 INSC 892",
+      "citation": "[2019] 10 S.C.R. 31",
+      "year": 2019,
+      "section": "headnote",
+      "paras": "n/a"
+    }
+  ],
+  "raw_text": "{\"answer\":\"Yes. A transfer executed while a suit over the same property is pending is subject to the doctrine of *lis pendens*; the transferee is bound by the ultimate outcome of the suit. The doctrine treats the pending suit as constructive notice that any transfer of the property is held subject to the final decree, and the purchaser cannot resist or obstruct execution of that decree. Consequently, the buyer must comply with the result of the suit once it is finalized.\",\"citations\":[{\"source\":\"S1\",\"proposition\":\"A purchaser of suit property during pendency has no right to resist or obstruct execution of the decree, and the doctrine of lis pendens binds the transferee to the pending suit.\"},{\"source\":\"S3\",\"proposition\":\"A purchaser of suit property during pendency has no right to resist or obstruct execution of decree, and the doctrine of lis pendens binds the transferee to the pending suit.\"},{\"source\":\"S2\",\"proposition\":\"A transferee pendente lite is bound by the outcome of litigation and may be added as a party to the suit.\"},{\"source\":\"S4\",\"proposition\":\"Sale made during pendency of the suit is hit by the doctrine of lis pendens and the buyer is bound by the result of the suit.\"},{\"source\":\"S5\",\"proposition\":\"Lis pendens holds that during the pendency of a suit the property cannot be transferred or dealt with by any party to the suit, subjecting any transfer to the final decree.\"},{\"source\":\"S7\",\"proposition\":\"A third‑party who receives the property during the pendency of the suit is bound by the result of the proceedings even without notice of the suit.\"},{\"source\":\"S8\",\"proposition\":\"Sale transactions effected after the filing of the suit are directly hit by the doctrine of lis pendens and are held subject to the final outcome of the suit.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "Yes. A transfer executed while a suit over the same property is pending is subject to the doctrine of *lis pendens*; the transferee is bound by the ultimate outcome of the suit. The doctrine treats the pending suit as constructive notice that any transfer of the property is held subject to the final decree, and the purchaser cannot resist or obstruct execution of that decree. Consequently, the buyer must comply with the result of the suit once it is finalized.",
+    "citations": [
+      {
+        "source": "S1",
+        "proposition": "A purchaser of suit property during pendency has no right to resist or obstruct execution of the decree, and the doctrine of lis pendens binds the transferee to the pending suit."
+      },
+      {
+        "source": "S3",
+        "proposition": "A purchaser of suit property during pendency has no right to resist or obstruct execution of decree, and the doctrine of lis pendens binds the transferee to the pending suit."
+      },
+      {
+        "source": "S2",
+        "proposition": "A transferee pendente lite is bound by the outcome of litigation and may be added as a party to the suit."
+      },
+      {
+        "source": "S4",
+        "proposition": "Sale made during pendency of the suit is hit by the doctrine of lis pendens and the buyer is bound by the result of the suit."
+      },
+      {
+        "source": "S5",
+        "proposition": "Lis pendens holds that during the pendency of a suit the property cannot be transferred or dealt with by any party to the suit, subjecting any transfer to the final decree."
+      },
+      {
+        "source": "S7",
+        "proposition": "A third‑party who receives the property during the pendency of the suit is bound by the result of the proceedings even without notice of the suit."
+      },
+      {
+        "source": "S8",
+        "proposition": "Sale transactions effected after the filing of the suit are directly hit by the doctrine of lis pendens and are held subject to the final outcome of the suit."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2938,
+    "candidates_token_count": 603,
+    "total_token_count": 3541
+  },
+  "seconds": 1.1
+}

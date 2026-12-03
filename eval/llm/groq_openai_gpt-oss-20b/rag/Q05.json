@@ -1,0 +1,127 @@
+{
+  "id": "Q05",
+  "question": "Can a person plead both title and adverse possession in the same suit?",
+  "type": "direct",
+  "condition": "rag",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "model_version": "openai/gpt-oss-20b",
+  "date": "2026-11-30",
+  "prompt_sha256": "c230b55744847ab1a567b1a7d403caf39529a2573b17f1e4aa4af4f14dcdb097",
+  "sources": [
+    {
+      "label": "S1",
+      "chunk_id": "2015_11_454_470_EN::0024",
+      "file": "2015_11_454_470_EN.pdf",
+      "title": "M. VENKATESH AND ORS.  versus COMMISSIONER, BANGALORE DEVELOPMENT AUTHORITY",
+      "case_id": "2015 INSC 1027",
+      "citation": "[2015] 11 S.C.R. 454",
+      "year": 2015,
+      "section": "unsplit",
+      "paras": "n/a"
+    },
+    {
+      "label": "S2",
+      "chunk_id": "2020_7_528_545_EN::0032",
+      "file": "2020_7_528_545_EN.pdf",
+      "title": "NARASAMMA & ORS. versus A. KRISHNAPPA (DEAD) THROUGH LRS.",
+      "case_id": "2020 INSC 509",
+      "citation": "[2020] 7 S.C.R. 528",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "32-32"
+    },
+    {
+      "label": "S3",
+      "chunk_id": "2020_7_528_545_EN::0030",
+      "file": "2020_7_528_545_EN.pdf",
+      "title": "NARASAMMA & ORS. versus A. KRISHNAPPA (DEAD) THROUGH LRS.",
+      "case_id": "2020 INSC 509",
+      "citation": "[2020] 7 S.C.R. 528",
+      "year": 2020,
+      "section": "judgment",
+      "paras": "29-29"
+    },
+    {
+      "label": "S4",
+      "chunk_id": "2019_18_1_867_EN::1334",
+      "file": "2019_18_1_867_EN.pdf",
+      "title": "M SIDDIQ (D) THR LRS  versus V. MAHANT SURESH DAS & ORS",
+      "case_id": "2019 INSC 1231",
+      "citation": "[2019] 18 S.C.R. 1",
+      "year": 2019,
+      "section": "unsplit",
+      "paras": "747-747"
+    },
+    {
+      "label": "S5",
+      "chunk_id": "2019_14_859_927_EN::0048",
+      "file": "2019_14_859_927_EN.pdf",
+      "title": "PRABHAKAR GONES PRABHU NAVELKAR (DEAD) THROUGH LRS & ORS. versus SARADCHANDRA SURIA PRABHU NAVELKAR (DEAD) THROUGH LRS. & ORS.",
+      "case_id": "2019 INSC 933",
+      "citation": "[2019] 14 S.C.R. 859",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "25-25"
+    },
+    {
+      "label": "S6",
+      "chunk_id": "2019_11_74_134_EN::0020",
+      "file": "2019_11_74_134_EN.pdf",
+      "title": "RAVINDER KAUR GREWAL & ORS versus MANJIT KAUR & ORS.",
+      "case_id": "2019 INSC 930",
+      "citation": "[2019] 11 S.C.R. 74",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "1-1"
+    },
+    {
+      "label": "S7",
+      "chunk_id": "2024_12_1884_1910_EN::0039",
+      "file": "2024_12_1884_1910_EN.pdf",
+      "title": "MALLAVVA AND ANR versus KALSAMMANAVARA KALAMMA (SINCE DEAD) BY LEGAL HEIRS & ORS.",
+      "case_id": "2024 INSC 1021",
+      "citation": "[2024] 12 S.C.R. 1884",
+      "year": 2024,
+      "section": "judgment",
+      "paras": "48-49"
+    },
+    {
+      "label": "S8",
+      "chunk_id": "2019_11_74_134_EN::0049",
+      "file": "2019_11_74_134_EN.pdf",
+      "title": "RAVINDER KAUR GREWAL & ORS versus MANJIT KAUR & ORS.",
+      "case_id": "2019 INSC 930",
+      "citation": "[2019] 11 S.C.R. 74",
+      "year": 2019,
+      "section": "judgment",
+      "paras": "14-14"
+    }
+  ],
+  "raw_text": "{\"answer\":\"No.  A plaintiff who seeks title cannot simultaneously plead adverse possession, because the two pleas are mutually inconsistent.  The Supreme Court has held that a plea of title must be specifically pleaded and that an adverse‑possession claim only operates once the plea of title is renounced.  Consequently, asserting both is contradictory and cannot be sustained in the same suit.\",\"citations\":[{\"source\":\"S2\",\"proposition\":\"plea of title and adverse possession are mutually inconsistent; adverse possession does not operate until title is renounced.\"},{\"source\":\"S3\",\"proposition\":\"claim of title and plea of adverse possession cannot simultaneously hold; failure to establish title requires alternative adverse‑possession plea.\"},{\"source\":\"S7\",\"proposition\":\"claim of independent title and adverse possession at the same time are contradictory pleas.\"}],\"insufficient\":false}",
+  "parsed": {
+    "answer": "No.  A plaintiff who seeks title cannot simultaneously plead adverse possession, because the two pleas are mutually inconsistent.  The Supreme Court has held that a plea of title must be specifically pleaded and that an adverse‑possession claim only operates once the plea of title is renounced.  Consequently, asserting both is contradictory and cannot be sustained in the same suit.",
+    "citations": [
+      {
+        "source": "S2",
+        "proposition": "plea of title and adverse possession are mutually inconsistent; adverse possession does not operate until title is renounced."
+      },
+      {
+        "source": "S3",
+        "proposition": "claim of title and plea of adverse possession cannot simultaneously hold; failure to establish title requires alternative adverse‑possession plea."
+      },
+      {
+        "source": "S7",
+        "proposition": "claim of independent title and adverse possession at the same time are contradictory pleas."
+      }
+    ],
+    "insufficient": false
+  },
+  "parse_error": null,
+  "tokens": {
+    "prompt_token_count": 2510,
+    "candidates_token_count": 349,
+    "total_token_count": 2859
+  },
+  "seconds": 1.0
+}
